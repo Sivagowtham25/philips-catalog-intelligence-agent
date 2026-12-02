@@ -1,0 +1,25 @@
+PROMPT 1 :
+
+Analyze this ppt in depth. This ppt is the use case taken by me for philips hackathon event. They said that this use case is under RAG. So analyze this ppt and recommend what are the prerequisites for this use with the prerequisites ppt which I have also approached. I have several metrics on which my use case will be evaluated.
+
+
+
+1. Innovation
+2. &#x20;Problem Solving Approach
+3. Modelling and Accuracy
+4. Working Demo
+5. Presentation
+
+
+
+The above mentioned metrics are the evaluation metrics.
+
+I expect to give strong recommendations for the use case
+
+
+
+PROMPT 2 :
+
+Lets start with phase 1 and I making a directory in E: named as Philips Hackathon. Let's go step by step and just make sure whatever error comes in our way, we will clear that error on the spot and then let's move on to the next step because the errors may make chaos at the last so let's clear them all once we find the error.
+
+

@@ -1,0 +1,52 @@
+item_id,description,linked_product_id,country_of_origin,distribution_countries,revision,created_on,updated_on,catalog_status,source_catalog
+HTP-0001,Hearthwell Cooling System Assembly supplier part,HP-1301,RS,KR,B,2025-03-14,2026-05-09,Effective,home_appliances
+HTP-0002,Hearthwell Kitchen Device Platform supplier part,HP-1327,GB,TH;US,B,2025-08-20,2026-05-09,Effective,home_appliances
+HTP-0003,Hearthwell Cooling System Assembly supplier part,HP-1350,KR,AD;ES;FR;GI;IT;MC;MT;PT;SM;VA,A,2026-02-24,2026-05-09,Effective,home_appliances
+HTP-0004,Hearthwell Water Care Module supplier part,HP-1373,US,CL,A,2024-01-05,2026-05-09,Effective,home_appliances
+HTP-0005,Hearthwell Water Care Module supplier part,HP-1336,CN,JP,A,2025-06-12,2026-05-09,Effective,home_appliances
+HTP-0006,Hearthwell Cooling System Assembly supplier part,HP-1268,CN,CN;MO,A,2024-01-05,2026-05-09,Obsolete,home_appliances
+HTP-0007,Hearthwell Water Care Module supplier part,HP-1266,VN,HK,A,2024-01-05,2026-05-09,Effective,home_appliances
+HTP-0008,Hearthwell Water Care Module supplier part,HP-1338,FR,GB;GG;IM;JE,A,2025-07-22,2026-05-09,Effective,home_appliances
+HTP-0009,Hearthwell Cooling System Assembly supplier part,HP-1368,FR,DE,A,2026-07-08,2026-07-10,Effective,home_appliances
+HTP-0010,Hearthwell Laundry Control Module supplier part,HP-1358,CN,IT;MT;SM;VA,A,2026-05-05,2026-05-09,Effective,home_appliances
+HTP-0011,Hearthwell Cooling System Assembly supplier part,HP-1270,US,FR;MC,F,2026-06-17,2026-07-01,Effective,home_appliances
+HTP-0012,Hearthwell Kitchen Device Platform supplier part,HP-1279,US,TR,A,2025-12-26,2026-05-09,Effective,home_appliances
+HTP-0013,Hearthwell Water Care Module supplier part,HP-1365,IN,IN,A,2026-06-22,2026-06-24,Effective,home_appliances
+HTP-0014,Hearthwell Air Treatment Unit supplier part,HP-1290,IE,PL,A,2026-02-26,2026-05-09,Effective,home_appliances
+HTP-0015,Hearthwell Cooling System Assembly supplier part,HP-1292,US,AD;AT;BE;CH;CN;CO;CZ;DK;ES;FI;FO;FR;GB;GG;GI;GL;HK;HU;IE;IM;IS;JE;JP;KR;LI;LU;MC;MO;NL;NO;PE;PH;PL;PR;PT;RO;SA;SE;TH;TR;TW;VN;ZA,D,2025-05-21,2026-05-09,Obsolete,home_appliances
+HTP-0016,Hearthwell Water Care Module supplier part,HP-1329,JP,JP,A,2025-02-24,2026-05-09,Effective,home_appliances
+HTP-0017,Hearthwell Water Care Module supplier part,HP-1309,CN,AT,A,2025-08-04,2026-05-09,Effective,home_appliances
+HTP-0018,Hearthwell Laundry Control Module supplier part,HP-1269,TW,CN;MO;TH,B,2024-05-24,2026-05-09,Effective,home_appliances
+HTP-0019,Hearthwell Water Care Module supplier part,HP-1298,CN,IN,A,2024-01-05,2026-05-09,Effective,home_appliances
+HTP-0020,Hearthwell Water Care Module supplier part,HP-1364,CN,SG,A,2026-06-17,2026-06-23,Effective,home_appliances
+HTP-0021,Hearthwell Kitchen Device Platform supplier part,HP-1308,JP,JP,A,2025-03-08,2026-05-09,Effective,home_appliances
+HTP-0022,Hearthwell Air Treatment Unit supplier part,HP-1339,TR,TR,A,2025-07-25,2026-05-09,Obsolete,home_appliances
+HTP-0023,Hearthwell Kitchen Device Platform supplier part,HP-1271,US;TW,AD;AE;AE;AF;AG;AI;AL;AM;AO;AQ;AR;AT;AU;AX;AZ;BA;BB;BD;BF;BG;BH;BI;BJ;BL;BM;BN;BO;BQ;BR;BR;BS;BT;BV;BW;BY;BZ;CC;CD;CF;CG;CH;CI;CK;CL;CM;CO;CR;CU;CV;CW;CX;CZ;DE;DJ;DM;DO;DZ;EC;EE;EG;EH;ER;ES;ET;FJ;FK;FM;FR;GA;GB;GD;GE;GF;GG;GH;GI;GM;GN;GP;GQ;GS;GT;GW;GY;HM;HN;HR;HT;HU;IM;IO;IQ;IR;IT;JE;JM;JO;JP;KE;KG;KH;KI;KM;KN;KP;KW;KY;KZ;LA;LB;LC;LI;LK;LR;LS;LT;LV;LY;MA;MC;MD;ME;MF;MG;MH;MK;ML;MM;MN;MP;MQ;MR;MS;MT;MU;MV;MW;MX;MY;MZ;NA;NC;NE;NF;NG;NI;NP;NR;NU;NZ;OM;PA;PE;PF;PG;PH;PH;PK;PL;PM;PN;PR;PS;PW;PY;QA;RE;RO;RO;RW;SA;SB;SC;SD;SE;SG;SH;SI;SJ;SK;SL;SM;SN;SO;SR;SS;ST;SV;SX;SY;SZ;TC;TD;TF;TG;TJ;TK;TL;TM;TN;TO;TR;TT;TV;TZ;UA;UG;UY;UZ;VA;VC;VE;VG;VU;WF;WS;YE;YT;ZA;ZA;ZM;ZW,O,2026-10-09,2026-10-09,Effective,home_appliances
+HTP-0024,Hearthwell Cooling System Assembly supplier part,HP-1316,CN,GB;GG;IE;IM;JE,A,2024-03-21,2026-05-09,Effective,home_appliances
+HTP-0025,Hearthwell Kitchen Device Platform supplier part,HP-1202,GB,GB;GG;IM;JE,A,2025-07-31,2026-05-09,Effective,home_appliances
+HTP-0026,Hearthwell Air Treatment Unit supplier part,HP-1341,DE,KR,A,2025-10-22,2026-05-09,Effective,home_appliances
+HTP-0027,Hearthwell Water Care Module supplier part,HP-1287,DE,AD;AE;AE;AF;AG;AI;AL;AM;AO;AQ;AR;AR;AT;AU;AX;AZ;BA;BB;BD;BE;BF;BG;BH;BI;BJ;BL;BM;BN;BO;BQ;BR;BR;BS;BT;BV;BW;BY;BZ;CA;CC;CD;CF;CG;CH;CI;CK;CL;CM;CN;CO;CO;CR;CU;CV;CW;CX;CZ;CZ;DE;DJ;DK;DM;DO;DZ;EC;EE;EG;EH;ER;ES;ET;FI;FJ;FK;FM;FO;FR;GA;GB;GD;GE;GF;GG;GH;GI;GL;GM;GN;GP;GQ;GS;GT;GW;GY;HK;HM;HN;HR;HT;HU;ID;IE;IM;IO;IQ;IR;IS;IT;JE;JM;JO;KE;KG;KH;KI;KM;KN;KP;KW;KY;KZ;LA;LB;LC;LI;LK;LR;LS;LT;LU;LV;LY;MA;MC;MD;ME;MF;MG;MH;MK;ML;MM;MN;MO;MP;MQ;MR;MS;MT;MU;MV;MW;MX;MY;MZ;NA;NC;NE;NF;NG;NI;NL;NO;NP;NR;NU;NZ;OM;PA;PE;PF;PG;PH;PH;PK;PL;PL;PM;PN;PR;PR;PS;PT;PW;PY;QA;RE;RO;RO;RW;SA;SB;SC;SD;SE;SG;SH;SI;SJ;SK;SL;SM;SN;SO;SR;SS;ST;SV;SX;SY;SZ;TC;TD;TF;TG;TH;TJ;TK;TL;TM;TN;TO;TR;TT;TV;TZ;UA;UG;US;UY;UZ;VA;VC;VE;VG;VN;VU;WF;WS;YE;YT;ZA;ZM;ZW,K,2026-08-28,2026-08-28,Obsolete,home_appliances
+HTP-0028,Hearthwell Water Care Module supplier part,HP-1277,CN,SG,B,2025-04-10,2026-05-09,Obsolete,home_appliances
+HTP-0029,Hearthwell Air Treatment Unit supplier part,HP-1204,FR,FR;MC,A,2024-01-05,2026-05-09,Effective,home_appliances
+HTP-0030,Hearthwell Laundry Control Module supplier part,HP-1211,JP,BE;GB;GG;IM;IT;JE;LU;MT;SM;US;VA,D,2026-10-08,2026-10-08,Effective,home_appliances
+HTP-0031,Hearthwell Air Treatment Unit supplier part,HP-1318,DE,AD;ES;GI,A,2024-06-10,2026-05-09,Obsolete,home_appliances
+HTP-0032,Hearthwell Laundry Control Module supplier part,HP-1303,CN,JP,A,2024-10-14,2026-05-09,Effective,home_appliances
+HTP-0033,Hearthwell Kitchen Device Platform supplier part,HP-1380,IT,ID,A,2024-11-14,2026-05-09,Effective,home_appliances
+HTP-0034,Hearthwell Component supplier part,HP-9001,,ZA,A,2024-04-12,2026-05-09,Not found in catalog,home_appliances
+HTP-0035,Hearthwell Component supplier part,HP-9002,US,,A,2024-04-12,2026-05-09,Not found in catalog,home_appliances
+HTP-0036,Hearthwell Component supplier part,HP-9003,US,,A,2024-04-12,2026-05-09,Not found in catalog,home_appliances
+HTP-0037,Hearthwell Component supplier part,HP-9004,US,,A,2024-04-12,2026-05-09,Not found in catalog,home_appliances
+HTP-0038,Hearthwell Component supplier part,HP-9005,JP,JP,A,2024-05-02,2026-05-09,Not found in catalog,home_appliances
+HTP-0039,Hearthwell Component supplier part,HP-9006,,JP,A,2024-05-02,2026-05-09,Not found in catalog,home_appliances
+HTP-0040,Hearthwell Component supplier part,HP-9007,US,US,A,2024-05-02,2026-05-09,Not found in catalog,home_appliances
+HTP-0041,Hearthwell Component supplier part,HP-9008,US,,A,2024-04-12,2026-05-09,Not found in catalog,home_appliances
+HTP-0042,Hearthwell Component supplier part,HP-9009,,,A,2024-05-29,2026-05-09,Not found in catalog,home_appliances
+HTP-0043,Hearthwell Component supplier part,HP-9010,US;GB,DE,A,2024-03-22,2026-05-09,Not found in catalog,home_appliances
+HTP-0044,Hearthwell Component supplier part,HP-9011,US,,A,2024-04-12,2026-05-09,Not found in catalog,home_appliances
+HTP-0045,Hearthwell Component supplier part,HP-9012,US,US,A,2024-04-03,2026-05-09,Not found in catalog,home_appliances
+HTP-0046,Hearthwell Component supplier part,HP-9013,JP,JP,A,2024-05-02,2026-05-09,Not found in catalog,home_appliances
+HTP-0047,Hearthwell Component supplier part,HP-9014,DE,DE,A,2024-03-22,2026-05-09,Not found in catalog,home_appliances
+HTP-0048,Hearthwell Component supplier part,HP-9015,,JP,A,2024-05-02,2026-05-09,Not found in catalog,home_appliances
+HTP-0049,Hearthwell Component supplier part,HP-9016,US,US,A,2024-05-02,2026-05-09,Not found in catalog,home_appliances
+HTP-0050,Hearthwell Component supplier part,HP-9017,TR,SA,A,2024-04-18,2026-05-09,Not found in catalog,home_appliances
+HTP-0051,Hearthwell Component supplier part,HP-9018,US,,A,2024-04-12,2026-05-09,Not found in catalog,home_appliances

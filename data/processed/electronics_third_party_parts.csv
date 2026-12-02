@@ -1,0 +1,46 @@
+item_id,description,linked_product_id,country_of_origin,distribution_countries,revision,created_on,updated_on,catalog_status,source_catalog
+ETP-0001,CircuitNova Embedded Control Board supplier part,EP-1235,US,US,A,2025-06-07,2026-05-09,Effective,electronics
+ETP-0002,CircuitNova Network Interface Module supplier part,EP-1341,SE,US,A,2025-06-17,2026-05-09,Obsolete,electronics
+ETP-0003,CircuitNova Signal Processing Module supplier part,EP-1337,IT,CA;US,A,2025-03-04,2026-05-09,Effective,electronics
+ETP-0004,CircuitNova Signal Processing Module supplier part,EP-1361,FR;CN,SG,A,2026-06-19,2026-06-23,Obsolete,electronics
+ETP-0005,CircuitNova Power Management Unit supplier part,EP-1233,IT,CA;PR;US,B,2024-10-01,2026-05-09,Effective,electronics
+ETP-0006,CircuitNova Network Interface Module supplier part,EP-1306,ID,ID,A,2025-03-09,2026-05-09,Effective,electronics
+ETP-0007,CircuitNova Network Interface Module supplier part,EP-1280,IN,IN,A,2024-01-05,2026-05-09,Effective,electronics
+ETP-0008,CircuitNova Power Management Unit supplier part,EP-1379,CN,CN;MO,A,2026-09-08,2026-09-11,Effective,electronics
+ETP-0009,CircuitNova Power Management Unit supplier part,EP-1348,VN,IN,A,2025-11-13,2026-05-09,Obsolete,electronics
+ETP-0010,CircuitNova Embedded Control Board supplier part,EP-1326,MY,PH,A,2024-10-25,2026-05-09,Effective,electronics
+ETP-0011,CircuitNova Embedded Control Board supplier part,EP-1211,TW;CN,HK,C,2026-09-10,2026-09-10,Effective,electronics
+ETP-0012,CircuitNova Display Assembly supplier part,EP-1278,US,CA,B,2025-12-23,2026-05-09,Effective,electronics
+ETP-0013,CircuitNova Signal Processing Module supplier part,EP-1287,BR,BR,A,2024-01-05,2026-05-09,Effective,electronics
+ETP-0014,CircuitNova Display Assembly supplier part,EP-1352,US,DE,A,2026-02-05,2026-05-09,Effective,electronics
+ETP-0015,CircuitNova Power Management Unit supplier part,EP-1234,US,US,A,2024-01-05,2026-05-09,Effective,electronics
+ETP-0016,CircuitNova Signal Processing Module supplier part,EP-1276,DE,AD;AE;AF;AG;AI;AL;AM;AO;AQ;AR;AR;AT;AU;AX;AZ;BA;BB;BD;BE;BF;BG;BH;BI;BJ;BL;BM;BN;BO;BQ;BR;BR;BS;BT;BV;BW;BY;BZ;CA;CC;CD;CF;CG;CH;CI;CK;CL;CM;CN;CO;CO;CR;CU;CV;CW;CX;CZ;CZ;DE;DJ;DK;DM;DO;DZ;EC;EE;EG;EH;ER;ES;ET;FI;FJ;FK;FM;FO;FR;GA;GB;GD;GE;GF;GG;GH;GI;GL;GM;GN;GP;GQ;GS;GT;GW;GY;HM;HN;HR;HT;HU;ID;IE;IM;IO;IQ;IR;IS;IT;JE;JM;JO;JP;KE;KG;KH;KI;KM;KN;KP;KW;KY;KZ;LA;LB;LC;LI;LK;LR;LS;LT;LU;LV;LY;MA;MC;MD;ME;MF;MG;MH;MK;ML;MM;MN;MO;MP;MQ;MR;MS;MT;MU;MV;MW;MX;MY;MZ;NA;NC;NE;NF;NG;NI;NL;NO;NP;NR;NU;NZ;OM;PA;PE;PF;PG;PH;PH;PK;PL;PL;PM;PN;PR;PR;PS;PT;PW;PY;QA;RE;RO;RO;RW;SA;SB;SC;SD;SE;SG;SH;SI;SJ;SK;SL;SM;SN;SO;SR;SS;ST;SV;SX;SY;SZ;TC;TD;TF;TG;TH;TJ;TK;TL;TM;TN;TO;TR;TT;TV;TZ;UA;UG;US;UY;UZ;VA;VC;VE;VG;VN;VU;WF;WS;YE;YT;ZA;ZM;ZW,H,2025-05-23,2026-05-09,Effective,electronics
+ETP-0017,CircuitNova Embedded Control Board supplier part,EP-1377,DE,TH,A,2026-04-09,2026-05-09,Effective,electronics
+ETP-0018,CircuitNova Signal Processing Module supplier part,EP-1304,TW,TW,A,2024-12-04,2026-05-09,Effective,electronics
+ETP-0019,CircuitNova Signal Processing Module supplier part,EP-1298,FI;SE,AD;AE;AF;AG;AI;AL;AM;AO;AQ;AR;AT;AX;AZ;BA;BB;BD;BE;BF;BG;BH;BI;BJ;BL;BM;BN;BO;BQ;BR;BS;BT;BV;BW;BY;BZ;CC;CD;CF;CG;CH;CI;CK;CL;CM;CO;CR;CU;CV;CW;CX;CZ;DE;DJ;DM;DO;DZ;EC;EE;EG;EH;ER;ES;ET;FJ;FK;FM;FR;GA;GB;GD;GE;GF;GG;GH;GI;GM;GN;GP;GQ;GS;GT;GW;GY;HM;HN;HR;HT;HU;IE;IM;IO;IQ;IR;IT;JE;JM;JO;KE;KG;KH;KI;KM;KN;KP;KW;KY;KZ;LA;LB;LC;LI;LK;LR;LS;LT;LU;LV;LY;MA;MC;MD;ME;MF;MG;MH;MK;ML;MM;MN;MP;MQ;MR;MS;MT;MU;MV;MW;MX;MZ;NA;NC;NE;NF;NG;NI;NL;NO;NP;NR;NU;OM;PA;PE;PF;PG;PH;PK;PL;PL;PM;PN;PR;PS;PT;PW;PY;QA;RE;RO;RW;SA;SB;SC;SD;SE;SH;SI;SJ;SK;SL;SM;SN;SO;SR;SS;ST;SV;SX;SY;SZ;TC;TD;TF;TG;TJ;TK;TL;TM;TN;TO;TR;TT;TV;TZ;UA;UG;UY;UZ;VA;VC;VE;VG;VU;WF;WS;YE;YT;ZA;ZM;ZW,D,2025-10-08,2026-05-09,Effective,electronics
+ETP-0020,CircuitNova Power Management Unit supplier part,EP-1374,FR,GB;GG;IE;IM;JE,A,2024-03-26,2026-05-09,Effective,electronics
+ETP-0021,CircuitNova Signal Processing Module supplier part,EP-1300,US,IN,A,2024-07-01,2026-05-09,Effective,electronics
+ETP-0022,CircuitNova Embedded Control Board supplier part,EP-1329,BR,BR,A,2024-11-21,2026-05-09,Obsolete,electronics
+ETP-0023,CircuitNova Display Assembly supplier part,EP-1274,US,HK,A,2024-01-05,2026-05-09,Effective,electronics
+ETP-0024,CircuitNova Embedded Control Board supplier part,EP-1272,CN,HK,B,2026-10-06,2026-10-06,Effective,electronics
+ETP-0025,CircuitNova Display Assembly supplier part,EP-1372,IN,IN,A,2024-04-30,2026-05-09,Effective,electronics
+ETP-0026,CircuitNova Embedded Control Board supplier part,EP-1319,DE,AD;AR;AT;AU;BE;BR;CA;CH;CN;CO;DE;DK;ES;FI;FO;FR;GB;GG;GI;GL;IE;IM;IS;IT;JE;LI;LU;MC;MO;MT;MY;NL;NO;NZ;PR;PT;SE;SG;SM;US;VA,H,2026-05-21,2026-05-21,Obsolete,electronics
+ETP-0027,CircuitNova Display Assembly supplier part,EP-1220,SG,FI;JP,B,2026-01-29,2026-05-09,Effective,electronics
+ETP-0028,CircuitNova Network Interface Module supplier part,EP-1327,DE,HK,A,2024-10-30,2026-05-09,Effective,electronics
+ETP-0029,CircuitNova Embedded Control Board supplier part,EP-1265,US,CN;MO,A,2024-05-28,2026-05-09,Obsolete,electronics
+ETP-0030,CircuitNova Power Management Unit supplier part,EP-1332,DE,KR,A,2025-01-13,2026-05-09,Effective,electronics
+ETP-0031,CircuitNova Embedded Control Board supplier part,EP-1322,FR,IN,B,2025-05-26,2026-05-09,Effective,electronics
+ETP-0032,CircuitNova Embedded Control Board supplier part,EP-1331,FR,DE,A,2024-12-04,2026-05-09,Effective,electronics
+ETP-0033,CircuitNova Embedded Control Board supplier part,EP-1316,CN,SG,A,2025-10-27,2026-05-09,Effective,electronics
+ETP-0034,CircuitNova Power Management Unit supplier part,EP-1369,DE,DE,A,2026-08-31,2026-09-02,Effective,electronics
+ETP-0035,CircuitNova Component supplier part,EP-9001,US,,A,2024-04-12,2026-05-09,Not found in catalog,electronics
+ETP-0036,CircuitNova Component supplier part,EP-9002,,JP,A,2024-05-02,2026-05-09,Not found in catalog,electronics
+ETP-0037,CircuitNova Component supplier part,EP-9003,US,US,A,2024-05-02,2026-05-09,Not found in catalog,electronics
+ETP-0038,CircuitNova Component supplier part,EP-9004,,,A,2024-05-12,2026-05-09,Not found in catalog,electronics
+ETP-0039,CircuitNova Component supplier part,EP-9005,,,A,2024-05-29,2026-05-09,Not found in catalog,electronics
+ETP-0040,CircuitNova Component supplier part,EP-9006,,,A,2024-05-12,2026-05-09,Not found in catalog,electronics
+ETP-0041,CircuitNova Component supplier part,EP-9007,US,,A,2024-04-12,2026-05-09,Not found in catalog,electronics
+ETP-0042,CircuitNova Component supplier part,EP-9008,,,B,2026-03-11,2026-05-09,Not found in catalog,electronics
+ETP-0043,CircuitNova Component supplier part,EP-9009,JP,JP,A,2024-05-02,2026-05-09,Not found in catalog,electronics
+ETP-0044,CircuitNova Component supplier part,EP-9010,,JP,A,2024-05-02,2026-05-09,Not found in catalog,electronics
+ETP-0045,CircuitNova Component supplier part,EP-9011,,,A,2024-05-12,2026-05-09,Not found in catalog,electronics

@@ -1,0 +1,191 @@
+PHILIPS HACKATHON — PROJECT PROGRESS SUMMARY
+Prepared: 26 November 2026
+Project folder intended: E:\Philips Hackathon
+
+1. PROJECT PURPOSE
+The project is being prepared for a Philips hackathon interview/demo. The intended solution is an agentic AI assistant that answers catalog and quotation-related questions using structured product/pricing data and policy documents.
+
+The key design principle is to use deterministic database tools for catalog facts and price/eligibility checks, and retrieval-augmented generation (RAG) for policy interpretation. The LLM should orchestrate tools and explain results, not invent catalog facts or policy rules.
+
+2. INPUT MATERIALS
+Catalog workbooks inspected:
+- electronics_catalog.xlsx
+- home_appliances_catalog.xlsx
+
+Each workbook contains these sheets:
+- products
+- where_we_sell
+- product_validity
+- price_list
+- third_party_parts
+
+Policy materials:
+- Five policy documents were identified as part of the project inputs. Their contents still need to be ingested and indexed before policy-grounded answers can be demonstrated. Do not invent policy details.
+
+Hackathon problem/setup slides were also used as project context in the earlier discussion.
+
+3. DATA PROFILING — FINDINGS
+Initial profiling found:
+- No exact whole-row duplicates in the inspected sheets.
+- product_id repeats because records can represent multiple options; these repeats are not automatically duplicates.
+- option_id is missing in a substantial number of product, sales, and validity rows.
+- country_of_origin and quotable_countries have missing values in many product rows.
+- service_plan and serviceable_countries are often missing in the sales sheets.
+- Some price records have missing currency and/or cost/list prices.
+- Price keys option_id + business_unit + country had no duplicate key rows in the initial profiling.
+- All price-list option IDs were present in products, but many product options did not have price records. This is not automatically a violation: first apply country eligibility, the sales-sheet has_price flag, business-unit matching, and other applicable conditions.
+- Third-party linked_product_id values had unmatched examples: 11 electronics rows and 18 home-appliance rows. These need investigation, not automatic deletion.
+- Invalid validity intervals were found: 38 electronics rows and 30 home-appliance rows.
+
+Price-status counts recorded during profiling:
+Electronics:
+- Available: 2,097
+- Cost and list price missing: 64
+- List price not refreshed: 16
+
+Home appliances:
+- Available: 2,150
+- Cost and list price missing: 49
+- List price not refreshed: 15
+
+Sales has_price counts:
+Electronics:
+- No: 1,374
+- Yes: 825
+
+Home appliances:
+- No: 1,388
+- Yes: 888
+
+4. RELATIONSHIP / JOIN NOTES
+Option-level joins were profiled after deriving business unit where needed:
+Electronics:
+- products vs sales: 1,978 vs 1,963 distinct product-option keys; 15 products-only, 0 sales-only.
+- products vs validity: 1,978 vs 1,957; 21 products-only, 0 validity-only.
+- sales vs validity: 21 sales-only, 15 validity-only.
+
+Home appliances:
+- products vs sales: 2,051 vs 2,025; 26 products-only, 0 sales-only.
+- products vs validity: 2,051 vs 2,013; 38 products-only, 0 validity-only.
+- sales vs validity: 38 sales-only, 26 validity-only.
+
+Country-list expansion produced very large intermediate combinations and many apparent unmatched price rows. This must be handled carefully. Do not treat every unmatched country-expanded combination as an error without applying the correct eligibility logic.
+
+5. CONFIRMED DEMO / TEST CASES
+Case A — Electronics option EO-10001, Denmark (DK):
+- Price-list record exists for business unit Signal Processing Module and country DK.
+- Price status says “Cost and list price missing”; cost_price and list_price are null.
+- Sales record says has_price = Yes and includes DK in quotable countries.
+- This is a useful source-backed contradiction: sales indicates price availability, but the country-specific price record is missing.
+- The home-appliance workbook has no matching EO-10001 record; this is expected because it belongs to a different catalog family.
+
+Case B — Electronics product EP-1023:
+- Product: CircuitNova Power Management Unit 1023.
+- Product-level origin is NL and export class is EC-1 (the terminal display visually concatenated these values).
+- Multiple option-level records exist. One option, EO-11539, has a missing valid_from and a valid_to value.
+- Do not assume every option inherits the same validity or quote eligibility. Keep product-level export information separate from option-level validity.
+
+Case C — Expired options that still appear in sales:
+- Initial inspection identified 86 electronics option keys and 107 home-appliance option keys for investigation.
+- Expiry must be checked using product_validity.valid_to, not the sales sheet's valid_from.
+- Counts refer to option keys, not necessarily unique products. Null option IDs and join behavior must be handled explicitly.
+
+Case D — Missing vs stale prices:
+- “Cost and list price missing” and “List price not refreshed” are distinct statuses.
+- Stale prices may still have numeric values, but should not automatically be treated as quote-ready.
+- The app should clearly distinguish missing price, stale price, available price, and unresolved eligibility.
+
+6. PROJECT ARCHITECTURE PROPOSED
+A. Data ingestion:
+   - Read the two Excel catalogs.
+   - Normalize column names and identifier formatting.
+   - Parse date columns.
+   - Preserve missing values.
+   - Keep source sheets as separate tables.
+
+B. Structured data layer:
+   - SQLite database for local, fast, deterministic catalog queries.
+   - SQL/Python tools for product lookup, price lookup, validity checks, country eligibility, export fields, and third-party part relationships.
+
+C. Policy knowledge:
+   - Ingest the five policy documents.
+   - Chunk and embed policy text into a vector store.
+   - Retrieve relevant passages and cite the policy source in answers.
+   - Do not substitute general assumptions for absent policy evidence.
+
+D. Agent / orchestration:
+   - Groq-hosted language model using the API key stored locally in .env.
+   - Agent chooses structured tools and policy retrieval as needed.
+   - Tool outputs remain the source of truth for catalog facts.
+
+E. User interface:
+   - Streamlit app for entering a question and displaying answer, evidence, status, and source details.
+
+F. Evaluation:
+   - Use the four demo cases above as initial test prompts.
+   - Check answer correctness, source traceability, and whether the agent avoids unsupported claims.
+
+7. ENVIRONMENT / SETUP NOTES
+Project location:
+E:\Philips Hackathon
+
+Previously confirmed local environment:
+- Python 3.13.14
+- pip 26.3
+- pandas, numpy, openpyxl, streamlit, langchain, chromadb imported successfully
+- Streamlit version 1.67.0
+- A Python virtual environment (.venv) is being used.
+- A Groq API key was created and is stored in .env. Never commit or share .env.
+
+Suggested project layout:
+E:\Philips Hackathon\
+  .venv\
+  data\
+    raw\
+      electronics_catalog.xlsx
+      home_appliances_catalog.xlsx
+    processed\
+    database\
+  documents\
+    policies\
+  src\
+    ingestion\
+    database\
+    rag\
+    agents\
+    tools\
+    evaluation\
+  vector_store\
+  tests\
+  app.py
+  prepare_data.py
+  requirements.txt
+  .env
+  .gitignore
+  README.md
+
+8. CURRENT STATUS — IMPORTANT
+Completed:
+- Catalog workbook sheets and fields inspected.
+- Initial data-quality profiling completed.
+- Join behavior and country-expansion risks identified.
+- Four realistic demo/test cases identified.
+- Environment and high-level architecture discussed.
+- A prepare_data.py script was supplied in the conversation to clean the Excel sheets, export CSVs, and load 10 separate tables into SQLite.
+
+Not yet confirmed:
+- The user has not yet reported that prepare_data.py ran successfully.
+- SQLite database and processed CSVs should be treated as pending until the script is executed and its output checked.
+- Policy documents have not yet been confirmed ingested into a vector store.
+- Catalog tools, agent orchestration, and complete Streamlit demo have not yet been confirmed implemented.
+
+9. IMMEDIATE NEXT STEPS (TIME-PRIORITIZED)
+1. Run python prepare_data.py and resolve any error.
+2. Verify the SQLite database and table names.
+3. Implement a small set of deterministic SQL/Python catalog tools for the four demo cases.
+4. Ingest the five policy documents and retrieve source passages.
+5. Connect the tools and retrieval to the Groq model.
+6. Wire the working flow into Streamlit.
+7. Test the four known cases and prepare a short demo script.
+
+END OF SUMMARY

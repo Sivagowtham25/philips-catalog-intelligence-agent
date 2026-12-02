@@ -1,0 +1,57 @@
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE files
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+logs/
+
+# Build and test artifacts
+.pytest_cache/
+.coverage
+htmlcov/
+dist/
+build/
+
+# Local databases and database backups
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+
+# ChromaDB local vector storage
+chroma_db/
+chroma/
+.chroma/
+
+# Node dependencies and builds
+node_modules/
+frontend/dist/
+
+# Local secrets and certificates
+*.pem
+*.key

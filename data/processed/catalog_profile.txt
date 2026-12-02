@@ -1,0 +1,288 @@
+PHILIPS CATALOG DATA PROFILE
+======================================================================
+Database: E:\Philips Hackathon\data\database\philips_catalog.db
+Total tables: 10
+
+======================================================================
+TABLE: electronics_price_list
+TOTAL ROWS: 2177
+----------------------------------------------------------------------
+COLUMN STRUCTURE:
+- option_id | Type: TEXT | Primary Key: False
+- business_unit | Type: TEXT | Primary Key: False
+- country | Type: TEXT | Primary Key: False
+- region | Type: TEXT | Primary Key: False
+- zone | Type: TEXT | Primary Key: False
+- currency | Type: TEXT | Primary Key: False
+- cost_price | Type: REAL | Primary Key: False
+- list_price | Type: REAL | Primary Key: False
+- price_status | Type: TEXT | Primary Key: False
+- is_npi | Type: TEXT | Primary Key: False
+- source_catalog | Type: TEXT | Primary Key: False
+
+DATA QUALITY:
+- option_id: Missing = 0 (0.00%), Distinct values = 555
+- business_unit: Missing = 0 (0.00%), Distinct values = 5
+- country: Missing = 0 (0.00%), Distinct values = 65
+- region: Missing = 0 (0.00%), Distinct values = 5
+- zone: Missing = 0 (0.00%), Distinct values = 19
+- currency: Missing = 145 (6.66%), Distinct values = 16
+- cost_price: Missing = 64 (2.94%), Distinct values = 2038
+- list_price: Missing = 64 (2.94%), Distinct values = 2042
+- price_status: Missing = 0 (0.00%), Distinct values = 3
+- is_npi: Missing = 0 (0.00%), Distinct values = 2
+- source_catalog: Missing = 0 (0.00%), Distinct values = 1
+
+======================================================================
+TABLE: electronics_product_validity
+TOTAL ROWS: 2196
+----------------------------------------------------------------------
+COLUMN STRUCTURE:
+- product_id | Type: TEXT | Primary Key: False
+- product_name | Type: TEXT | Primary Key: False
+- option_id | Type: TEXT | Primary Key: False
+- option_name | Type: TEXT | Primary Key: False
+- owner_company | Type: TEXT | Primary Key: False
+- business_unit | Type: TEXT | Primary Key: False
+- valid_from | Type: TEXT | Primary Key: False
+- valid_to | Type: TEXT | Primary Key: False
+- source_catalog | Type: TEXT | Primary Key: False
+
+DATA QUALITY:
+- product_id: Missing = 0 (0.00%), Distinct values = 370
+- product_name: Missing = 0 (0.00%), Distinct values = 370
+- option_id: Missing = 239 (10.88%), Distinct values = 1715
+- option_name: Missing = 0 (0.00%), Distinct values = 1895
+- owner_company: Missing = 0 (0.00%), Distinct values = 16
+- business_unit: Missing = 0 (0.00%), Distinct values = 5
+- valid_from: Missing = 2 (0.09%), Distinct values = 318
+- valid_to: Missing = 2 (0.09%), Distinct values = 12
+- source_catalog: Missing = 0 (0.00%), Distinct values = 1
+
+======================================================================
+TABLE: electronics_products
+TOTAL ROWS: 2243
+----------------------------------------------------------------------
+COLUMN STRUCTURE:
+- product_id | Type: TEXT | Primary Key: False
+- product_name | Type: TEXT | Primary Key: False
+- option_id | Type: TEXT | Primary Key: False
+- option_name | Type: TEXT | Primary Key: False
+- item_type | Type: TEXT | Primary Key: False
+- business_unit | Type: TEXT | Primary Key: False
+- country_of_origin | Type: TEXT | Primary Key: False
+- export_class | Type: TEXT | Primary Key: False
+- quotable_countries | Type: TEXT | Primary Key: False
+- source_catalog | Type: TEXT | Primary Key: False
+
+DATA QUALITY:
+- product_id: Missing = 0 (0.00%), Distinct values = 400
+- product_name: Missing = 0 (0.00%), Distinct values = 400
+- option_id: Missing = 265 (11.81%), Distinct values = 1735
+- option_name: Missing = 0 (0.00%), Distinct values = 1915
+- item_type: Missing = 0 (0.00%), Distinct values = 10
+- business_unit: Missing = 0 (0.00%), Distinct values = 5
+- country_of_origin: Missing = 1388 (61.88%), Distinct values = 30
+- export_class: Missing = 0 (0.00%), Distinct values = 3
+- quotable_countries: Missing = 663 (29.56%), Distinct values = 274
+- source_catalog: Missing = 0 (0.00%), Distinct values = 1
+
+======================================================================
+TABLE: electronics_third_party_parts
+TOTAL ROWS: 45
+----------------------------------------------------------------------
+COLUMN STRUCTURE:
+- item_id | Type: TEXT | Primary Key: False
+- description | Type: TEXT | Primary Key: False
+- linked_product_id | Type: TEXT | Primary Key: False
+- country_of_origin | Type: TEXT | Primary Key: False
+- distribution_countries | Type: TEXT | Primary Key: False
+- revision | Type: TEXT | Primary Key: False
+- created_on | Type: TEXT | Primary Key: False
+- updated_on | Type: TEXT | Primary Key: False
+- catalog_status | Type: TEXT | Primary Key: False
+- source_catalog | Type: TEXT | Primary Key: False
+
+DATA QUALITY:
+- item_id: Missing = 0 (0.00%), Distinct values = 45
+- description: Missing = 0 (0.00%), Distinct values = 6
+- linked_product_id: Missing = 0 (0.00%), Distinct values = 45
+- country_of_origin: Missing = 7 (15.56%), Distinct values = 17
+- distribution_countries: Missing = 7 (15.56%), Distinct values = 21
+- revision: Missing = 0 (0.00%), Distinct values = 5
+- created_on: Missing = 0 (0.00%), Distinct values = 35
+- updated_on: Missing = 0 (0.00%), Distinct values = 7
+- catalog_status: Missing = 0 (0.00%), Distinct values = 3
+- source_catalog: Missing = 0 (0.00%), Distinct values = 1
+
+======================================================================
+TABLE: electronics_where_we_sell
+TOTAL ROWS: 2199
+----------------------------------------------------------------------
+COLUMN STRUCTURE:
+- product_id | Type: TEXT | Primary Key: False
+- product_name | Type: TEXT | Primary Key: False
+- option_id | Type: TEXT | Primary Key: False
+- option_name | Type: TEXT | Primary Key: False
+- has_price | Type: TEXT | Primary Key: False
+- valid_from | Type: TEXT | Primary Key: False
+- quotable_countries | Type: TEXT | Primary Key: False
+- serviceability | Type: TEXT | Primary Key: False
+- service_plan | Type: TEXT | Primary Key: False
+- serviceable_countries | Type: TEXT | Primary Key: False
+- source_catalog | Type: TEXT | Primary Key: False
+
+DATA QUALITY:
+- product_id: Missing = 0 (0.00%), Distinct values = 370
+- product_name: Missing = 0 (0.00%), Distinct values = 370
+- option_id: Missing = 236 (10.73%), Distinct values = 1720
+- option_name: Missing = 0 (0.00%), Distinct values = 1900
+- has_price: Missing = 0 (0.00%), Distinct values = 2
+- valid_from: Missing = 0 (0.00%), Distinct values = 119
+- quotable_countries: Missing = 0 (0.00%), Distinct values = 325
+- serviceability: Missing = 0 (0.00%), Distinct values = 2
+- service_plan: Missing = 1993 (90.63%), Distinct values = 18
+- serviceable_countries: Missing = 1993 (90.63%), Distinct values = 11
+- source_catalog: Missing = 0 (0.00%), Distinct values = 1
+
+======================================================================
+TABLE: home_appliances_price_list
+TOTAL ROWS: 2214
+----------------------------------------------------------------------
+COLUMN STRUCTURE:
+- option_id | Type: TEXT | Primary Key: False
+- business_unit | Type: TEXT | Primary Key: False
+- country | Type: TEXT | Primary Key: False
+- region | Type: TEXT | Primary Key: False
+- zone | Type: TEXT | Primary Key: False
+- currency | Type: TEXT | Primary Key: False
+- cost_price | Type: REAL | Primary Key: False
+- list_price | Type: REAL | Primary Key: False
+- price_status | Type: TEXT | Primary Key: False
+- is_npi | Type: TEXT | Primary Key: False
+- source_catalog | Type: TEXT | Primary Key: False
+
+DATA QUALITY:
+- option_id: Missing = 0 (0.00%), Distinct values = 585
+- business_unit: Missing = 0 (0.00%), Distinct values = 5
+- country: Missing = 0 (0.00%), Distinct values = 65
+- region: Missing = 0 (0.00%), Distinct values = 5
+- zone: Missing = 0 (0.00%), Distinct values = 19
+- currency: Missing = 145 (6.55%), Distinct values = 16
+- cost_price: Missing = 50 (2.26%), Distinct values = 2055
+- list_price: Missing = 50 (2.26%), Distinct values = 2062
+- price_status: Missing = 0 (0.00%), Distinct values = 3
+- is_npi: Missing = 0 (0.00%), Distinct values = 2
+- source_catalog: Missing = 0 (0.00%), Distinct values = 1
+
+======================================================================
+TABLE: home_appliances_product_validity
+TOTAL ROWS: 2264
+----------------------------------------------------------------------
+COLUMN STRUCTURE:
+- product_id | Type: TEXT | Primary Key: False
+- product_name | Type: TEXT | Primary Key: False
+- option_id | Type: TEXT | Primary Key: False
+- option_name | Type: TEXT | Primary Key: False
+- owner_company | Type: TEXT | Primary Key: False
+- business_unit | Type: TEXT | Primary Key: False
+- valid_from | Type: TEXT | Primary Key: False
+- valid_to | Type: TEXT | Primary Key: False
+- source_catalog | Type: TEXT | Primary Key: False
+
+DATA QUALITY:
+- product_id: Missing = 0 (0.00%), Distinct values = 370
+- product_name: Missing = 0 (0.00%), Distinct values = 370
+- option_id: Missing = 251 (11.09%), Distinct values = 1714
+- option_name: Missing = 0 (0.00%), Distinct values = 1898
+- owner_company: Missing = 0 (0.00%), Distinct values = 18
+- business_unit: Missing = 0 (0.00%), Distinct values = 5
+- valid_from: Missing = 1 (0.04%), Distinct values = 314
+- valid_to: Missing = 1 (0.04%), Distinct values = 11
+- source_catalog: Missing = 0 (0.00%), Distinct values = 1
+
+======================================================================
+TABLE: home_appliances_products
+TOTAL ROWS: 2331
+----------------------------------------------------------------------
+COLUMN STRUCTURE:
+- product_id | Type: TEXT | Primary Key: False
+- product_name | Type: TEXT | Primary Key: False
+- option_id | Type: TEXT | Primary Key: False
+- option_name | Type: TEXT | Primary Key: False
+- item_type | Type: TEXT | Primary Key: False
+- business_unit | Type: TEXT | Primary Key: False
+- country_of_origin | Type: TEXT | Primary Key: False
+- export_class | Type: TEXT | Primary Key: False
+- quotable_countries | Type: TEXT | Primary Key: False
+- source_catalog | Type: TEXT | Primary Key: False
+
+DATA QUALITY:
+- product_id: Missing = 0 (0.00%), Distinct values = 400
+- product_name: Missing = 0 (0.00%), Distinct values = 400
+- option_id: Missing = 280 (12.01%), Distinct values = 1746
+- option_name: Missing = 0 (0.00%), Distinct values = 1935
+- item_type: Missing = 0 (0.00%), Distinct values = 10
+- business_unit: Missing = 0 (0.00%), Distinct values = 5
+- country_of_origin: Missing = 1350 (57.92%), Distinct values = 28
+- export_class: Missing = 0 (0.00%), Distinct values = 3
+- quotable_countries: Missing = 701 (30.07%), Distinct values = 295
+- source_catalog: Missing = 0 (0.00%), Distinct values = 1
+
+======================================================================
+TABLE: home_appliances_third_party_parts
+TOTAL ROWS: 51
+----------------------------------------------------------------------
+COLUMN STRUCTURE:
+- item_id | Type: TEXT | Primary Key: False
+- description | Type: TEXT | Primary Key: False
+- linked_product_id | Type: TEXT | Primary Key: False
+- country_of_origin | Type: TEXT | Primary Key: False
+- distribution_countries | Type: TEXT | Primary Key: False
+- revision | Type: TEXT | Primary Key: False
+- created_on | Type: TEXT | Primary Key: False
+- updated_on | Type: TEXT | Primary Key: False
+- catalog_status | Type: TEXT | Primary Key: False
+- source_catalog | Type: TEXT | Primary Key: False
+
+DATA QUALITY:
+- item_id: Missing = 0 (0.00%), Distinct values = 51
+- description: Missing = 0 (0.00%), Distinct values = 6
+- linked_product_id: Missing = 0 (0.00%), Distinct values = 51
+- country_of_origin: Missing = 4 (7.84%), Distinct values = 16
+- distribution_countries: Missing = 7 (13.73%), Distinct values = 27
+- revision: Missing = 0 (0.00%), Distinct values = 6
+- created_on: Missing = 0 (0.00%), Distinct values = 34
+- updated_on: Missing = 0 (0.00%), Distinct values = 8
+- catalog_status: Missing = 0 (0.00%), Distinct values = 3
+- source_catalog: Missing = 0 (0.00%), Distinct values = 1
+
+======================================================================
+TABLE: home_appliances_where_we_sell
+TOTAL ROWS: 2276
+----------------------------------------------------------------------
+COLUMN STRUCTURE:
+- product_id | Type: TEXT | Primary Key: False
+- product_name | Type: TEXT | Primary Key: False
+- option_id | Type: TEXT | Primary Key: False
+- option_name | Type: TEXT | Primary Key: False
+- has_price | Type: TEXT | Primary Key: False
+- valid_from | Type: TEXT | Primary Key: False
+- quotable_countries | Type: TEXT | Primary Key: False
+- serviceability | Type: TEXT | Primary Key: False
+- service_plan | Type: TEXT | Primary Key: False
+- serviceable_countries | Type: TEXT | Primary Key: False
+- source_catalog | Type: TEXT | Primary Key: False
+
+DATA QUALITY:
+- product_id: Missing = 0 (0.00%), Distinct values = 370
+- product_name: Missing = 0 (0.00%), Distinct values = 370
+- option_id: Missing = 251 (11.03%), Distinct values = 1720
+- option_name: Missing = 0 (0.00%), Distinct values = 1909
+- has_price: Missing = 0 (0.00%), Distinct values = 2
+- valid_from: Missing = 0 (0.00%), Distinct values = 112
+- quotable_countries: Missing = 0 (0.00%), Distinct values = 333
+- serviceability: Missing = 0 (0.00%), Distinct values = 2
+- service_plan: Missing = 2089 (91.78%), Distinct values = 18
+- serviceable_countries: Missing = 2089 (91.78%), Distinct values = 9
+- source_catalog: Missing = 0 (0.00%), Distinct values = 1

@@ -1,0 +1,2178 @@
+option_id,business_unit,country,region,zone,currency,cost_price,list_price,price_status,is_npi,source_catalog
+EO-11701,Power Management Unit,US,NAR,US,USD,49.48,123.7,Available,No,electronics
+EO-11107,Power Management Unit,CA,NAR,CANADA,CAD,464.96,909.84,Available,No,electronics
+EO-11134,Network Interface Module,SG,Growth,APAC,SGD,9404.12,13438.49,Available,No,electronics
+EO-11107,Power Management Unit,DO,Growth,LATAM,USD,496.45,709.42,Available,No,electronics
+EO-11134,Network Interface Module,CG,EMEA,AFRICA,EUR,2774.41,3964.64,Available,No,electronics
+EO-11107,Power Management Unit,CL,Growth,LATAM,USD,241.75,345.47,Available,No,electronics
+EO-11186,Network Interface Module,GE,EMEA,RCA,EUR,144.31,206.22,Available,No,electronics
+EO-11701,Power Management Unit,GE,EMEA,RCA,EUR,44.7,63.88,Available,No,electronics
+EO-11134,Network Interface Module,GR,EMEA,IIG,EUR,6502.82,9292.53,Available,No,electronics
+EO-11106,Power Management Unit,GR,EMEA,IIG,EUR,462.13,660.39,Available,No,electronics
+EO-11186,Network Interface Module,IQ,EMEA,MET,USD,249.2,356.1,Available,No,electronics
+EO-11186,Network Interface Module,EG,Growth,MET,USD,264.51,377.98,Available,No,electronics
+EO-11701,Power Management Unit,EG,Growth,MET,USD,84.23,120.37,Available,No,electronics
+EO-11107,Power Management Unit,IE,EMEA,UKI,EUR,465.51,665.21,Available,No,electronics
+EO-11701,Power Management Unit,ZA,Growth,AFR,USD,49.82,71.19,Available,No,electronics
+EO-11134,Network Interface Module,AE,Growth,MET,USD,5936.55,8483.32,Available,No,electronics
+EO-11186,Network Interface Module,PH,Growth,APAC,USD,93.62,133.79,Available,No,electronics
+EO-11106,Power Management Unit,IR,EMEA,MET,EUR,559.46,799.47,Available,No,electronics
+EO-11678,Power Management Unit,MY,Growth,APAC,MYR,4134.61,5908.35,Available,No,electronics
+EO-11682,Power Management Unit,RU,EMEA,RCA,EUR,1924.28,4248.8,Available,No,electronics
+EO-11685,Power Management Unit,RU,EMEA,RCA,EUR,712.0,1572.1,Available,No,electronics
+EO-11679,Power Management Unit,ZA,Growth,AFR,USD,1067.18,1525.01,Available,No,electronics
+EO-11678,Power Management Unit,ZA,Growth,AFR,USD,642.65,918.36,Available,No,electronics
+EO-11677,Power Management Unit,PH,Growth,APAC,USD,880.21,1257.82,Available,No,electronics
+EO-11692,Power Management Unit,PH,Growth,APAC,USD,141.61,202.36,Available,No,electronics
+EO-11683,Power Management Unit,PE,Growth,LATAM,USD,1472.62,2104.36,Available,No,electronics
+EO-11682,Power Management Unit,IR,EMEA,MET,EUR,2288.54,3270.32,Available,No,electronics
+EO-11683,Power Management Unit,IR,EMEA,MET,EUR,1716.86,2453.4,Available,No,electronics
+EO-11692,Power Management Unit,IL,EMEA,IIG,USD,91.53,130.79,Available,No,electronics
+EO-11692,Power Management Unit,ID,Growth,APAC,USD,47.64,68.08,Available,No,electronics
+EO-11684,Power Management Unit,ID,Growth,APAC,USD,1513.14,2162.28,Available,No,electronics
+EO-11686,Power Management Unit,EC,Growth,LATAM,USD,1608.93,2299.16,Available,No,electronics
+EO-11677,Power Management Unit,EC,Growth,LATAM,USD,702.48,1003.84,Available,No,electronics
+EO-11677,Power Management Unit,YE,EMEA,MET,USD,1021.67,1459.97,Available,No,electronics
+EO-11201,Power Management Unit,VN,Growth,APAC,USD,2963.74,4235.18,Available,No,electronics
+EO-11692,Power Management Unit,VN,Growth,APAC,USD,89.82,128.34,Available,No,electronics
+EO-11679,Power Management Unit,TR,Growth,MET,EUR,768.84,1098.67,Available,No,electronics
+EO-11677,Power Management Unit,TR,Growth,MET,EUR,374.45,535.09,Available,No,electronics
+EO-11684,Power Management Unit,TR,Growth,MET,EUR,1537.52,2197.12,Available,No,electronics
+EO-11204,Power Management Unit,TN,EMEA,AFRICA,USD,865.94,1237.42,Available,No,electronics
+EO-11693,Power Management Unit,SE,EMEA,Nordics,SEK,4562.89,6520.37,Available,No,electronics
+EO-11683,Power Management Unit,SE,EMEA,Nordics,SEK,12399.12,17718.35,Available,No,electronics
+EO-11685,Power Management Unit,SA,Growth,MET,USD,640.68,915.53,Available,No,electronics
+EO-11680,Power Management Unit,RO,EMEA,CEE,EUR,863.99,1234.64,Available,No,electronics
+EO-11692,Power Management Unit,RO,EMEA,CEE,EUR,43.58,62.28,Available,No,electronics
+EO-11202,Power Management Unit,PT,EMEA,Iberia,EUR,5536.37,7911.47,Available,No,electronics
+EO-11685,Power Management Unit,PT,EMEA,Iberia,EUR,917.0,1310.39,Available,No,electronics
+EO-11684,Power Management Unit,PT,EMEA,Iberia,EUR,1966.03,2809.45,Available,No,electronics
+EO-11686,Power Management Unit,PS,EMEA,MET,USD,1684.71,2407.46,Available,No,electronics
+EO-11686,Power Management Unit,PR,Growth,LATAM,USD,2430.54,3473.24,Available,No,electronics
+EO-11684,Power Management Unit,PR,Growth,LATAM,USD,1349.86,1928.95,Available,No,electronics
+EO-11679,Power Management Unit,NZ,Growth,APAC,NZD,1343.58,1919.98,Available,No,electronics
+EO-11686,Power Management Unit,NZ,Growth,APAC,NZD,3253.81,4649.7,Available,No,electronics
+EO-11678,Power Management Unit,NZ,Growth,APAC,NZD,1430.08,2043.58,Available,No,electronics
+EO-11204,Power Management Unit,NO,EMEA,Nordics,NOK,10648.97,15217.39,Available,No,electronics
+EO-11202,Power Management Unit,NL,EMEA,BNL,EUR,3757.89,5370.03,Available,No,electronics
+EO-11677,Power Management Unit,MX,Growth,LATAM,USD,568.31,812.11,Available,No,electronics
+EO-11203,Power Management Unit,LY,EMEA,AFRICA,USD,180.65,258.15,Available,No,electronics
+EO-11201,Power Management Unit,LY,EMEA,AFRICA,USD,1223.05,1747.74,Available,No,electronics
+EO-11685,Power Management Unit,LY,EMEA,AFRICA,USD,831.52,1188.24,Available,No,electronics
+EO-11692,Power Management Unit,KZ,EMEA,RCA,EUR,104.59,149.45,Available,No,electronics
+EO-11687,Power Management Unit,IQ,EMEA,MET,USD,1070.19,1529.3,Available,No,electronics
+EO-11686,Power Management Unit,IN,Growth,ISC,USD,1325.49,1894.12,Available,No,electronics
+EO-11684,Power Management Unit,IN,Growth,ISC,USD,1188.22,1697.97,Available,No,electronics
+EO-11679,Power Management Unit,IE,EMEA,UKI,EUR,1004.96,1436.09,Available,No,electronics
+EO-11686,Power Management Unit,IE,EMEA,UKI,EUR,1279.7,1828.69,Available,No,electronics
+EO-11678,Power Management Unit,HU,EMEA,CEE,EUR,1199.27,1713.77,Available,No,electronics
+EO-11683,Power Management Unit,HK,GRC,GRC,HKD,18059.63,45147.83,Available,No,electronics
+EO-11686,Power Management Unit,GT,Growth,LATAM,USD,1455.78,2080.31,Available,No,electronics
+EO-11678,Power Management Unit,GT,Growth,LATAM,USD,859.7,1228.51,Available,No,electronics
+EO-11203,Power Management Unit,GR,EMEA,IIG,EUR,412.08,588.87,Available,No,electronics
+EO-11200,Power Management Unit,GR,EMEA,IIG,EUR,3326.19,4753.13,Available,No,electronics
+EO-11682,Power Management Unit,GR,EMEA,IIG,EUR,1764.86,2521.99,Available,No,electronics
+EO-11687,Power Management Unit,GE,EMEA,RCA,EUR,1786.34,2552.69,Available,No,electronics
+EO-11203,Power Management Unit,GB,EMEA,UKI,GBP,313.0,447.27,Available,No,electronics
+EO-11677,Power Management Unit,FR,EMEA,France,EUR,714.42,1020.9,Available,No,electronics
+EO-11201,Power Management Unit,FI,EMEA,Nordics,EUR,3071.24,4388.8,Available,No,electronics
+EO-11693,Power Management Unit,FI,EMEA,Nordics,EUR,418.34,597.81,Available,No,electronics
+EO-11680,Power Management Unit,FI,EMEA,Nordics,EUR,980.97,1401.81,Available,No,electronics
+EO-11686,Power Management Unit,EG,Growth,MET,USD,1991.32,2845.61,Available,No,electronics
+EO-11679,Power Management Unit,DE,EMEA,DACH,EUR,854.27,1220.76,Available,No,electronics
+EO-11680,Power Management Unit,DE,EMEA,DACH,EUR,727.29,1039.3,Available,No,electronics
+EO-11687,Power Management Unit,DE,EMEA,DACH,EUR,1285.66,1837.2,Available,No,electronics
+EO-11683,Power Management Unit,CL,Growth,LATAM,USD,543.62,776.83,Available,No,electronics
+EO-11684,Power Management Unit,CH,EMEA,DACH,CHF,2704.33,3864.48,Available,No,electronics
+EO-11679,Power Management Unit,CG,EMEA,AFRICA,EUR,1075.82,1537.36,Available,No,electronics
+EO-11202,Power Management Unit,BE,EMEA,BNL,EUR,5391.72,7704.77,Available,No,electronics
+EO-11693,Power Management Unit,BE,EMEA,BNL,EUR,437.78,625.6,Available,No,electronics
+EO-11683,Power Management Unit,BE,EMEA,BNL,EUR,1180.82,1687.39,Available,No,electronics
+EO-11678,Power Management Unit,BE,EMEA,BNL,EUR,1460.13,2086.53,Available,No,electronics
+EO-11201,Power Management Unit,AU,Growth,APAC,AUD,2153.32,3077.09,Available,No,electronics
+EO-11202,Power Management Unit,AU,Growth,APAC,AUD,6486.67,9269.45,Available,No,electronics
+EO-11201,Power Management Unit,AT,EMEA,DACH,EUR,2183.05,3119.57,Available,No,electronics
+EO-11200,Power Management Unit,AR,Growth,LATAM,USD,2845.14,4065.71,Available,No,electronics
+EO-11200,Power Management Unit,AL,EMEA,CEE,EUR,2668.65,3813.49,Available,No,electronics
+EO-11693,Power Management Unit,AL,EMEA,CEE,EUR,381.41,545.04,Available,No,electronics
+EO-11686,Power Management Unit,AE,Growth,MET,USD,2348.37,3355.82,Available,No,electronics
+EO-11684,Power Management Unit,AE,Growth,MET,USD,2304.3,3292.84,Available,No,electronics
+EO-11683,Power Management Unit,CA,NAR,CANADA,CAD,1395.33,2887.78,Available,No,electronics
+EO-11153,Signal Processing Module,US,NAR,US,USD,603.35,1677.33,Available,No,electronics
+EO-11153,Signal Processing Module,DO,Growth,LATAM,USD,135.16,193.14,Available,No,electronics
+EO-11152,Signal Processing Module,FI,EMEA,Nordics,EUR,454.79,649.89,Available,No,electronics
+EO-11152,Signal Processing Module,HU,EMEA,CEE,EUR,451.53,645.23,Available,No,electronics
+EO-11154,Signal Processing Module,KE,Growth,MET,USD,1085.9,1551.75,Available,No,electronics
+EO-11154,Signal Processing Module,KZ,EMEA,RCA,EUR,1113.12,1590.64,Available,No,electronics
+EO-11151,Signal Processing Module,LY,EMEA,AFRICA,USD,674.49,963.84,Available,No,electronics
+EO-11154,Signal Processing Module,PH,Growth,APAC,USD,2115.37,3022.85,Available,No,electronics
+EO-11152,Signal Processing Module,PT,EMEA,Iberia,EUR,494.05,706.0,Available,No,electronics
+EO-11151,Signal Processing Module,PT,EMEA,Iberia,EUR,477.43,682.24,Available,No,electronics
+EO-11153,Signal Processing Module,RO,EMEA,CEE,EUR,159.9,228.49,Available,No,electronics
+EO-11152,Signal Processing Module,SA,Growth,MET,USD,219.56,313.76,Available,No,electronics
+EO-11152,Signal Processing Module,SE,EMEA,Nordics,SEK,4270.35,6102.33,Available,No,electronics
+EO-11151,Signal Processing Module,SG,Growth,APAC,SGD,475.56,679.58,Available,No,electronics
+EO-11154,Signal Processing Module,TN,EMEA,AFRICA,USD,1334.47,1906.96,Available,No,electronics
+EO-11154,Signal Processing Module,ZA,Growth,AFR,USD,904.12,1291.99,Available,No,electronics
+EO-11156,Network Interface Module,US,NAR,US,USD,3333.69,9267.66,Available,No,electronics
+EO-11206,Network Interface Module,US,NAR,US,USD,7548.2,20984.0,Available,No,electronics
+EO-11515,Network Interface Module,US,NAR,US,USD,60.86,169.2,Available,No,electronics
+EO-11513,Network Interface Module,CA,NAR,CANADA,CAD,10850.6,19728.55,Available,No,electronics
+EO-11514,Network Interface Module,PR,Growth,LATAM,USD,6906.58,9869.51,Available,No,electronics
+EO-11512,Network Interface Module,AR,Growth,LATAM,USD,24.95,35.65,Available,No,electronics
+EO-11518,Network Interface Module,AR,Growth,LATAM,USD,2426.74,3467.81,Available,No,electronics
+EO-11206,Network Interface Module,AT,EMEA,DACH,EUR,7023.22,10036.18,Available,No,electronics
+EO-11158,Network Interface Module,AU,Growth,APAC,AUD,4151.67,5932.73,Available,No,electronics
+EO-11516,Network Interface Module,AU,Growth,APAC,AUD,5744.39,8208.75,Available,No,electronics
+EO-11518,Network Interface Module,BE,EMEA,BNL,EUR,2961.06,4231.36,Available,No,electronics
+EO-11159,Network Interface Module,BR,Growth,LATAM,USD,1890.06,2700.89,Available,No,electronics
+EO-11159,Network Interface Module,CG,EMEA,AFRICA,EUR,2249.91,3215.12,Available,No,electronics
+EO-11158,Network Interface Module,CH,EMEA,DACH,CHF,1956.44,2795.75,Available,No,electronics
+EO-11519,Network Interface Module,CH,EMEA,DACH,CHF,1052.75,1504.39,Available,No,electronics
+EO-11206,Network Interface Module,CL,Growth,LATAM,USD,10970.15,15676.35,Available,No,electronics
+EO-11519,Network Interface Module,CL,Growth,LATAM,USD,1331.8,1903.14,Available,No,electronics
+EO-11156,Network Interface Module,CO,Growth,LATAM,USD,3511.81,5018.38,Available,No,electronics
+EO-11517,Network Interface Module,CZ,EMEA,CEE,EUR,1957.99,2797.97,Available,No,electronics
+EO-11519,Network Interface Module,DE,EMEA,DACH,EUR,1187.12,1696.39,Available,No,electronics
+EO-11161,Network Interface Module,DK,EMEA,Nordics,DKK,1165.39,1665.35,Available,No,electronics
+EO-11516,Network Interface Module,DK,EMEA,Nordics,DKK,13558.32,19374.84,Available,No,electronics
+EO-11161,Network Interface Module,DO,Growth,LATAM,USD,319.56,456.66,Available,No,electronics
+EO-11515,Network Interface Module,DO,Growth,LATAM,USD,122.38,174.88,Available,No,electronics
+EO-11516,Network Interface Module,DO,Growth,LATAM,USD,4129.52,5901.09,Available,No,electronics
+EO-11155,Network Interface Module,EC,Growth,LATAM,USD,17201.35,24580.73,Available,No,electronics
+EO-11512,Network Interface Module,EC,Growth,LATAM,USD,25.01,35.74,Available,No,electronics
+EO-11518,Network Interface Module,EC,Growth,LATAM,USD,2191.87,3132.19,Available,No,electronics
+EO-11161,Network Interface Module,ES,EMEA,Iberia,EUR,448.3,640.61,Available,No,electronics
+EO-11156,Network Interface Module,ES,EMEA,Iberia,EUR,3305.97,4724.23,Available,No,electronics
+EO-11519,Network Interface Module,ES,EMEA,Iberia,EUR,1578.7,2255.95,Available,No,electronics
+EO-11517,Network Interface Module,FI,EMEA,Nordics,EUR,1731.4,2474.17,Available,No,electronics
+EO-11514,Network Interface Module,FR,EMEA,France,EUR,4665.08,6666.4,Available,No,electronics
+EO-11518,Network Interface Module,FR,EMEA,France,EUR,2492.18,3561.32,Available,No,electronics
+EO-11517,Network Interface Module,GB,EMEA,UKI,GBP,1875.1,2679.52,Available,No,electronics
+EO-11156,Network Interface Module,GE,EMEA,RCA,EUR,1857.86,2654.88,Available,No,electronics
+EO-11518,Network Interface Module,GR,EMEA,IIG,EUR,868.37,1240.9,Available,No,electronics
+EO-11518,Network Interface Module,GT,Growth,LATAM,USD,1136.93,1624.68,Available,No,electronics
+EO-11512,Network Interface Module,HK,GRC,GRC,HKD,395.38,986.15,Available,No,electronics
+EO-11206,Network Interface Module,HU,EMEA,CEE,EUR,5387.52,7698.77,Available,No,electronics
+EO-11155,Network Interface Module,IE,EMEA,UKI,EUR,15224.67,21756.05,Available,No,electronics
+EO-11519,Network Interface Module,IN,Growth,ISC,USD,376.44,537.93,Available,No,electronics
+EO-11516,Network Interface Module,IN,Growth,ISC,USD,3305.57,4723.66,Available,No,electronics
+EO-11161,Network Interface Module,KZ,EMEA,RCA,EUR,170.04,242.99,Available,No,electronics
+EO-11155,Network Interface Module,MX,Growth,LATAM,USD,14529.79,20763.07,Available,No,electronics
+EO-11206,Network Interface Module,MX,Growth,LATAM,USD,7042.33,10063.49,Available,No,electronics
+EO-11519,Network Interface Module,MX,Growth,LATAM,USD,708.16,1011.96,Available,No,electronics
+EO-11517,Network Interface Module,MY,Growth,APAC,MYR,6711.92,9591.33,Available,No,electronics
+EO-11206,Network Interface Module,MY,Growth,APAC,MYR,24993.89,35716.28,Available,No,electronics
+EO-11518,Network Interface Module,MY,Growth,APAC,MYR,10791.73,15421.37,Available,No,electronics
+EO-11159,Network Interface Module,NO,EMEA,Nordics,NOK,25108.04,35879.39,Available,No,electronics
+EO-11516,Network Interface Module,NO,EMEA,Nordics,NOK,37884.84,54137.44,Available,No,electronics
+EO-11155,Network Interface Module,NZ,Growth,APAC,NZD,19213.0,27455.37,Available,No,electronics
+EO-11206,Network Interface Module,NZ,Growth,APAC,NZD,17724.22,25327.9,Available,No,electronics
+EO-11155,Network Interface Module,PE,Growth,LATAM,USD,15983.85,22840.92,Available,No,electronics
+EO-11512,Network Interface Module,PE,Growth,LATAM,USD,35.79,51.15,Available,No,electronics
+EO-11206,Network Interface Module,PL,EMEA,CEE,EUR,10730.77,15334.26,Available,No,electronics
+EO-11514,Network Interface Module,PL,EMEA,CEE,EUR,5724.67,8180.55,Available,No,electronics
+EO-11517,Network Interface Module,PT,EMEA,Iberia,EUR,1177.4,1682.5,Available,No,electronics
+EO-11515,Network Interface Module,PT,EMEA,Iberia,EUR,76.25,108.96,Available,No,electronics
+EO-11157,Network Interface Module,SA,Growth,MET,USD,4104.08,5864.73,Available,No,electronics
+EO-11519,Network Interface Module,SA,Growth,MET,USD,1172.81,1675.95,Available,No,electronics
+EO-11515,Network Interface Module,SA,Growth,MET,USD,35.99,51.43,Available,No,electronics
+EO-11517,Network Interface Module,SE,EMEA,Nordics,SEK,25102.39,35871.31,Available,No,electronics
+EO-11519,Network Interface Module,SE,EMEA,Nordics,SEK,16494.85,23571.15,Available,No,electronics
+EO-11514,Network Interface Module,SE,EMEA,Nordics,SEK,56281.87,80426.8,Available,No,electronics
+EO-11156,Network Interface Module,SG,Growth,APAC,SGD,5019.44,7172.79,Available,No,electronics
+EO-11159,Network Interface Module,TH,Growth,APAC,THB,53177.37,75990.45,Available,No,electronics
+EO-11517,Network Interface Module,TN,EMEA,AFRICA,USD,2205.99,3152.37,Available,No,electronics
+EO-11516,Network Interface Module,TN,EMEA,AFRICA,USD,3681.6,5261.01,Available,No,electronics
+EO-11161,Network Interface Module,TW,GRC,GRC,TWD,4660.98,35559.8,Available,No,electronics
+EO-11156,Network Interface Module,VE,Growth,LATAM,USD,2494.55,3564.72,Available,No,electronics
+EO-11519,Network Interface Module,VE,Growth,LATAM,USD,1348.46,1926.94,Available,No,electronics
+EO-11156,Network Interface Module,VN,Growth,APAC,USD,2423.38,3463.0,Available,No,electronics
+EO-11155,Network Interface Module,YE,EMEA,MET,USD,24053.99,34373.16,Available,No,electronics
+EO-11156,Network Interface Module,ID,Growth,APAC,USD,1573.85,2249.03,Available,No,electronics
+EO-11515,Network Interface Module,ID,Growth,APAC,USD,111.01,158.65,Available,No,electronics
+EO-11518,Network Interface Module,ID,Growth,APAC,USD,1642.55,2347.2,Available,No,electronics
+EO-11519,Network Interface Module,ZA,Growth,AFR,USD,864.3,1235.09,Available,No,electronics
+EO-11512,Network Interface Module,ZA,Growth,AFR,USD,34.83,49.77,Available,No,electronics
+EO-11161,Network Interface Module,RU,EMEA,RCA,EUR,166.78,368.24,Available,No,electronics
+EO-11667,Signal Processing Module,AR,Growth,LATAM,USD,14175.34,20256.56,Available,No,electronics
+EO-11667,Signal Processing Module,AT,EMEA,DACH,EUR,13945.31,19927.84,Available,No,electronics
+EO-11197,Signal Processing Module,BE,EMEA,BNL,EUR,4054.16,5793.4,Available,No,electronics
+EO-11131,Signal Processing Module,CG,EMEA,AFRICA,EUR,2058.54,2941.66,Available,No,electronics
+EO-11197,Signal Processing Module,CO,Growth,LATAM,USD,6020.3,8603.0,Available,No,electronics
+EO-11663,Signal Processing Module,CO,Growth,LATAM,USD,0.64,0.92,Available,No,electronics
+EO-11195,Signal Processing Module,CZ,EMEA,CEE,EUR,6280.8,8975.26,Available,No,electronics
+EO-11197,Signal Processing Module,CZ,EMEA,CEE,EUR,4019.8,5744.29,Available,No,electronics
+EO-11193,Signal Processing Module,DE,EMEA,DACH,EUR,4687.07,6697.82,Available,No,electronics
+EO-11197,Signal Processing Module,DE,EMEA,DACH,EUR,3018.57,4313.53,Available,No,electronics
+EO-11664,Signal Processing Module,DE,EMEA,DACH,EUR,22124.16,31615.42,Available,No,electronics
+EO-11196,Signal Processing Module,FI,EMEA,Nordics,EUR,2963.91,4235.43,Available,No,electronics
+EO-11663,Signal Processing Module,FI,EMEA,Nordics,EUR,1.04,1.49,Available,No,electronics
+EO-11197,Signal Processing Module,FR,EMEA,France,EUR,7157.67,10228.32,Available,No,electronics
+EO-11194,Signal Processing Module,GB,EMEA,UKI,GBP,5232.64,7477.44,Available,No,electronics
+EO-11194,Signal Processing Module,GR,EMEA,IIG,EUR,11417.15,16315.11,Available,No,electronics
+EO-11196,Signal Processing Module,GT,Growth,LATAM,USD,3079.02,4399.92,Available,No,electronics
+EO-11193,Signal Processing Module,IE,EMEA,UKI,EUR,5965.1,8524.14,Available,No,electronics
+EO-11667,Signal Processing Module,IE,EMEA,UKI,EUR,16365.42,23386.19,Available,No,electronics
+EO-11133,Signal Processing Module,IN,Growth,ISC,USD,5477.55,7827.42,Available,No,electronics
+EO-11663,Signal Processing Module,IN,Growth,ISC,USD,0.71,1.02,Available,No,electronics
+EO-11197,Signal Processing Module,IQ,EMEA,MET,USD,6235.95,8911.18,Available,No,electronics
+EO-11194,Signal Processing Module,IT,EMEA,IIG,EUR,11476.25,16399.57,Available,No,electronics
+EO-11131,Signal Processing Module,KE,Growth,MET,USD,1913.15,2733.9,Available,No,electronics
+EO-11193,Signal Processing Module,LY,EMEA,AFRICA,USD,3359.5,4800.73,Available,No,electronics
+EO-11195,Signal Processing Module,LY,EMEA,AFRICA,USD,7387.56,10556.83,Available,No,electronics
+EO-11193,Signal Processing Module,MY,Growth,APAC,MYR,23494.68,33573.9,Available,No,electronics
+EO-11197,Signal Processing Module,MY,Growth,APAC,MYR,23204.11,33158.67,Available,No,electronics
+EO-11663,Signal Processing Module,NL,EMEA,BNL,EUR,0.48,0.69,Available,No,electronics
+EO-11194,Signal Processing Module,NO,EMEA,Nordics,NOK,116670.45,166722.07,Available,No,electronics
+EO-11194,Signal Processing Module,PE,Growth,LATAM,USD,8579.11,12259.55,Available,Yes,electronics
+EO-11196,Signal Processing Module,PE,Growth,LATAM,USD,2385.37,3408.7,Available,Yes,electronics
+EO-11194,Signal Processing Module,PL,EMEA,CEE,EUR,5446.14,7782.53,Available,No,electronics
+EO-11194,Signal Processing Module,PS,EMEA,MET,USD,7092.76,10135.56,Available,No,electronics
+EO-11131,Signal Processing Module,PS,EMEA,MET,USD,1884.25,2692.6,Available,No,electronics
+EO-11197,Signal Processing Module,PT,EMEA,Iberia,EUR,5326.01,7610.87,Available,No,electronics
+EO-11663,Signal Processing Module,PT,EMEA,Iberia,EUR,0.45,0.64,Available,No,electronics
+EO-11197,Signal Processing Module,RO,EMEA,CEE,EUR,3717.62,5312.48,Available,No,electronics
+EO-11664,Signal Processing Module,SA,Growth,MET,USD,28653.14,40945.34,Available,No,electronics
+EO-11663,Signal Processing Module,TH,Growth,APAC,THB,20.31,29.03,Available,No,electronics
+EO-11193,Signal Processing Module,TN,EMEA,AFRICA,USD,6059.29,8658.72,Available,No,electronics
+EO-11195,Signal Processing Module,TR,Growth,MET,EUR,6562.52,9377.85,Available,No,electronics
+EO-11194,Signal Processing Module,VN,Growth,APAC,USD,10241.77,14635.49,Available,No,electronics
+EO-11667,Signal Processing Module,VN,Growth,APAC,USD,12448.21,17788.49,Available,No,electronics
+EO-11197,Signal Processing Module,ZA,Growth,AFR,USD,5895.89,8425.23,Available,No,electronics
+EO-11664,Signal Processing Module,ZA,Growth,AFR,USD,18409.0,26306.46,Available,No,electronics
+EO-11111,Power Management Unit,BR,Growth,LATAM,USD,449.45,642.26,Available,No,electronics
+EO-11112,Power Management Unit,CA,NAR,CANADA,CAD,1510.85,2803.99,Available,No,electronics
+EO-11199,Power Management Unit,CA,NAR,CANADA,CAD,215.42,399.8,Available,No,electronics
+EO-11198,Power Management Unit,CH,EMEA,DACH,CHF,56.02,80.05,Available,No,electronics
+EO-11199,Power Management Unit,EC,Growth,LATAM,USD,192.88,275.63,Available,No,electronics
+EO-11111,Power Management Unit,ES,EMEA,Iberia,EUR,281.72,402.58,Available,No,electronics
+EO-11112,Power Management Unit,GB,EMEA,UKI,GBP,652.83,932.89,Available,No,electronics
+EO-11199,Power Management Unit,GT,Growth,LATAM,USD,354.42,506.46,Available,No,electronics
+EO-11112,Power Management Unit,PR,Growth,LATAM,USD,1238.73,1770.15,Available,No,electronics
+EO-11199,Power Management Unit,PR,Growth,LATAM,USD,231.84,331.3,Available,No,electronics
+EO-11199,Power Management Unit,PS,EMEA,MET,USD,135.27,193.31,Available,No,electronics
+EO-11112,Power Management Unit,SE,EMEA,Nordics,SEK,5328.8,7614.86,Available,No,electronics
+EO-11199,Power Management Unit,SY,EMEA,MET,EUR,168.75,241.14,Available,No,electronics
+EO-11142,Embedded Control Board,DE,EMEA,DACH,EUR,127.89,182.76,Available,No,electronics
+EO-11695,Embedded Control Board,FR,EMEA,France,EUR,1170.16,1672.16,Available,No,electronics
+EO-11142,Embedded Control Board,FR,EMEA,France,EUR,276.99,395.82,Available,No,electronics
+EO-11695,Embedded Control Board,HK,GRC,GRC,HKD,13929.99,34824.98,Available,No,electronics
+EO-11142,Embedded Control Board,KZ,EMEA,RCA,EUR,189.13,270.26,Available,No,electronics
+EO-11695,Embedded Control Board,MY,Growth,APAC,MYR,4425.12,6323.51,Available,No,electronics
+EO-11135,Embedded Control Board,MY,Growth,APAC,MYR,10482.57,14979.6,Available,No,electronics
+EO-11140,Embedded Control Board,TN,EMEA,AFRICA,USD,1803.72,2577.52,Available,No,electronics
+EO-11695,Embedded Control Board,TR,Growth,MET,EUR,709.87,1014.4,Available,No,electronics
+EO-11135,Embedded Control Board,VE,Growth,LATAM,USD,2280.51,3258.84,Available,No,electronics
+EO-11140,Embedded Control Board,YE,EMEA,MET,USD,1261.55,1802.75,Available,No,electronics
+EO-11142,Embedded Control Board,ZA,Growth,AFR,USD,139.12,198.81,Available,No,electronics
+EO-11690,Power Management Unit,AL,EMEA,CEE,EUR,414.25,591.96,Available,No,electronics
+EO-11681,Power Management Unit,AR,Growth,LATAM,USD,1.11,1.58,Available,No,electronics
+EO-11673,Power Management Unit,AR,Growth,LATAM,USD,512.34,732.13,Available,No,electronics
+EO-11681,Power Management Unit,CZ,EMEA,CEE,EUR,0.81,1.16,Available,No,electronics
+EO-11689,Power Management Unit,DE,EMEA,DACH,EUR,428.55,612.4,Available,No,electronics
+EO-11681,Power Management Unit,EG,Growth,MET,USD,0.95,1.35,Available,No,electronics
+EO-11690,Power Management Unit,GT,Growth,LATAM,USD,599.83,857.16,Available,No,electronics
+EO-11681,Power Management Unit,IQ,EMEA,MET,USD,0.7,1.01,Available,No,electronics
+EO-11689,Power Management Unit,JP,Japan,Japan,JPY,68196.2,716296.49,Available,No,electronics
+EO-11690,Power Management Unit,MX,Growth,LATAM,USD,277.89,397.11,Available,No,electronics
+EO-11690,Power Management Unit,NL,EMEA,BNL,EUR,930.57,1329.78,Available,No,electronics
+EO-11689,Power Management Unit,PR,Growth,LATAM,USD,395.55,565.23,Available,No,electronics
+EO-11689,Power Management Unit,SY,EMEA,MET,EUR,180.5,257.93,Available,No,electronics
+EO-11689,Power Management Unit,TN,EMEA,AFRICA,USD,448.37,640.72,Available,No,electronics
+EO-11690,Power Management Unit,TR,Growth,MET,EUR,291.38,416.38,Available,No,electronics
+EO-11690,Power Management Unit,YE,EMEA,MET,USD,804.75,1149.99,Available,No,electronics
+EO-11673,Power Management Unit,ZA,Growth,AFR,USD,480.46,686.59,Available,No,electronics
+EO-11691,Power Management Unit,AL,EMEA,CEE,EUR,429.82,614.21,Available,No,electronics
+EO-11694,Power Management Unit,CA,NAR,CANADA,CAD,17569.68,30555.44,Available,No,electronics
+EO-11675,Power Management Unit,DE,EMEA,DACH,EUR,601.99,860.24,Available,No,electronics
+EO-11691,Power Management Unit,DE,EMEA,DACH,EUR,1027.32,1468.04,Available,No,electronics
+EO-11675,Power Management Unit,DK,EMEA,Nordics,DKK,5352.75,7649.08,Available,No,electronics
+EO-11675,Power Management Unit,FR,EMEA,France,EUR,666.32,952.17,Available,No,electronics
+EO-11694,Power Management Unit,GT,Growth,LATAM,USD,9093.54,12994.68,Available,No,electronics
+EO-11675,Power Management Unit,ID,Growth,APAC,USD,987.01,1410.45,Available,No,electronics
+EO-11691,Power Management Unit,PT,EMEA,Iberia,EUR,584.27,834.92,Available,No,electronics
+EO-11691,Power Management Unit,SE,EMEA,Nordics,SEK,11217.37,16029.62,Available,No,electronics
+EO-11691,Power Management Unit,SG,Growth,APAC,SGD,810.01,1157.51,Available,No,electronics
+EO-10416,Network Interface Module,AL,EMEA,CEE,EUR,28.28,40.4,Available,No,electronics
+EO-10413,Network Interface Module,AT,EMEA,DACH,EUR,434.68,620.97,Available,No,electronics
+EO-10416,Network Interface Module,BE,EMEA,BNL,EUR,47.19,67.41,Available,No,electronics
+EO-10413,Network Interface Module,BR,Growth,LATAM,USD,132.6,189.44,Available,No,electronics
+EO-10419,Network Interface Module,BR,Growth,LATAM,USD,12.22,17.45,Available,No,electronics
+EO-10413,Network Interface Module,CG,EMEA,AFRICA,EUR,161.88,231.26,Available,No,electronics
+EO-10413,Network Interface Module,CH,EMEA,DACH,CHF,542.44,774.91,Available,No,electronics
+EO-10419,Network Interface Module,CL,Growth,LATAM,USD,20.42,29.18,Available,No,electronics
+EO-10413,Network Interface Module,DE,EMEA,DACH,EUR,376.28,537.55,Available,No,electronics
+EO-10411,Network Interface Module,DO,Growth,LATAM,USD,11.2,16.01,Available,No,electronics
+EO-10411,Network Interface Module,EG,Growth,MET,USD,12.74,18.21,Available,No,electronics
+EO-10419,Network Interface Module,GR,EMEA,IIG,EUR,44.39,63.41,Available,No,electronics
+EO-10419,Network Interface Module,HK,GRC,GRC,HKD,1699.03,2832.49,Available,No,electronics
+EO-10419,Network Interface Module,IE,EMEA,UKI,EUR,152.05,217.21,Available,No,electronics
+EO-10416,Network Interface Module,IL,EMEA,IIG,USD,95.67,136.67,Available,No,electronics
+EO-10411,Network Interface Module,IT,EMEA,IIG,EUR,93.88,134.12,Available,No,electronics
+EO-10411,Network Interface Module,KE,Growth,MET,USD,15.88,22.69,Available,No,electronics
+EO-10419,Network Interface Module,LY,EMEA,AFRICA,USD,26.74,38.2,Available,No,electronics
+EO-10416,Network Interface Module,MY,Growth,APAC,MYR,120.19,171.7,Available,No,electronics
+EO-10413,Network Interface Module,MY,Growth,APAC,MYR,341.33,487.62,Available,No,electronics
+EO-10413,Network Interface Module,PE,Growth,LATAM,USD,89.13,127.32,Available,No,electronics
+EO-10411,Network Interface Module,PL,EMEA,CEE,EUR,69.87,99.81,Available,No,electronics
+EO-10413,Network Interface Module,PS,EMEA,MET,USD,285.84,408.34,Available,No,electronics
+EO-10416,Network Interface Module,RO,EMEA,CEE,EUR,36.83,52.61,Available,No,electronics
+EO-10416,Network Interface Module,RU,EMEA,RCA,EUR,61.93,105.49,Available,No,electronics
+EO-10413,Network Interface Module,SA,Growth,MET,USD,193.69,276.69,Available,No,electronics
+EO-10419,Network Interface Module,SA,Growth,MET,USD,47.45,67.78,Available,No,electronics
+EO-10416,Network Interface Module,SY,EMEA,MET,EUR,43.95,62.78,Available,No,electronics
+EO-10419,Network Interface Module,SY,EMEA,MET,EUR,34.54,49.34,Available,No,electronics
+EO-10491,Power Management Unit,CZ,EMEA,CEE,EUR,9181.67,13116.68,Available,No,electronics
+EO-10492,Network Interface Module,GR,EMEA,IIG,EUR,334.97,478.53,Available,No,electronics
+EO-10491,Power Management Unit,IL,EMEA,IIG,USD,4961.25,7087.49,Available,No,electronics
+EO-10491,Power Management Unit,KE,Growth,MET,USD,6377.35,9110.51,Available,No,electronics
+EO-10492,Network Interface Module,KR,Growth,APAC,,697251.29,996073.28,Available,No,electronics
+EO-10492,Network Interface Module,MX,Growth,LATAM,USD,224.72,321.03,Available,No,electronics
+EO-10491,Power Management Unit,PL,EMEA,CEE,EUR,7275.11,10393.02,Available,No,electronics
+EO-10491,Power Management Unit,PR,Growth,LATAM,USD,3099.09,4427.27,Available,No,electronics
+EO-10492,Network Interface Module,PT,EMEA,Iberia,EUR,447.3,639.0,Available,No,electronics
+EO-10491,Power Management Unit,SE,EMEA,Nordics,SEK,44398.26,63426.09,Available,No,electronics
+EO-10491,Power Management Unit,SG,Growth,APAC,,11524.26,16463.23,Available,No,electronics
+EO-10444,Power Management Unit,US,NAR,US,USD,0.75,1.3,Available,No,electronics
+EO-10317,Network Interface Module,AL,EMEA,CEE,EUR,400.65,572.36,Available,No,electronics
+EO-10319,Network Interface Module,AT,EMEA,DACH,EUR,90.99,129.99,Available,No,electronics
+EO-10319,Network Interface Module,BR,Growth,LATAM,USD,80.33,114.76,Available,No,electronics
+EO-10317,Network Interface Module,CA,NAR,CANADA,CAD,519.22,1038.43,Available,No,electronics
+EO-10321,Network Interface Module,CA,NAR,CANADA,CAD,1242.2,2484.4,Available,No,electronics
+EO-10323,Network Interface Module,CG,EMEA,AFRICA,EUR,3.26,4.66,Available,No,electronics
+EO-10318,Network Interface Module,CO,Growth,LATAM,USD,208.69,298.13,Available,No,electronics
+EO-10319,Network Interface Module,DE,EMEA,DACH,EUR,84.74,121.05,Available,No,electronics
+EO-10323,Network Interface Module,DO,Growth,LATAM,USD,0.74,1.06,Available,No,electronics
+EO-10317,Network Interface Module,EC,Growth,LATAM,USD,153.83,219.76,Available,No,electronics
+EO-10319,Network Interface Module,EG,Growth,MET,USD,58.48,83.54,Available,No,electronics
+EO-10319,Network Interface Module,FI,EMEA,Nordics,EUR,98.06,140.08,Available,No,electronics
+EO-10317,Network Interface Module,FR,EMEA,France,EUR,347.26,496.08,Available,No,electronics
+EO-10322,Network Interface Module,FR,EMEA,France,EUR,3457.63,4939.47,Available,No,electronics
+EO-10321,Network Interface Module,GB,EMEA,UKI,GBP,528.87,755.52,Available,No,electronics
+EO-10319,Network Interface Module,GB,EMEA,UKI,GBP,87.36,124.81,Available,No,electronics
+EO-10318,Network Interface Module,GB,EMEA,UKI,GBP,251.6,359.43,Available,No,electronics
+EO-10318,Network Interface Module,HK,GRC,GRC,HKD,0.0,0.0,Available,No,electronics
+EO-10317,Network Interface Module,IE,EMEA,UKI,EUR,215.46,307.8,Available,No,electronics
+EO-10319,Network Interface Module,IL,EMEA,IIG,USD,114.83,164.05,Available,No,electronics
+EO-10322,Network Interface Module,IL,EMEA,IIG,USD,4623.72,6605.31,Available,No,electronics
+EO-10317,Network Interface Module,IT,EMEA,IIG,EUR,477.47,682.1,Available,No,electronics
+EO-10319,Network Interface Module,LY,EMEA,AFRICA,USD,90.87,129.82,Available,No,electronics
+EO-10321,Network Interface Module,MX,Growth,LATAM,USD,408.28,583.26,Available,No,electronics
+EO-10318,Network Interface Module,MY,Growth,APAC,MYR,3391.27,4844.67,Available,No,electronics
+EO-10318,Network Interface Module,PL,EMEA,CEE,EUR,435.05,621.5,Available,No,electronics
+EO-10321,Network Interface Module,PS,EMEA,MET,USD,312.64,446.63,Available,No,electronics
+EO-10317,Network Interface Module,PT,EMEA,Iberia,EUR,243.28,347.55,Available,No,electronics
+EO-10323,Network Interface Module,RO,EMEA,CEE,EUR,2.22,3.17,Available,No,electronics
+EO-10317,Network Interface Module,SG,Growth,APAC,,478.95,684.21,Available,No,electronics
+EO-10318,Network Interface Module,TH,Growth,APAC,THB,37680.91,53829.88,Available,No,electronics
+EO-10319,Network Interface Module,TW,GRC,GRC,TWD,2036.14,5358.25,Available,No,electronics
+EO-10317,Network Interface Module,ZA,Growth,AFR,USD,247.44,353.48,Available,No,electronics
+EO-10372,Power Management Unit,BR,Growth,LATAM,USD,109.88,156.98,Available,No,electronics
+EO-10390,Network Interface Module,RU,EMEA,RCA,EUR,3143.82,5355.73,Available,No,electronics
+EO-10389,Power Management Unit,IR,EMEA,MET,EUR,0.0,0.0,Available,No,electronics
+EO-10370,Power Management Unit,MY,Growth,APAC,MYR,949.81,1356.88,Available,No,electronics
+EO-10390,Network Interface Module,MY,Growth,APAC,MYR,3620.08,5171.54,Available,No,electronics
+EO-10380,Power Management Unit,ID,Growth,APAC,,10532120.17,15045885.96,Available,No,electronics
+EO-10393,Network Interface Module,VN,Growth,APAC,USD,110.41,157.73,Available,No,electronics
+EO-10400,Network Interface Module,VN,Growth,APAC,,78277.89,111825.55,Available,No,electronics
+EO-10382,Power Management Unit,TW,GRC,GRC,TWD,15637.52,41151.36,Available,No,electronics
+EO-10391,Network Interface Module,TW,GRC,GRC,TWD,8737.57,22993.77,Available,No,electronics
+EO-10386,Power Management Unit,TW,GRC,GRC,TWD,79073.89,208089.23,Available,No,electronics
+EO-10388,Power Management Unit,TW,GRC,GRC,TWD,22937.99,60362.86,Available,No,electronics
+EO-10385,Power Management Unit,SY,EMEA,MET,EUR,5552.14,7931.63,Available,No,electronics
+EO-10372,Power Management Unit,SY,EMEA,MET,EUR,259.96,371.37,Available,No,electronics
+EO-10394,Network Interface Module,EC,Growth,LATAM,USD,46.49,66.42,Available,No,electronics
+EO-10391,Network Interface Module,EC,Growth,LATAM,USD,246.46,352.09,Available,No,electronics
+EO-10370,Power Management Unit,KR,Growth,APAC,,254185.69,363122.41,Available,No,electronics
+EO-10396,Network Interface Module,KR,Growth,APAC,,5450486.44,7786409.2,Available,No,electronics
+EO-10380,Power Management Unit,KE,Growth,MET,USD,439.03,627.18,Available,No,electronics
+EO-10377,Power Management Unit,CO,Growth,LATAM,USD,161.18,230.26,Available,No,electronics
+EO-10396,Network Interface Module,CO,Growth,LATAM,USD,5467.58,7810.82,Available,No,electronics
+EO-10382,Power Management Unit,ZA,Growth,AFR,USD,386.76,552.51,Available,No,electronics
+EO-10390,Network Interface Module,ZA,Growth,AFR,USD,1046.18,1494.56,Available,No,electronics
+EO-10399,Network Interface Module,MX,Growth,LATAM,USD,98.1,140.15,Available,No,electronics
+EO-10393,Network Interface Module,MX,Growth,LATAM,USD,82.1,117.28,Available,No,electronics
+EO-10377,Power Management Unit,MX,Growth,LATAM,USD,109.84,156.91,Available,No,electronics
+EO-10389,Power Management Unit,MX,Growth,LATAM,USD,1302.92,1861.32,Available,No,electronics
+EO-10380,Power Management Unit,SE,EMEA,Nordics,SEK,5795.4,8279.14,Available,No,electronics
+EO-10383,Power Management Unit,RO,EMEA,CEE,EUR,152.03,217.19,Available,No,electronics
+EO-10395,Network Interface Module,RO,EMEA,CEE,EUR,82.24,117.49,Available,No,electronics
+EO-10372,Power Management Unit,RO,EMEA,CEE,EUR,303.38,433.4,Available,No,electronics
+EO-10385,Power Management Unit,PS,EMEA,MET,USD,4817.33,6881.89,Available,No,electronics
+EO-10391,Network Interface Module,PS,EMEA,MET,USD,562.44,803.49,Available,No,electronics
+EO-10396,Network Interface Module,PS,EMEA,MET,USD,2758.55,3940.78,Available,No,electronics
+EO-10385,Power Management Unit,PL,EMEA,CEE,EUR,3051.62,4359.46,Available,No,electronics
+EO-10399,Network Interface Module,NZ,Growth,APAC,NZD,219.79,313.99,Available,No,electronics
+EO-10386,Power Management Unit,NZ,Growth,APAC,NZD,4544.59,6492.27,Available,No,electronics
+EO-10388,Power Management Unit,NO,EMEA,Nordics,NOK,10674.53,15249.33,Available,No,electronics
+EO-10394,Network Interface Module,NL,EMEA,BNL,EUR,128.18,183.11,Available,No,electronics
+EO-10377,Power Management Unit,KZ,EMEA,RCA,EUR,284.48,406.4,Available,No,electronics
+EO-10396,Network Interface Module,JP,Japan,Japan,JPY,612115.28,1654365.62,Available,No,electronics
+EO-10394,Network Interface Module,IQ,EMEA,MET,USD,118.86,169.8,Available,No,electronics
+EO-10386,Power Management Unit,IN,Growth,ISC,,144563.86,206519.8,Available,No,electronics
+EO-10377,Power Management Unit,IL,EMEA,IIG,USD,376.44,537.77,Available,No,electronics
+EO-10394,Network Interface Module,IE,EMEA,UKI,EUR,81.54,116.49,Available,No,electronics
+EO-10377,Power Management Unit,IE,EMEA,UKI,EUR,232.17,331.67,Available,No,electronics
+EO-10393,Network Interface Module,GT,Growth,LATAM,USD,39.95,57.07,Available,No,electronics
+EO-10380,Power Management Unit,FR,EMEA,France,EUR,358.98,512.83,Available,No,electronics
+EO-10370,Power Management Unit,FR,EMEA,France,EUR,180.91,258.44,Available,No,electronics
+EO-10371,Power Management Unit,FR,EMEA,France,EUR,3167.43,4524.9,Available,No,electronics
+EO-10388,Power Management Unit,FR,EMEA,France,EUR,1273.63,1819.48,Available,No,electronics
+EO-10372,Power Management Unit,FR,EMEA,France,EUR,339.61,485.15,Available,No,electronics
+EO-10391,Network Interface Module,FI,EMEA,Nordics,EUR,709.32,1013.31,Available,No,electronics
+EO-10382,Power Management Unit,ES,EMEA,Iberia,EUR,388.12,554.45,Available,No,electronics
+EO-10395,Network Interface Module,EG,Growth,MET,USD,104.93,149.9,Available,No,electronics
+EO-10393,Network Interface Module,DK,EMEA,Nordics,DKK,630.72,901.04,Available,No,electronics
+EO-10383,Power Management Unit,DK,EMEA,Nordics,DKK,1316.05,1880.06,Available,No,electronics
+EO-10400,Network Interface Module,DK,EMEA,Nordics,DKK,8.11,11.58,Available,No,electronics
+EO-10382,Power Management Unit,DE,EMEA,DACH,EUR,256.27,366.11,Available,No,electronics
+EO-10400,Network Interface Module,DE,EMEA,DACH,EUR,0.78,1.12,Available,No,electronics
+EO-10390,Network Interface Module,CL,Growth,LATAM,USD,734.55,1049.36,Available,No,electronics
+EO-10391,Network Interface Module,CH,EMEA,DACH,CHF,920.43,1314.91,Available,No,electronics
+EO-10391,Network Interface Module,CG,EMEA,AFRICA,EUR,547.64,782.34,Available,No,electronics
+EO-10383,Power Management Unit,CG,EMEA,AFRICA,EUR,342.63,489.48,Available,No,electronics
+EO-10390,Network Interface Module,BE,EMEA,BNL,EUR,1110.24,1586.06,Available,No,electronics
+EO-10377,Power Management Unit,BE,EMEA,BNL,EUR,411.83,588.33,Available,No,electronics
+EO-10400,Network Interface Module,BE,EMEA,BNL,EUR,0.45,0.65,Available,No,electronics
+EO-10372,Power Management Unit,AU,Growth,APAC,AUD,320.96,458.51,Available,No,electronics
+EO-10382,Power Management Unit,AT,EMEA,DACH,EUR,335.14,478.77,Available,No,electronics
+EO-10388,Power Management Unit,AT,EMEA,DACH,EUR,1650.21,2357.44,Available,No,electronics
+EO-10389,Power Management Unit,AR,Growth,LATAM,USD,810.63,1158.05,Available,No,electronics
+EO-10396,Network Interface Module,AR,Growth,LATAM,USD,4332.42,6189.17,Available,No,electronics
+EO-10380,Power Management Unit,AL,EMEA,CEE,EUR,242.52,346.46,Available,No,electronics
+EO-10380,Power Management Unit,AE,Growth,MET,USD,337.5,482.14,Available,No,electronics
+EO-10390,Network Interface Module,AE,Growth,MET,USD,826.69,1180.98,Available,No,electronics
+EO-10393,Network Interface Module,US,NAR,US,USD,196.77,339.25,Available,No,electronics
+EO-10389,Power Management Unit,US,NAR,US,USD,0.0,0.0,Available,No,electronics
+EO-10397,Network Interface Module,SG,Growth,APAC,,5465.56,7807.94,Available,No,electronics
+EO-10380,Power Management Unit,DO,Growth,LATAM,USD,199.58,285.11,Available,No,electronics
+EO-10392,Network Interface Module,CA,NAR,CANADA,CAD,353.51,707.01,Available,No,electronics
+EO-10390,Network Interface Module,CA,NAR,CANADA,CAD,625.83,1251.66,Available,No,electronics
+EO-10397,Network Interface Module,CA,NAR,CANADA,CAD,5762.08,11524.16,Available,No,electronics
+EO-10455,Embedded Control Board,AL,EMEA,CEE,EUR,2955.9,4222.71,Available,No,electronics
+EO-10455,Embedded Control Board,AU,Growth,APAC,AUD,5824.88,8321.26,Available,No,electronics
+EO-10457,Embedded Control Board,BR,Growth,LATAM,USD,2612.75,3732.5,Available,No,electronics
+EO-10458,Embedded Control Board,BR,Growth,LATAM,USD,9171.94,13102.77,Available,No,electronics
+EO-10458,Embedded Control Board,CL,Growth,LATAM,USD,8424.57,12035.1,Available,No,electronics
+EO-10457,Embedded Control Board,CZ,EMEA,CEE,EUR,2898.27,4140.38,Available,No,electronics
+EO-10453,Embedded Control Board,DE,EMEA,DACH,EUR,353.18,504.55,Available,No,electronics
+EO-10457,Embedded Control Board,DE,EMEA,DACH,EUR,3438.36,4911.95,Available,No,electronics
+EO-10450,Embedded Control Board,DK,EMEA,Nordics,DKK,1989.38,2841.99,Available,No,electronics
+EO-10460,Embedded Control Board,DO,Growth,LATAM,USD,1324.01,1891.44,Available,No,electronics
+EO-10448,Embedded Control Board,EG,Growth,MET,USD,284.98,407.12,Available,No,electronics
+EO-10450,Embedded Control Board,FI,EMEA,Nordics,EUR,286.04,408.62,Available,No,electronics
+EO-10453,Embedded Control Board,GB,EMEA,UKI,GBP,371.78,531.11,Available,No,electronics
+EO-10450,Embedded Control Board,HK,GRC,GRC,HKD,1925.07,3208.1,Available,No,electronics
+EO-10457,Embedded Control Board,HK,GRC,GRC,HKD,8914.2,14857.47,Available,No,electronics
+EO-10448,Embedded Control Board,HK,GRC,GRC,HKD,524.34,873.89,Available,No,electronics
+EO-10455,Embedded Control Board,IE,EMEA,UKI,EUR,2263.54,3233.64,Available,No,electronics
+EO-10455,Embedded Control Board,IL,EMEA,IIG,USD,5620.39,8029.13,Available,No,electronics
+EO-10450,Embedded Control Board,IL,EMEA,IIG,USD,223.06,318.65,Available,No,electronics
+EO-10458,Embedded Control Board,IQ,EMEA,MET,USD,5429.5,7756.42,Available,No,electronics
+EO-10458,Embedded Control Board,IT,EMEA,IIG,EUR,5329.13,7613.04,Available,No,electronics
+EO-10455,Embedded Control Board,KR,Growth,APAC,,3076768.17,4395383.4,Available,No,electronics
+EO-10450,Embedded Control Board,KZ,EMEA,RCA,EUR,305.24,436.06,Available,No,electronics
+EO-10453,Embedded Control Board,LY,EMEA,AFRICA,USD,122.93,175.61,Available,No,electronics
+EO-10450,Embedded Control Board,LY,EMEA,AFRICA,USD,335.2,478.84,Available,No,electronics
+EO-10455,Embedded Control Board,NO,EMEA,Nordics,NOK,49096.58,70137.91,Available,No,electronics
+EO-10456,Embedded Control Board,NO,EMEA,Nordics,NOK,13988.75,19983.88,Available,No,electronics
+EO-10460,Embedded Control Board,TW,GRC,GRC,TWD,34645.34,91172.63,Available,No,electronics
+EO-10457,Embedded Control Board,YE,EMEA,MET,USD,5617.29,8024.7,Available,No,electronics
+EO-10469,Display Assembly,VN,Growth,APAC,,11251728.89,16073898.42,Available,Yes,electronics
+EO-10471,Display Assembly,IL,EMEA,IIG,USD,5342.94,7632.77,Available,No,electronics
+EO-10466,Display Assembly,IL,EMEA,IIG,USD,397.1,567.29,Available,No,electronics
+EO-10470,Display Assembly,TR,Growth,MET,EUR,672.51,960.72,Available,No,electronics
+EO-10463,Display Assembly,TR,Growth,MET,EUR,123.28,176.11,Available,No,electronics
+EO-10466,Display Assembly,TR,Growth,MET,EUR,137.75,196.79,Available,No,electronics
+EO-10483,Display Assembly,MY,Growth,APAC,MYR,1115.48,1593.54,Available,No,electronics
+EO-10473,Display Assembly,MY,Growth,APAC,MYR,15928.53,22755.04,Available,No,electronics
+EO-10484,Display Assembly,MY,Growth,APAC,MYR,619.03,884.33,Available,No,electronics
+EO-10483,Display Assembly,ID,Growth,APAC,,5431467.45,7759239.22,Available,No,electronics
+EO-10485,Display Assembly,BR,Growth,LATAM,USD,359.68,513.83,Available,No,electronics
+EO-10474,Display Assembly,ZA,Growth,AFR,USD,1709.59,2442.26,Available,No,electronics
+EO-10488,Display Assembly,ZA,Growth,AFR,USD,8507.03,12152.91,Available,No,electronics
+EO-10483,Display Assembly,TW,GRC,GRC,TWD,6543.92,17219.88,Available,No,electronics
+EO-10469,Display Assembly,TW,GRC,GRC,TWD,8979.04,23627.74,Available,No,electronics
+EO-10472,Display Assembly,TW,GRC,GRC,TWD,23297.9,61310.8,Available,No,electronics
+EO-10484,Display Assembly,TW,GRC,GRC,TWD,3344.92,8801.69,Available,No,electronics
+EO-10483,Display Assembly,TH,Growth,APAC,THB,9588.83,13698.33,Available,No,electronics
+EO-10469,Display Assembly,TH,Growth,APAC,THB,13649.02,19498.6,Available,No,electronics
+EO-10467,Display Assembly,TH,Growth,APAC,THB,2131.25,3044.65,Available,No,electronics
+EO-10485,Display Assembly,TH,Growth,APAC,THB,14663.47,20947.82,Available,No,electronics
+EO-10482,Display Assembly,SA,Growth,MET,USD,223.94,319.91,Available,No,electronics
+EO-10470,Display Assembly,PH,Growth,APAC,,30934.42,44192.02,Available,No,electronics
+EO-10463,Display Assembly,PH,Growth,APAC,,26450.72,37786.74,Available,No,electronics
+EO-10469,Display Assembly,PH,Growth,APAC,,13784.33,19691.89,Available,No,electronics
+EO-10486,Display Assembly,KR,Growth,APAC,,2284811.81,3264016.88,Available,No,electronics
+EO-10466,Display Assembly,KE,Growth,MET,USD,298.72,426.74,Available,No,electronics
+EO-10483,Display Assembly,IN,Growth,ISC,,24003.93,34291.33,Available,No,electronics
+EO-10473,Display Assembly,EG,Growth,MET,USD,3335.68,4765.25,Available,No,electronics
+EO-10485,Display Assembly,EG,Growth,MET,USD,821.06,1172.95,Available,No,electronics
+EO-10482,Display Assembly,CO,Growth,LATAM,USD,221.13,315.9,Available,No,electronics
+EO-10463,Display Assembly,CL,Growth,LATAM,USD,269.94,385.63,Available,No,electronics
+EO-10472,Display Assembly,CL,Growth,LATAM,USD,1552.0,2217.14,Available,No,electronics
+EO-10468,Display Assembly,YE,EMEA,MET,USD,367.39,524.84,Available,No,electronics
+EO-10464,Display Assembly,YE,EMEA,MET,USD,720.01,1028.59,Available,No,electronics
+EO-10482,Display Assembly,TN,EMEA,AFRICA,USD,215.66,308.09,Available,No,electronics
+EO-10486,Display Assembly,TN,EMEA,AFRICA,USD,1939.9,2771.29,Available,No,electronics
+EO-10477,Display Assembly,PT,EMEA,Iberia,EUR,502.24,717.49,Available,No,electronics
+EO-10466,Display Assembly,PT,EMEA,Iberia,EUR,362.82,518.31,Available,No,electronics
+EO-10474,Display Assembly,PS,EMEA,MET,USD,1332.57,1903.67,Available,No,electronics
+EO-10468,Display Assembly,PS,EMEA,MET,USD,404.51,577.87,Available,No,electronics
+EO-10464,Display Assembly,PS,EMEA,MET,USD,945.38,1350.55,Available,No,electronics
+EO-10471,Display Assembly,PL,EMEA,CEE,EUR,4394.94,6278.49,Available,No,electronics
+EO-10483,Display Assembly,NZ,Growth,APAC,NZD,529.32,756.17,Available,No,electronics
+EO-10474,Display Assembly,NO,EMEA,Nordics,NOK,22998.54,32855.06,Available,No,electronics
+EO-10477,Display Assembly,NO,EMEA,Nordics,NOK,4034.04,5762.91,Available,No,electronics
+EO-10469,Display Assembly,NO,EMEA,Nordics,NOK,2585.61,3693.72,Available,No,electronics
+EO-10470,Display Assembly,NL,EMEA,BNL,EUR,793.01,1132.87,Available,No,electronics
+EO-10482,Display Assembly,NL,EMEA,BNL,EUR,234.8,335.43,Available,No,electronics
+EO-10483,Display Assembly,LY,EMEA,AFRICA,USD,256.89,366.98,Available,No,electronics
+EO-10466,Display Assembly,KZ,EMEA,RCA,EUR,655.5,936.42,Available,No,electronics
+EO-10467,Display Assembly,JP,Japan,Japan,JPY,9692.45,26195.82,Available,No,electronics
+EO-10477,Display Assembly,IQ,EMEA,MET,USD,695.08,992.96,Available,No,electronics
+EO-10468,Display Assembly,IQ,EMEA,MET,USD,831.84,1188.34,Available,No,electronics
+EO-10474,Display Assembly,HK,GRC,GRC,HKD,6659.13,11098.23,Available,No,electronics
+EO-10469,Display Assembly,HK,GRC,GRC,HKD,1034.69,1724.48,Available,No,electronics
+EO-10484,Display Assembly,HK,GRC,GRC,HKD,450.39,751.05,Available,No,electronics
+EO-10463,Display Assembly,FI,EMEA,Nordics,EUR,207.06,295.79,Available,No,electronics
+EO-10466,Display Assembly,FI,EMEA,Nordics,EUR,627.35,896.21,Available,No,electronics
+EO-10483,Display Assembly,ES,EMEA,Iberia,EUR,411.37,587.67,Available,No,electronics
+EO-10488,Display Assembly,ES,EMEA,Iberia,EUR,5951.1,8501.57,Available,No,electronics
+EO-10470,Display Assembly,DE,EMEA,DACH,EUR,723.43,1033.47,Available,No,electronics
+EO-10463,Display Assembly,CG,EMEA,AFRICA,EUR,121.26,173.23,Available,No,electronics
+EO-10472,Display Assembly,BE,EMEA,BNL,EUR,1773.89,2534.13,Available,No,electronics
+EO-10474,Display Assembly,AU,Growth,APAC,AUD,1996.81,2852.58,Available,No,electronics
+EO-10487,Display Assembly,AT,EMEA,DACH,EUR,4850.93,6929.9,Available,No,electronics
+EO-10470,Display Assembly,AL,EMEA,CEE,EUR,683.29,976.13,Available,No,electronics
+EO-10470,Display Assembly,AE,Growth,MET,USD,673.14,961.63,Available,No,electronics
+EO-10474,Display Assembly,AE,Growth,MET,USD,2170.41,3100.59,Available,No,electronics
+EO-10468,Display Assembly,SG,Growth,APAC,,824.6,1178.0,Available,No,electronics
+EO-10463,Display Assembly,PR,Growth,LATAM,USD,162.61,232.3,Available,No,electronics
+EO-10487,Display Assembly,DO,Growth,LATAM,USD,2803.58,4005.11,Available,No,electronics
+EO-10476,Display Assembly,IE,EMEA,UKI,EUR,4208.17,6011.67,Available,Yes,electronics
+EO-10469,Display Assembly,IE,EMEA,UKI,EUR,156.93,224.18,Available,No,electronics
+EO-10470,Display Assembly,FR,EMEA,France,EUR,853.48,1219.25,Available,No,electronics
+EO-10472,Display Assembly,DK,EMEA,Nordics,DKK,15688.22,22411.73,Available,No,electronics
+EO-10484,Display Assembly,DK,EMEA,Nordics,DKK,1230.07,1757.24,Available,No,electronics
+EO-10466,Display Assembly,DK,EMEA,Nordics,DKK,5218.13,7454.46,Available,No,electronics
+EO-10483,Display Assembly,US,NAR,US,USD,277.68,478.76,Available,No,electronics
+EO-10476,Display Assembly,US,NAR,US,USD,4388.28,7566.0,Available,No,electronics
+EO-10487,Display Assembly,US,NAR,US,USD,3011.26,5191.82,Available,No,electronics
+EO-10109,Display Assembly,NZ,Growth,APAC,NZD,419.03,598.61,Available,No,electronics
+EO-10164,Embedded Control Board,PT,EMEA,Iberia,EUR,2686.11,3837.3,Available,No,electronics
+EO-10136,Display Assembly,ZA,Growth,AFR,USD,505.47,722.1,Available,No,electronics
+EO-10111,Display Assembly,MY,Growth,APAC,MYR,6814.55,9735.07,Available,No,electronics
+EO-10136,Display Assembly,MY,Growth,APAC,MYR,1634.35,2334.79,Available,No,electronics
+EO-10134,Display Assembly,AR,Growth,LATAM,USD,259.1,370.14,Available,No,electronics
+EO-10138,Display Assembly,AR,Growth,LATAM,USD,0.0,0.0,Available,No,electronics
+EO-10114,Display Assembly,DO,Growth,LATAM,USD,0.0,0.0,Available,No,electronics
+EO-10113,Display Assembly,GT,Growth,LATAM,USD,48.65,69.51,Available,No,electronics
+EO-10162,Network Interface Module,GT,Growth,LATAM,USD,63.58,90.82,Available,No,electronics
+EO-10116,Display Assembly,PH,Growth,APAC,,10833.47,15476.38,Available,No,electronics
+EO-10114,Display Assembly,VN,Growth,APAC,,0.0,0.0,Available,No,electronics
+EO-10133,Display Assembly,VN,Growth,APAC,,12407502.1,17725002.52,Available,No,electronics
+EO-10111,Display Assembly,AE,Growth,MET,USD,1651.86,2359.8,Available,No,electronics
+EO-10109,Display Assembly,CZ,EMEA,CEE,EUR,370.25,528.93,Available,No,electronics
+EO-10133,Display Assembly,CZ,EMEA,CEE,EUR,496.29,708.99,Available,No,electronics
+EO-10113,Display Assembly,GR,EMEA,IIG,EUR,192.31,274.73,Available,No,electronics
+EO-10132,Display Assembly,GR,EMEA,IIG,EUR,213.1,304.42,Available,No,electronics
+EO-10108,Display Assembly,IT,EMEA,IIG,EUR,168.24,240.35,Available,No,electronics
+EO-10110,Display Assembly,CL,Growth,LATAM,USD,1746.42,2494.88,Available,No,electronics
+EO-10116,Display Assembly,CL,Growth,LATAM,USD,105.92,151.32,Available,No,electronics
+EO-10108,Display Assembly,CL,Growth,LATAM,USD,115.52,165.03,Available,No,electronics
+EO-10137,Display Assembly,CO,Growth,LATAM,USD,108.41,154.87,Available,No,electronics
+EO-10140,Display Assembly,EC,Growth,LATAM,USD,129.96,185.66,Available,No,electronics
+EO-10111,Display Assembly,MX,Growth,LATAM,USD,1956.99,2795.7,Available,No,electronics
+EO-10138,Display Assembly,ID,Growth,APAC,,0.0,0.0,Available,No,electronics
+EO-10114,Display Assembly,ID,Growth,APAC,,0.0,0.0,Available,No,electronics
+EO-10136,Display Assembly,ID,Growth,APAC,,13059535.56,18656478.32,Available,No,electronics
+EO-10133,Display Assembly,ID,Growth,APAC,,11060899.05,15801284.62,Available,No,electronics
+EO-10110,Display Assembly,IL,EMEA,IIG,USD,3047.25,4353.2,Available,No,electronics
+EO-10113,Display Assembly,IL,EMEA,IIG,USD,207.72,296.75,Available,No,electronics
+EO-10165,Embedded Control Board,IL,EMEA,IIG,USD,891.62,1273.75,Available,No,electronics
+EO-10136,Display Assembly,RO,EMEA,CEE,EUR,597.68,853.82,Available,No,electronics
+EO-10109,Display Assembly,RO,EMEA,CEE,EUR,398.11,568.73,Available,No,electronics
+EO-10113,Display Assembly,TW,GRC,GRC,TWD,0.0,0.0,Available,No,electronics
+EO-10134,Display Assembly,TW,GRC,GRC,TWD,5392.65,14190.51,Available,No,electronics
+EO-10135,Display Assembly,TW,GRC,GRC,TWD,4477.9,11783.39,Available,No,electronics
+EO-10114,Display Assembly,TW,GRC,GRC,TWD,8091.64,21294.62,Available,No,electronics
+EO-10110,Display Assembly,NL,EMEA,BNL,EUR,3748.97,5355.67,Available,No,electronics
+EO-10113,Display Assembly,NL,EMEA,BNL,EUR,329.62,470.89,Available,No,electronics
+EO-10108,Display Assembly,PS,EMEA,MET,USD,195.28,278.97,Available,No,electronics
+EO-10114,Display Assembly,SA,Growth,MET,USD,0.0,0.0,Available,No,electronics
+EO-10110,Display Assembly,KR,Growth,APAC,,1542202.9,2203147.0,Available,No,electronics
+EO-10111,Display Assembly,GE,EMEA,RCA,EUR,4726.32,6751.88,Available,No,electronics
+EO-10135,Display Assembly,SY,EMEA,MET,EUR,509.79,728.28,Available,No,electronics
+EO-10137,Display Assembly,KE,Growth,MET,USD,288.07,411.53,Available,No,electronics
+EO-10110,Display Assembly,IQ,EMEA,MET,USD,1796.7,2566.72,Available,No,electronics
+EO-10116,Display Assembly,FR,EMEA,France,EUR,185.84,265.49,Available,No,electronics
+EO-10165,Embedded Control Board,FR,EMEA,France,EUR,552.76,789.66,Available,No,electronics
+EO-10164,Embedded Control Board,DE,EMEA,DACH,EUR,3346.51,4780.73,Available,No,electronics
+EO-10138,Display Assembly,CG,EMEA,AFRICA,EUR,0.0,0.0,Available,No,electronics
+EO-10113,Display Assembly,TH,Growth,APAC,THB,1730.8,2472.57,Available,No,electronics
+EO-10164,Embedded Control Board,TH,Growth,APAC,THB,67217.63,96025.19,Available,No,electronics
+EO-10162,Network Interface Module,LY,EMEA,AFRICA,USD,35.95,51.36,Available,No,electronics
+EO-10108,Display Assembly,LY,EMEA,AFRICA,USD,176.63,252.32,Available,No,electronics
+EO-10140,Display Assembly,LY,EMEA,AFRICA,USD,201.47,287.8,Available,No,electronics
+EO-10164,Embedded Control Board,IN,Growth,ISC,,273079.92,390114.18,Available,No,electronics
+EO-10130,Signal Processing Module,TR,Growth,MET,EUR,7.21,10.3,Available,No,electronics
+EO-10134,Display Assembly,BR,Growth,LATAM,USD,190.41,272.01,Available,No,electronics
+EO-10108,Display Assembly,BR,Growth,LATAM,USD,89.83,128.33,Available,No,electronics
+EO-10140,Display Assembly,BR,Growth,LATAM,USD,240.07,342.96,Available,No,electronics
+EO-10159,Signal Processing Module,BR,Growth,LATAM,USD,494.46,706.37,Available,No,electronics
+EO-10363,Embedded Control Board,US,NAR,US,USD,268.14,462.32,Available,No,electronics
+EO-10404,Power Management Unit,US,NAR,US,USD,559.99,965.5,Available,No,electronics
+EO-10363,Embedded Control Board,DO,Growth,LATAM,USD,95.87,136.95,Available,No,electronics
+EO-10362,Embedded Control Board,SG,Growth,APAC,,220.76,315.37,Available,No,electronics
+EO-10406,Power Management Unit,AE,Growth,MET,USD,690.58,986.54,Available,No,electronics
+EO-10362,Embedded Control Board,AE,Growth,MET,USD,57.45,82.07,Available,No,electronics
+EO-10407,Power Management Unit,AR,Growth,LATAM,USD,2316.9,3309.86,Available,No,electronics
+EO-10362,Embedded Control Board,AT,EMEA,DACH,EUR,86.13,123.04,Available,No,electronics
+EO-10360,Embedded Control Board,AT,EMEA,DACH,EUR,95.54,136.49,Available,No,electronics
+EO-10407,Power Management Unit,AU,Growth,APAC,AUD,6229.98,8899.98,Available,No,electronics
+EO-10363,Embedded Control Board,BE,EMEA,BNL,EUR,95.49,136.41,Available,No,electronics
+EO-10404,Power Management Unit,BE,EMEA,BNL,EUR,767.06,1095.79,Available,No,electronics
+EO-10407,Power Management Unit,CH,EMEA,DACH,CHF,1717.41,2453.44,Available,No,electronics
+EO-10404,Power Management Unit,CL,Growth,LATAM,USD,310.88,444.11,Available,No,electronics
+EO-10361,Embedded Control Board,DE,EMEA,DACH,EUR,104.41,149.15,Available,No,electronics
+EO-10365,Embedded Control Board,DE,EMEA,DACH,EUR,469.7,671.0,Available,No,electronics
+EO-10406,Power Management Unit,DK,EMEA,Nordics,DKK,9978.6,14255.15,Available,No,electronics
+EO-10365,Embedded Control Board,ES,EMEA,Iberia,EUR,941.29,1344.7,Available,No,electronics
+EO-10361,Embedded Control Board,IT,EMEA,IIG,EUR,69.2,98.86,Available,No,electronics
+EO-10362,Embedded Control Board,NO,EMEA,Nordics,NOK,950.8,1358.29,Available,No,electronics
+EO-10408,Power Management Unit,NO,EMEA,Nordics,NOK,42182.94,60261.34,Available,No,electronics
+EO-10404,Power Management Unit,NZ,Growth,APAC,NZD,480.74,686.77,Available,No,electronics
+EO-10361,Embedded Control Board,ZA,Growth,AFR,USD,55.05,78.64,Available,No,electronics
+EO-10362,Embedded Control Board,AL,EMEA,CEE,EUR,163.12,233.03,Available,No,electronics
+EO-10365,Embedded Control Board,GR,EMEA,IIG,EUR,634.67,906.67,Available,No,electronics
+EO-10406,Power Management Unit,HK,GRC,GRC,HKD,5238.94,8732.24,Available,No,electronics
+EO-10365,Embedded Control Board,HK,GRC,GRC,HKD,49828.59,83046.15,Available,No,electronics
+EO-10404,Power Management Unit,HK,GRC,GRC,HKD,3229.03,5381.72,Available,No,electronics
+EO-10406,Power Management Unit,LY,EMEA,AFRICA,USD,1571.66,2245.23,Available,No,electronics
+EO-10408,Power Management Unit,LY,EMEA,AFRICA,USD,2017.46,2882.09,Available,No,electronics
+EO-10407,Power Management Unit,MX,Growth,LATAM,USD,3244.27,4634.67,Available,No,electronics
+EO-10360,Embedded Control Board,PH,Growth,APAC,,8651.67,12359.52,Available,No,electronics
+EO-10406,Power Management Unit,PS,EMEA,MET,USD,1738.26,2483.23,Available,No,electronics
+EO-10407,Power Management Unit,SA,Growth,MET,USD,2405.87,3436.96,Available,No,electronics
+EO-10363,Embedded Control Board,PE,Growth,LATAM,USD,162.42,232.03,Available,No,electronics
+EO-10406,Power Management Unit,TR,Growth,MET,EUR,1173.51,1676.44,Available,No,electronics
+EO-10362,Embedded Control Board,TR,Growth,MET,EUR,64.02,91.45,Available,No,electronics
+EO-10408,Power Management Unit,TW,GRC,GRC,TWD,36665.04,96486.89,Available,No,electronics
+EO-10360,Embedded Control Board,RU,EMEA,RCA,EUR,211.0,359.46,Available,No,electronics
+EO-10404,Power Management Unit,VN,Growth,APAC,,11920020.61,17028600.87,Available,No,electronics
+EO-10361,Embedded Control Board,IR,EMEA,MET,EUR,57.77,82.52,Available,No,electronics
+EO-10363,Embedded Control Board,IR,EMEA,MET,EUR,67.28,96.11,Available,No,electronics
+EO-10195,Power Management Unit,GE,EMEA,RCA,EUR,0.88,1.26,Available,No,electronics
+EO-10186,Power Management Unit,VN,Growth,APAC,,8829199.79,12613142.55,Available,No,electronics
+EO-10195,Power Management Unit,VN,Growth,APAC,,111496.23,159280.32,Available,No,electronics
+EO-10189,Power Management Unit,RU,EMEA,RCA,EUR,2748.31,4681.95,Available,No,electronics
+EO-10196,Power Management Unit,RU,EMEA,RCA,EUR,373.37,636.07,Available,No,electronics
+EO-10351,Display Assembly,KR,Growth,APAC,,1132.67,1618.09,Available,Yes,electronics
+EO-10177,Display Assembly,VE,Growth,LATAM,USD,244.9,349.85,Available,No,electronics
+EO-10336,Display Assembly,VE,Growth,LATAM,USD,870.82,1244.03,Available,No,electronics
+EO-10194,Power Management Unit,MY,Growth,APAC,MYR,5867.9,8382.72,Available,No,electronics
+EO-10344,Display Assembly,PH,Growth,APAC,,21576.44,30823.49,Available,No,electronics
+EO-10341,Display Assembly,ID,Growth,APAC,,5197885.87,7425551.24,Available,No,electronics
+EO-10190,Power Management Unit,ID,Growth,APAC,,3652999.5,5218570.72,Available,No,electronics
+EO-10344,Display Assembly,ID,Growth,APAC,,6432553.16,9189361.66,Available,No,electronics
+EO-10343,Display Assembly,ID,Growth,APAC,,1191650.63,1702358.05,Available,No,electronics
+EO-10348,Display Assembly,MX,Growth,LATAM,USD,543.95,777.07,Available,No,electronics
+EO-10192,Power Management Unit,MX,Growth,LATAM,USD,0.76,1.09,Available,No,electronics
+EO-10185,Power Management Unit,MX,Growth,LATAM,USD,252.98,361.4,Available,No,electronics
+EO-10178,Display Assembly,MX,Growth,LATAM,,,,Cost and list price missing,No,electronics
+EO-10185,Power Management Unit,BR,Growth,LATAM,USD,452.12,645.89,Available,No,electronics
+EO-10353,Signal Processing Module,BR,Growth,LATAM,USD,226.83,324.04,Available,No,electronics
+EO-10182,Power Management Unit,ZA,Growth,AFR,USD,4655.66,6650.95,Available,No,electronics
+EO-10186,Power Management Unit,ZA,Growth,AFR,USD,567.32,810.46,Available,No,electronics
+EO-10189,Power Management Unit,PT,EMEA,Iberia,EUR,1348.65,1926.64,Available,No,electronics
+EO-10178,Display Assembly,PT,EMEA,Iberia,EUR,303.83,434.05,Available,No,electronics
+EO-10177,Display Assembly,PT,EMEA,Iberia,EUR,395.5,564.99,Available,No,electronics
+EO-10342,Display Assembly,PT,EMEA,Iberia,EUR,514.42,734.89,Available,No,electronics
+EO-10339,Display Assembly,IT,EMEA,IIG,EUR,738.01,1054.3,Available,No,electronics
+EO-10185,Power Management Unit,IT,EMEA,IIG,EUR,466.15,665.93,Available,No,electronics
+EO-10176,Display Assembly,IT,EMEA,IIG,EUR,879.22,1256.02,Available,No,electronics
+EO-10351,Display Assembly,IT,EMEA,IIG,EUR,0.74,1.06,Available,No,electronics
+EO-10177,Display Assembly,IL,EMEA,IIG,USD,263.16,375.94,Available,No,electronics
+EO-10195,Power Management Unit,IE,EMEA,UKI,EUR,1.02,1.46,Available,No,electronics
+EO-10177,Display Assembly,IE,EMEA,UKI,EUR,278.71,398.16,Available,No,electronics
+EO-10349,Display Assembly,GR,EMEA,IIG,EUR,0.79,1.13,Available,No,electronics
+EO-10348,Display Assembly,ES,EMEA,Iberia,EUR,279.64,399.49,Available,No,electronics
+EO-10196,Power Management Unit,ES,EMEA,Iberia,EUR,536.06,765.79,Available,No,electronics
+EO-10349,Display Assembly,ES,EMEA,Iberia,EUR,0.41,0.59,Available,No,electronics
+EO-10339,Display Assembly,YE,EMEA,MET,USD,1351.53,1930.76,Available,No,electronics
+EO-10195,Power Management Unit,YE,EMEA,MET,USD,0.44,0.63,Available,No,electronics
+EO-10342,Display Assembly,TN,EMEA,AFRICA,USD,525.78,751.11,Available,No,electronics
+EO-10192,Power Management Unit,TH,Growth,APAC,THB,81.96,117.08,Available,No,electronics
+EO-10193,Power Management Unit,SA,Growth,MET,USD,0.68,0.97,Available,No,electronics
+EO-10190,Power Management Unit,SA,Growth,MET,USD,720.6,1029.43,Available,No,electronics
+EO-10180,Power Management Unit,SA,Growth,MET,USD,1605.8,2294.0,Available,No,electronics
+EO-10182,Power Management Unit,RO,EMEA,CEE,EUR,1584.25,2263.22,Available,No,electronics
+EO-10344,Display Assembly,RO,EMEA,CEE,EUR,538.79,769.69,Available,No,electronics
+EO-10196,Power Management Unit,RO,EMEA,CEE,EUR,240.34,343.35,Available,No,electronics
+EO-10339,Display Assembly,PS,EMEA,MET,USD,1270.38,1814.83,Available,No,electronics
+EO-10180,Power Management Unit,PS,EMEA,MET,USD,942.66,1346.66,Available,No,electronics
+EO-10176,Display Assembly,PS,EMEA,MET,USD,356.93,509.9,Available,No,electronics
+EO-10342,Display Assembly,PS,EMEA,MET,USD,238.35,340.5,Available,No,electronics
+EO-10181,Power Management Unit,PL,EMEA,CEE,EUR,2916.18,4165.97,Available,No,electronics
+EO-10339,Display Assembly,PL,EMEA,CEE,EUR,656.88,938.4,Available,No,electronics
+EO-10348,Display Assembly,PL,EMEA,CEE,EUR,612.0,874.29,Available,No,electronics
+EO-10192,Power Management Unit,PE,Growth,LATAM,USD,0.96,1.37,Available,No,electronics
+EO-10190,Power Management Unit,PE,Growth,LATAM,USD,255.5,365.01,Available,No,electronics
+EO-10192,Power Management Unit,LY,EMEA,AFRICA,USD,0.75,1.07,Available,No,electronics
+EO-10353,Signal Processing Module,LY,EMEA,AFRICA,USD,265.3,378.99,Available,No,electronics
+EO-10192,Power Management Unit,KE,Growth,MET,USD,1.13,1.61,Available,No,electronics
+EO-10195,Power Management Unit,KE,Growth,MET,USD,1.08,1.55,Available,No,electronics
+EO-10348,Display Assembly,JP,Japan,Japan,JPY,103046.39,278503.75,Available,No,electronics
+EO-10195,Power Management Unit,JP,Japan,Japan,JPY,1970.77,5326.42,Available,No,electronics
+EO-10344,Display Assembly,IQ,EMEA,MET,USD,410.38,586.25,Available,No,electronics
+EO-10178,Display Assembly,IQ,EMEA,MET,USD,210.83,301.19,Available,No,electronics
+EO-10353,Signal Processing Module,IQ,EMEA,MET,USD,426.94,609.92,Available,No,electronics
+EO-10344,Display Assembly,IN,Growth,ISC,,35749.36,51070.52,Available,No,electronics
+EO-10195,Power Management Unit,IN,Growth,ISC,,69.3,99.0,Available,No,electronics
+EO-10342,Display Assembly,IN,Growth,ISC,,20059.97,28657.1,Available,No,electronics
+EO-10186,Power Management Unit,HU,EMEA,CEE,EUR,571.06,815.8,Available,No,electronics
+EO-10343,Display Assembly,HK,GRC,GRC,HKD,356.8,594.32,Available,No,electronics
+EO-10185,Power Management Unit,GT,Growth,LATAM,USD,368.56,526.52,Available,No,electronics
+EO-10176,Display Assembly,GT,Growth,LATAM,USD,461.49,659.28,Available,No,electronics
+EO-10344,Display Assembly,EG,Growth,MET,USD,335.32,479.02,Available,No,electronics
+EO-10181,Power Management Unit,CZ,EMEA,CEE,EUR,3575.7,5108.14,Available,No,electronics
+EO-10186,Power Management Unit,CZ,EMEA,CEE,EUR,460.93,658.47,Available,No,electronics
+EO-10176,Display Assembly,CZ,EMEA,CEE,EUR,547.5,782.14,Available,No,electronics
+EO-10336,Display Assembly,CZ,EMEA,CEE,EUR,700.03,1000.04,Available,No,electronics
+EO-10182,Power Management Unit,CO,Growth,LATAM,USD,962.17,1374.52,Available,No,electronics
+EO-10177,Display Assembly,CO,Growth,LATAM,USD,308.3,440.42,Available,No,electronics
+EO-10343,Display Assembly,CO,Growth,LATAM,USD,54.02,77.17,Available,No,electronics
+EO-10339,Display Assembly,CL,Growth,LATAM,USD,542.8,775.43,Available,No,electronics
+EO-10176,Display Assembly,CL,Growth,LATAM,USD,406.63,580.89,Available,No,electronics
+EO-10178,Display Assembly,CL,Growth,LATAM,USD,137.55,196.5,Available,No,electronics
+EO-10192,Power Management Unit,SE,EMEA,Nordics,SEK,4.83,6.89,Available,No,electronics
+EO-10190,Power Management Unit,SE,EMEA,Nordics,SEK,10223.71,14605.3,Available,No,electronics
+EO-10180,Power Management Unit,PR,Growth,LATAM,USD,898.06,1282.94,Available,No,electronics
+EO-10194,Power Management Unit,FI,EMEA,Nordics,EUR,746.11,1065.88,Available,No,electronics
+EO-10339,Display Assembly,FI,EMEA,Nordics,EUR,1512.33,2160.48,Available,No,electronics
+EO-10177,Display Assembly,FI,EMEA,Nordics,EUR,170.2,243.15,Available,No,electronics
+EO-10344,Display Assembly,AE,Growth,MET,USD,465.94,665.63,Available,No,electronics
+EO-10176,Display Assembly,AE,Growth,MET,USD,895.36,1279.09,Available,No,electronics
+EO-10336,Display Assembly,GB,EMEA,UKI,GBP,1067.48,1524.97,Available,No,electronics
+EO-10190,Power Management Unit,DK,EMEA,Nordics,DKK,3044.03,4348.63,Available,No,electronics
+EO-10195,Power Management Unit,DK,EMEA,Nordics,DKK,5.0,7.14,Available,No,electronics
+EO-10341,Display Assembly,DE,EMEA,DACH,EUR,282.04,402.91,Available,No,electronics
+EO-10195,Power Management Unit,DE,EMEA,DACH,EUR,0.44,0.63,Available,No,electronics
+EO-10350,Display Assembly,CH,EMEA,DACH,CHF,0.52,0.74,Available,No,electronics
+EO-10178,Display Assembly,CA,NAR,CANADA,CAD,208.65,417.3,Available,No,electronics
+EO-10181,Power Management Unit,BE,EMEA,BNL,EUR,3021.13,4315.89,Available,No,electronics
+EO-10177,Display Assembly,BE,EMEA,BNL,EUR,241.35,344.78,Available,No,electronics
+EO-10193,Power Management Unit,NZ,Growth,APAC,NZD,1812.66,2589.52,Available,No,electronics
+EO-10339,Display Assembly,NZ,Growth,APAC,NZD,1914.63,2735.18,Available,No,electronics
+EO-10196,Power Management Unit,NZ,Growth,APAC,NZD,685.42,979.17,Available,No,electronics
+EO-10349,Display Assembly,NZ,Growth,APAC,NZD,0.54,0.77,Available,No,electronics
+EO-10186,Power Management Unit,TR,Growth,MET,EUR,263.68,376.69,Available,No,electronics
+EO-10195,Power Management Unit,TR,Growth,MET,EUR,1.0,1.43,Available,No,electronics
+EO-10177,Display Assembly,TR,Growth,MET,EUR,155.44,222.06,Available,No,electronics
+EO-10342,Display Assembly,TR,Growth,MET,EUR,451.26,644.66,Available,No,electronics
+EO-10348,Display Assembly,NO,EMEA,Nordics,NOK,5174.41,7392.01,Available,No,electronics
+EO-10178,Display Assembly,AL,EMEA,CEE,EUR,118.24,168.91,Available,No,electronics
+EO-10196,Power Management Unit,AL,EMEA,CEE,EUR,649.94,928.49,Available,No,electronics
+EO-10176,Display Assembly,KZ,EMEA,RCA,EUR,780.13,1114.47,Available,No,electronics
+EO-10351,Display Assembly,KZ,EMEA,RCA,EUR,0.87,1.24,Available,No,electronics
+EO-10349,Display Assembly,CG,EMEA,AFRICA,EUR,1.0,1.43,Available,No,electronics
+EO-10348,Display Assembly,DO,Growth,LATAM,USD,404.09,577.28,Available,No,electronics
+EO-10182,Power Management Unit,AR,Growth,LATAM,USD,2607.63,3725.18,Available,No,electronics
+EO-10185,Power Management Unit,AR,Growth,LATAM,USD,391.2,558.86,Available,No,electronics
+EO-10190,Power Management Unit,AR,Growth,LATAM,USD,239.6,342.29,Available,No,electronics
+EO-10353,Signal Processing Module,AR,Growth,LATAM,USD,331.62,473.74,Available,No,electronics
+EO-10343,Display Assembly,AR,Growth,LATAM,USD,90.3,129.0,Available,No,electronics
+EO-10193,Power Management Unit,SG,Growth,APAC,,1958.06,2797.22,Available,No,electronics
+EO-10194,Power Management Unit,NL,EMEA,BNL,EUR,1290.61,1843.73,Available,No,electronics
+EO-10180,Power Management Unit,US,NAR,US,USD,3900.25,6724.57,Available,No,electronics
+EO-10349,Display Assembly,US,NAR,US,USD,0.91,1.58,Available,No,electronics
+EO-10280,Display Assembly,PR,Growth,LATAM,USD,1.12,1.6,Available,No,electronics
+EO-10278,Display Assembly,ID,Growth,APAC,,17690898.44,25272712.06,Available,No,electronics
+EO-10288,Power Management Unit,ID,Growth,APAC,,17337275.17,24767535.96,Available,No,electronics
+EO-10268,Display Assembly,IN,Growth,ISC,,39835.92,56908.45,Available,No,electronics
+EO-10280,Display Assembly,AU,Growth,APAC,AUD,1.13,1.62,Available,No,electronics
+EO-10278,Display Assembly,BE,EMEA,BNL,EUR,586.79,838.27,Available,No,electronics
+EO-10275,Display Assembly,CH,EMEA,DACH,CHF,452.86,646.95,Available,No,electronics
+EO-10271,Display Assembly,DE,EMEA,DACH,EUR,73.44,104.91,Available,No,electronics
+EO-10281,Display Assembly,DE,EMEA,DACH,EUR,0.6,0.86,Available,No,electronics
+EO-10270,Display Assembly,DE,EMEA,DACH,EUR,31.91,45.59,Available,No,electronics
+EO-10268,Display Assembly,FR,EMEA,France,EUR,1299.6,1856.58,Available,No,electronics
+EO-10263,Display Assembly,NZ,Growth,APAC,NZD,336.95,481.36,Available,No,electronics
+EO-10281,Display Assembly,SE,EMEA,Nordics,SEK,10.97,15.67,Available,No,electronics
+EO-10271,Display Assembly,AE,Growth,MET,USD,37.17,53.1,Available,No,electronics
+EO-10275,Display Assembly,EG,Growth,MET,USD,801.58,1145.11,Available,No,electronics
+EO-10263,Display Assembly,GB,EMEA,UKI,GBP,473.83,676.89,Available,No,electronics
+EO-10268,Display Assembly,HK,GRC,GRC,HKD,7423.62,12373.47,Available,No,electronics
+EO-10262,Display Assembly,IE,EMEA,UKI,EUR,962.91,1375.59,Available,No,electronics
+EO-10276,Display Assembly,IE,EMEA,UKI,EUR,293.95,419.94,Available,No,electronics
+EO-10270,Display Assembly,IT,EMEA,IIG,EUR,82.77,118.24,Available,No,electronics
+EO-10280,Display Assembly,IT,EMEA,IIG,EUR,0.43,0.61,Available,No,electronics
+EO-10280,Display Assembly,LY,EMEA,AFRICA,USD,0.58,0.82,Available,No,electronics
+EO-10268,Display Assembly,PL,EMEA,CEE,EUR,902.08,1288.69,Available,No,electronics
+EO-10263,Display Assembly,PL,EMEA,CEE,EUR,515.9,737.0,Available,No,electronics
+EO-10276,Display Assembly,PL,EMEA,CEE,EUR,201.19,287.41,Available,No,electronics
+EO-10262,Display Assembly,PS,EMEA,MET,USD,499.78,713.97,Available,No,electronics
+EO-10281,Display Assembly,PT,EMEA,Iberia,EUR,0.68,0.97,Available,No,electronics
+EO-10278,Display Assembly,RO,EMEA,CEE,EUR,404.35,577.65,Available,No,electronics
+EO-10262,Display Assembly,TN,EMEA,AFRICA,USD,1474.58,2106.54,Available,No,electronics
+EO-10270,Display Assembly,YE,EMEA,MET,USD,70.53,100.75,Available,No,electronics
+EO-10280,Display Assembly,BR,Growth,LATAM,USD,0.57,0.81,Available,No,electronics
+EO-10278,Display Assembly,TR,Growth,MET,EUR,380.05,542.93,Available,No,electronics
+EO-10262,Display Assembly,TR,Growth,MET,EUR,414.72,592.46,Available,No,electronics
+EO-10270,Display Assembly,CA,NAR,CANADA,CAD,68.6,137.2,Available,No,electronics
+EO-10278,Display Assembly,CO,Growth,LATAM,USD,397.05,567.22,Available,No,electronics
+EO-10276,Display Assembly,CO,Growth,LATAM,USD,206.51,295.02,Available,No,electronics
+EO-10275,Display Assembly,EC,Growth,LATAM,USD,254.44,363.49,Available,No,electronics
+EO-10280,Display Assembly,PE,Growth,LATAM,USD,0.46,0.65,Available,No,electronics
+EO-10262,Display Assembly,SA,Growth,MET,USD,1163.74,1662.49,Available,No,electronics
+EO-10270,Display Assembly,SY,EMEA,MET,EUR,116.26,166.09,Available,No,electronics
+EO-10281,Display Assembly,TW,GRC,GRC,TWD,26.35,69.33,Available,No,electronics
+EO-10274,Display Assembly,TW,GRC,GRC,TWD,65019.67,171104.38,Available,No,electronics
+EO-10274,Display Assembly,VE,Growth,LATAM,USD,1301.08,1858.69,Available,No,electronics
+EO-10276,Display Assembly,VE,Growth,LATAM,USD,230.44,329.2,Available,No,electronics
+EO-10269,Display Assembly,NO,EMEA,Nordics,NOK,10767.9,15382.71,Available,No,electronics
+EO-10274,Display Assembly,CG,EMEA,AFRICA,EUR,1215.42,1736.31,Available,No,electronics
+EO-10269,Display Assembly,CG,EMEA,AFRICA,EUR,794.89,1135.56,Available,No,electronics
+EO-10275,Display Assembly,CG,EMEA,AFRICA,EUR,847.31,1210.44,Available,No,electronics
+EO-10268,Display Assembly,AL,EMEA,CEE,EUR,715.56,1022.24,Available,No,electronics
+EO-10262,Display Assembly,AR,Growth,LATAM,USD,638.95,912.79,Available,No,electronics
+EO-10270,Display Assembly,AR,Growth,LATAM,USD,37.58,53.68,Available,No,electronics
+EO-10263,Display Assembly,NL,EMEA,BNL,EUR,384.23,548.9,Available,No,electronics
+EO-10271,Display Assembly,DO,Growth,LATAM,USD,53.71,76.72,Available,No,electronics
+EO-10280,Display Assembly,US,NAR,US,USD,0.94,1.61,Available,No,electronics
+EO-10881,Network Interface Module,AE,Growth,MET,USD,237.92,339.98,Available,No,electronics
+EO-10880,Network Interface Module,AE,Growth,MET,USD,218.99,312.94,Available,No,electronics
+EO-10881,Network Interface Module,AR,Growth,LATAM,USD,169.54,242.27,Available,No,electronics
+EO-10881,Network Interface Module,AT,EMEA,DACH,EUR,231.62,330.98,Available,No,electronics
+EO-10881,Network Interface Module,BE,EMEA,BNL,EUR,214.68,306.77,Available,No,electronics
+EO-10883,Network Interface Module,BE,EMEA,BNL,EUR,311.64,445.33,Available,No,electronics
+EO-10876,Network Interface Module,BE,EMEA,BNL,EUR,273.69,391.1,Available,No,electronics
+EO-10877,Network Interface Module,BR,Growth,LATAM,USD,173.97,248.6,Available,No,electronics
+EO-10875,Network Interface Module,CH,EMEA,DACH,CHF,194.34,277.71,Available,No,electronics
+EO-10879,Network Interface Module,CZ,EMEA,CEE,EUR,200.71,286.82,Available,No,electronics
+EO-10883,Network Interface Module,DO,Growth,LATAM,USD,137.45,196.42,Available,No,electronics
+EO-10875,Network Interface Module,GB,EMEA,UKI,GBP,173.44,247.84,Available,No,electronics
+EO-10879,Network Interface Module,GR,EMEA,IIG,EUR,256.02,365.84,Available,No,electronics
+EO-10880,Network Interface Module,GT,Growth,LATAM,USD,217.81,311.25,Available,No,electronics
+EO-10877,Network Interface Module,IE,EMEA,UKI,EUR,267.46,382.2,Available,No,electronics
+EO-10876,Network Interface Module,IE,EMEA,UKI,EUR,202.36,289.18,Available,No,electronics
+EO-10875,Network Interface Module,IQ,EMEA,MET,USD,245.84,351.3,Available,No,electronics
+EO-10878,Network Interface Module,KE,Growth,MET,USD,351.02,501.6,Available,No,electronics
+EO-10879,Network Interface Module,KR,Growth,APAC,USD,179.26,256.17,Available,No,electronics
+EO-10876,Network Interface Module,KR,Growth,APAC,USD,263.03,375.87,Available,No,electronics
+EO-10877,Network Interface Module,NL,EMEA,BNL,EUR,333.97,477.24,Available,No,electronics
+EO-10877,Network Interface Module,RU,EMEA,RCA,EUR,239.78,342.65,Available,No,electronics
+EO-10875,Network Interface Module,SA,Growth,MET,USD,177.04,252.99,Available,No,electronics
+EO-10877,Network Interface Module,SG,Growth,APAC,SGD,283.2,404.69,Available,No,electronics
+EO-10880,Network Interface Module,SY,EMEA,MET,EUR,317.21,453.29,Available,No,electronics
+EO-10880,Network Interface Module,TH,Growth,APAC,THB,4188.72,5985.69,Available,No,electronics
+EO-10883,Network Interface Module,TH,Growth,APAC,THB,3792.69,5419.76,Available,No,electronics
+EO-10875,Network Interface Module,TN,EMEA,AFRICA,USD,277.04,395.89,Available,No,electronics
+EO-10879,Network Interface Module,TR,Growth,MET,EUR,134.89,192.76,Available,No,electronics
+EO-10883,Network Interface Module,TR,Growth,MET,EUR,137.98,197.17,Available,No,electronics
+EO-10876,Network Interface Module,TR,Growth,MET,EUR,244.86,349.9,Available,No,electronics
+EO-10880,Network Interface Module,TW,GRC,GRC,TWD,6372.94,15932.78,Available,No,electronics
+EO-10882,Network Interface Module,VN,Growth,APAC,USD,76.78,109.72,Available,No,electronics
+EO-10875,Network Interface Module,ZA,Growth,AFR,USD,179.28,256.19,Available,No,electronics
+EO-11489,Signal Processing Module,EG,Growth,MET,USD,6610.55,9446.48,Available,No,electronics
+EO-11489,Signal Processing Module,IL,EMEA,IIG,USD,6531.29,9333.21,Available,No,electronics
+EO-11489,Signal Processing Module,PR,Growth,LATAM,USD,5133.87,7336.3,Available,No,electronics
+EO-11492,Signal Processing Module,AR,Growth,LATAM,USD,512.47,732.32,Available,No,electronics
+EO-11492,Signal Processing Module,CA,NAR,CANADA,CAD,258.31,448.35,Available,No,electronics
+EO-11492,Signal Processing Module,KZ,EMEA,RCA,EUR,473.61,676.79,Available,No,electronics
+EO-11492,Signal Processing Module,LY,EMEA,AFRICA,USD,269.56,385.2,Available,No,electronics
+EO-11492,Signal Processing Module,RO,EMEA,CEE,EUR,498.15,711.85,Available,No,electronics
+EO-11492,Signal Processing Module,SE,EMEA,Nordics,SEK,3078.34,4398.95,Available,No,electronics
+EO-11492,Signal Processing Module,TH,Growth,APAC,THB,8187.95,11700.58,Available,No,electronics
+EO-10873,Embedded Control Board,DO,Growth,LATAM,USD,4433.65,6335.69,Available,No,electronics
+EO-10873,Embedded Control Board,MX,Growth,LATAM,USD,3875.22,5537.69,Available,No,electronics
+EO-10868,Embedded Control Board,AE,Growth,MET,USD,3641.75,5204.06,Available,No,electronics
+EO-10868,Embedded Control Board,CO,Growth,LATAM,USD,3522.94,5034.29,Available,No,electronics
+EO-10868,Embedded Control Board,DO,Growth,LATAM,USD,3818.25,5456.29,Available,No,electronics
+EO-10868,Embedded Control Board,MY,Growth,APAC,MYR,10039.81,14346.88,Available,No,electronics
+EO-10868,Embedded Control Board,NL,EMEA,BNL,EUR,3282.17,4690.22,Available,No,electronics
+EO-10868,Embedded Control Board,TR,Growth,MET,EUR,2410.58,3444.71,Available,No,electronics
+EO-11497,Embedded Control Board,AE,Growth,MET,USD,33242.62,47503.71,Available,No,electronics
+EO-11497,Embedded Control Board,AR,Growth,LATAM,USD,33939.91,48500.13,Available,No,electronics
+EO-11496,Embedded Control Board,AT,EMEA,DACH,EUR,86324.85,123358.22,Available,No,electronics
+EO-11496,Embedded Control Board,AU,Growth,APAC,AUD,241253.75,344751.6,Available,No,electronics
+EO-10866,Network Interface Module,BE,EMEA,BNL,EUR,14668.94,20961.92,Available,No,electronics
+EO-11498,Embedded Control Board,BE,EMEA,BNL,EUR,78051.57,111535.7,Available,No,electronics
+EO-11498,Embedded Control Board,CG,EMEA,AFRICA,EUR,131199.6,187484.23,Available,No,electronics
+EO-11497,Embedded Control Board,CL,Growth,LATAM,USD,50611.28,72323.51,Available,No,electronics
+EO-10869,Embedded Control Board,CZ,EMEA,CEE,EUR,1815.58,2594.47,Available,No,electronics
+EO-11497,Embedded Control Board,DK,EMEA,Nordics,DKK,259347.29,370607.27,Available,No,electronics
+EO-10871,Embedded Control Board,DO,Growth,LATAM,USD,15080.59,21550.15,Available,No,electronics
+EO-10871,Embedded Control Board,EC,Growth,LATAM,USD,12842.83,18352.4,Available,No,electronics
+EO-11497,Embedded Control Board,EC,Growth,LATAM,USD,27792.93,39716.1,Available,No,electronics
+EO-10869,Embedded Control Board,FR,EMEA,France,EUR,866.77,1238.62,Available,No,electronics
+EO-11496,Embedded Control Board,FR,EMEA,France,EUR,114362.42,163423.9,Available,No,electronics
+EO-11497,Embedded Control Board,GE,EMEA,RCA,EUR,53886.55,77003.88,Available,No,electronics
+EO-11496,Embedded Control Board,GR,EMEA,IIG,EUR,147873.82,211311.7,Available,No,electronics
+EO-11498,Embedded Control Board,IL,EMEA,IIG,USD,106070.36,151574.54,Available,No,electronics
+EO-10871,Embedded Control Board,KZ,EMEA,RCA,EUR,14428.2,20617.9,Available,No,electronics
+EO-10869,Embedded Control Board,MX,Growth,LATAM,USD,1253.67,1791.49,Available,No,electronics
+EO-11498,Embedded Control Board,NZ,Growth,APAC,NZD,206974.57,295766.66,Available,No,electronics
+EO-10869,Embedded Control Board,PR,Growth,LATAM,USD,2296.57,3281.79,Available,No,electronics
+EO-10871,Embedded Control Board,PS,EMEA,MET,USD,13161.67,18808.02,Available,No,electronics
+EO-11496,Embedded Control Board,PS,EMEA,MET,USD,118669.07,169578.1,Available,No,electronics
+EO-11498,Embedded Control Board,PT,EMEA,Iberia,EUR,155614.33,222372.88,Available,No,electronics
+EO-11496,Embedded Control Board,SG,Growth,APAC,SGD,141251.92,201848.99,Available,No,electronics
+EO-10871,Embedded Control Board,SY,EMEA,MET,EUR,10264.33,14667.73,Available,No,electronics
+EO-11498,Embedded Control Board,SY,EMEA,MET,EUR,58807.13,84035.38,Available,No,electronics
+EO-10869,Embedded Control Board,YE,EMEA,MET,USD,1750.7,2501.75,Available,No,electronics
+EO-10871,Embedded Control Board,TW,GRC,GRC,TWD,228192.19,674692.15,Available,No,electronics
+EO-10871,Embedded Control Board,TH,Growth,APAC,THB,260452.29,372186.32,Available,No,electronics
+EO-11496,Embedded Control Board,TH,Growth,APAC,THB,4593682.25,6564371.94,Available,No,electronics
+EO-11498,Embedded Control Board,RU,EMEA,RCA,EUR,133592.8,190904.11,Available,No,electronics
+EO-11501,Power Management Unit,VE,Growth,LATAM,USD,16892.95,24140.03,Available,No,electronics
+EO-10885,Power Management Unit,ZA,Growth,AFR,USD,1902.34,2718.44,Available,No,electronics
+EO-10890,Power Management Unit,RU,EMEA,RCA,EUR,9293.56,13280.51,Available,No,electronics
+EO-11504,Power Management Unit,RU,EMEA,RCA,EUR,145.72,208.23,Available,Yes,electronics
+EO-10890,Power Management Unit,TR,Growth,MET,EUR,6658.8,9515.43,Available,No,electronics
+EO-10890,Power Management Unit,LY,EMEA,AFRICA,USD,4793.12,6849.37,Available,No,electronics
+EO-10855,Power Management Unit,HK,GRC,GRC,HKD,140103.22,333584.72,Available,No,electronics
+EO-11501,Power Management Unit,IL,EMEA,IIG,USD,14972.9,21396.28,Available,No,electronics
+EO-11504,Power Management Unit,IL,EMEA,IIG,USD,208.63,298.13,Available,Yes,electronics
+EO-10885,Power Management Unit,CH,EMEA,DACH,CHF,2125.85,3037.85,Available,No,electronics
+EO-10886,Embedded Control Board,CH,EMEA,DACH,CHF,31952.9,45660.69,Available,No,electronics
+EO-11504,Power Management Unit,NZ,Growth,APAC,NZD,319.83,457.03,Available,Yes,electronics
+EO-10874,Power Management Unit,PT,EMEA,Iberia,EUR,3888.07,5556.05,Available,No,electronics
+EO-10855,Power Management Unit,PS,EMEA,MET,USD,22318.2,31892.71,Available,No,electronics
+EO-10887,Embedded Control Board,PR,Growth,LATAM,USD,50659.41,72392.3,Available,No,electronics
+EO-11501,Power Management Unit,PL,EMEA,CEE,EUR,12961.89,18522.54,Available,No,electronics
+EO-10855,Power Management Unit,NO,EMEA,Nordics,NOK,139118.74,198800.68,Available,No,electronics
+EO-10874,Power Management Unit,NO,EMEA,Nordics,NOK,64550.37,92242.48,Available,No,electronics
+EO-10887,Embedded Control Board,IT,EMEA,IIG,EUR,30240.64,43213.88,Available,No,electronics
+EO-10874,Power Management Unit,IT,EMEA,IIG,EUR,5670.28,8102.83,Available,No,electronics
+EO-10855,Power Management Unit,IQ,EMEA,MET,USD,14282.11,20409.14,Available,No,electronics
+EO-10885,Power Management Unit,GT,Growth,LATAM,USD,1860.63,2658.84,Available,No,electronics
+EO-10890,Power Management Unit,GT,Growth,LATAM,USD,6441.51,9204.92,Available,No,electronics
+EO-11501,Power Management Unit,GR,EMEA,IIG,EUR,15201.1,21722.36,Available,No,electronics
+EO-10888,Embedded Control Board,GE,EMEA,RCA,EUR,1200.71,1715.82,Available,No,electronics
+EO-10874,Power Management Unit,GE,EMEA,RCA,EUR,6242.39,8920.38,Available,No,electronics
+EO-10885,Power Management Unit,CZ,EMEA,CEE,EUR,2604.84,3722.32,Available,No,electronics
+EO-11501,Power Management Unit,CL,Growth,LATAM,USD,24211.19,34597.8,Available,No,electronics
+EO-10888,Embedded Control Board,AR,Growth,LATAM,USD,1543.45,2205.59,Available,No,electronics
+EO-10855,Power Management Unit,AR,Growth,LATAM,USD,12829.02,18332.68,Available,No,electronics
+EO-11504,Power Management Unit,AE,Growth,MET,USD,297.05,424.48,Available,Yes,electronics
+EO-10855,Power Management Unit,KZ,EMEA,RCA,EUR,22010.29,31452.71,Available,No,electronics
+EO-10887,Embedded Control Board,DE,EMEA,DACH,EUR,43043.51,61509.17,Available,No,electronics
+EO-10861,Embedded Control Board,AU,Growth,APAC,AUD,22670.9,32396.71,Available,No,electronics
+EO-10888,Embedded Control Board,AT,EMEA,DACH,EUR,764.18,1092.01,Available,No,electronics
+EO-10890,Power Management Unit,AT,EMEA,DACH,EUR,5567.27,7955.64,Available,No,electronics
+EO-10874,Power Management Unit,GB,EMEA,UKI,GBP,4255.54,6081.16,Available,No,electronics
+EO-10861,Embedded Control Board,CA,NAR,CANADA,CAD,44028.99,76421.11,Available,No,electronics
+EO-10890,Power Management Unit,MY,Growth,APAC,MYR,46532.08,66494.35,Available,No,electronics
+EO-10855,Power Management Unit,TW,GRC,GRC,TWD,455703.67,1251601.46,Available,No,electronics
+EO-10887,Embedded Control Board,DO,Growth,LATAM,USD,24149.5,34509.64,Available,No,electronics
+EO-10874,Power Management Unit,PH,Growth,APAC,USD,2557.29,3654.36,Available,No,electronics
+EO-10885,Power Management Unit,PE,Growth,LATAM,USD,1222.76,1747.33,Available,No,electronics
+EO-10887,Embedded Control Board,AL,EMEA,CEE,EUR,18612.53,26597.31,Available,No,electronics
+EO-11257,Network Interface Module,AU,Growth,APAC,AUD,53739.8,76794.17,Available,No,electronics
+EO-11256,Network Interface Module,CH,EMEA,DACH,CHF,21019.0,30036.15,Available,No,electronics
+EO-11252,Network Interface Module,CZ,EMEA,CEE,EUR,74879.21,107002.4,Available,No,electronics
+EO-11252,Network Interface Module,FI,EMEA,Nordics,EUR,77219.96,110347.33,Available,No,electronics
+EO-11257,Network Interface Module,FI,EMEA,Nordics,EUR,73610.43,105189.31,Available,No,electronics
+EO-11252,Network Interface Module,FR,EMEA,France,EUR,76562.62,109407.98,Available,No,electronics
+EO-11252,Network Interface Module,HK,GRC,GRC,HKD,510835.27,1216299.23,Available,No,electronics
+EO-11252,Network Interface Module,IN,Growth,ISC,USD,54663.01,78113.44,Available,No,electronics
+EO-11256,Network Interface Module,IN,Growth,ISC,USD,47441.97,67794.57,Available,No,electronics
+EO-11257,Network Interface Module,IT,EMEA,IIG,EUR,29409.3,42025.89,Available,No,electronics
+EO-11252,Network Interface Module,JP,Japan,Japan,JPY,6167843.39,43174947.35,Available,No,electronics
+EO-11252,Network Interface Module,SE,EMEA,Nordics,SEK,583332.23,833581.76,Available,No,electronics
+EO-11253,Network Interface Module,TW,GRC,GRC,TWD,269898.16,642627.24,Available,No,electronics
+EO-11246,Network Interface Module,CZ,EMEA,CEE,EUR,21075.05,30116.25,Available,No,electronics
+EO-11246,Network Interface Module,PT,EMEA,Iberia,EUR,11208.17,16016.49,Available,No,electronics
+EO-11246,Network Interface Module,SG,Growth,APAC,SGD,14929.17,21333.79,Available,No,electronics
+EO-10685,Network Interface Module,FI,EMEA,Nordics,EUR,9410.41,13447.47,Available,No,electronics
+EO-10685,Network Interface Module,ID,Growth,APAC,USD,9604.59,13724.96,Available,No,electronics
+EO-10685,Network Interface Module,LY,EMEA,AFRICA,USD,8877.82,12686.4,Available,No,electronics
+EO-10685,Network Interface Module,PH,Growth,APAC,USD,6889.48,9845.06,Available,No,electronics
+EO-10685,Network Interface Module,SG,Growth,APAC,SGD,10303.55,14723.78,Available,No,electronics
+EO-10686,Network Interface Module,HU,EMEA,CEE,EUR,2229.22,3185.55,Available,No,electronics
+EO-10686,Network Interface Module,VN,Growth,APAC,USD,2958.0,4226.98,Available,No,electronics
+EO-10687,Network Interface Module,DK,EMEA,Nordics,DKK,41365.25,59110.94,Available,No,electronics
+EO-10687,Network Interface Module,NO,EMEA,Nordics,NOK,85031.74,121510.35,Available,No,electronics
+EO-10687,Network Interface Module,VN,Growth,APAC,USD,11363.15,16237.93,Available,No,electronics
+EO-11559,Embedded Control Board,BR,Growth,LATAM,USD,33801.86,48302.86,Available,No,electronics
+EO-11559,Embedded Control Board,CA,NAR,CANADA,CAD,184937.17,336252.76,Available,No,electronics
+EO-11558,Embedded Control Board,CG,EMEA,AFRICA,EUR,96128.76,137367.99,Available,No,electronics
+EO-11558,Embedded Control Board,GB,EMEA,UKI,GBP,43704.83,62454.2,Available,No,electronics
+EO-11559,Embedded Control Board,GE,EMEA,RCA,EUR,65907.17,94181.35,Available,No,electronics
+EO-11558,Embedded Control Board,GR,EMEA,IIG,EUR,33814.62,48321.1,Available,No,electronics
+EO-11559,Embedded Control Board,GR,EMEA,IIG,EUR,56086.1,80147.03,Available,No,electronics
+EO-11558,Embedded Control Board,IL,EMEA,IIG,USD,73348.73,104815.34,Available,No,electronics
+EO-11559,Embedded Control Board,IL,EMEA,IIG,USD,101316.77,144781.66,Available,No,electronics
+EO-11558,Embedded Control Board,NZ,Growth,APAC,NZD,142672.98,203879.69,Available,No,electronics
+EO-11558,Embedded Control Board,PL,EMEA,CEE,EUR,33961.19,48530.54,Available,No,electronics
+EO-11558,Embedded Control Board,PR,Growth,LATAM,USD,74137.31,105942.22,Available,No,electronics
+EO-11558,Embedded Control Board,SG,Growth,APAC,SGD,157391.13,224911.92,Available,No,electronics
+EO-11554,Display Assembly,AE,Growth,MET,USD,81429.64,116362.95,Available,No,electronics
+EO-11554,Display Assembly,AT,EMEA,DACH,EUR,72140.17,103088.3,Available,No,electronics
+EO-11554,Display Assembly,BR,Growth,LATAM,USD,36130.92,51631.08,Available,No,electronics
+EO-11554,Display Assembly,CO,Growth,LATAM,USD,28041.19,40070.85,Available,No,electronics
+EO-11554,Display Assembly,RU,EMEA,RCA,EUR,75194.69,107453.21,Available,No,electronics
+EO-11554,Display Assembly,SG,Growth,APAC,SGD,131687.27,188181.12,Available,No,electronics
+EO-11554,Display Assembly,YE,EMEA,MET,USD,50270.82,71837.0,Available,No,electronics
+EO-11035,Signal Processing Module,PT,EMEA,Iberia,EUR,2914.66,4165.04,Available,No,electronics
+EO-11036,Signal Processing Module,CZ,EMEA,CEE,EUR,428.51,612.35,Available,No,electronics
+EO-11036,Signal Processing Module,GR,EMEA,IIG,EUR,1637.85,2340.49,Available,No,electronics
+EO-11036,Signal Processing Module,SE,EMEA,Nordics,SEK,10825.46,15469.58,Available,No,electronics
+EO-11037,Signal Processing Module,PL,EMEA,CEE,EUR,1557.64,2225.88,Available,No,electronics
+EO-11551,Power Management Unit,CA,NAR,CANADA,CAD,581785.59,1009805.25,Available,No,electronics
+EO-11551,Power Management Unit,CO,Growth,LATAM,USD,634626.51,906881.28,Available,No,electronics
+EO-11551,Power Management Unit,EG,Growth,MET,USD,855867.56,1223034.73,Available,No,electronics
+EO-11550,Signal Processing Module,HK,GRC,GRC,HKD,9124661.81,21220313.69,Available,No,electronics
+EO-11552,Signal Processing Module,IN,Growth,ISC,USD,509666.36,728313.23,Available,No,electronics
+EO-11549,Signal Processing Module,IN,Growth,ISC,USD,450016.76,643073.95,Available,No,electronics
+EO-11551,Power Management Unit,KE,Growth,MET,USD,666794.04,952848.68,Available,No,electronics
+EO-11549,Signal Processing Module,KR,Growth,APAC,USD,491073.77,701744.41,Available,No,electronics
+EO-11549,Signal Processing Module,LY,EMEA,AFRICA,USD,555664.26,794044.23,Available,No,electronics
+EO-11551,Power Management Unit,NZ,Growth,APAC,NZD,1160935.1,1658976.26,Available,No,electronics
+EO-11549,Signal Processing Module,PL,EMEA,CEE,EUR,175710.16,251089.82,Available,No,electronics
+EO-11550,Signal Processing Module,SA,Growth,MET,USD,1453511.39,2077067.78,Available,No,electronics
+EO-11550,Signal Processing Module,SE,EMEA,Nordics,SEK,8986624.1,12841885.85,Available,No,electronics
+EO-11550,Signal Processing Module,VN,Growth,APAC,USD,865093.32,1236218.36,Available,No,electronics
+EO-11556,Signal Processing Module,GT,Growth,LATAM,USD,684662.75,978383.07,Available,No,electronics
+EO-11556,Signal Processing Module,IQ,EMEA,MET,USD,711530.86,1016777.61,Available,No,electronics
+EO-11556,Signal Processing Module,JP,Japan,Japan,JPY,32676756.26,352909452.64,Available,No,electronics
+EO-11556,Signal Processing Module,SA,Growth,MET,USD,316849.47,452777.88,Available,No,electronics
+EO-11557,Signal Processing Module,AE,Growth,MET,USD,284018.0,405861.73,Available,No,electronics
+EO-11557,Signal Processing Module,MX,Growth,LATAM,USD,548306.78,783530.38,Available,No,electronics
+EO-11557,Signal Processing Module,TR,Growth,MET,EUR,386383.68,552142.27,Available,No,electronics
+EO-11557,Signal Processing Module,US,NAR,US,USD,331450.59,828626.47,Available,No,electronics
+EO-11557,Signal Processing Module,VE,Growth,LATAM,USD,658963.22,941658.45,Available,No,electronics
+EO-11561,Signal Processing Module,DO,Growth,LATAM,,,,Cost and list price missing,Yes,electronics
+EO-11561,Signal Processing Module,IR,EMEA,MET,,,,Cost and list price missing,Yes,electronics
+EO-11561,Signal Processing Module,SG,Growth,APAC,,,,Cost and list price missing,Yes,electronics
+EO-11548,Signal Processing Module,DE,EMEA,DACH,EUR,16655.55,23800.79,Available,No,electronics
+EO-11548,Signal Processing Module,EC,Growth,LATAM,USD,6525.58,9325.06,Available,No,electronics
+EO-11548,Signal Processing Module,JP,Japan,Japan,JPY,1930283.86,19303122.18,Available,No,electronics
+EO-11548,Signal Processing Module,NL,EMEA,BNL,EUR,20289.38,28993.53,Available,No,electronics
+EO-11548,Signal Processing Module,PL,EMEA,CEE,EUR,13815.4,19742.2,Available,No,electronics
+EO-11548,Signal Processing Module,PT,EMEA,Iberia,EUR,10323.78,14752.69,Available,No,electronics
+EO-11548,Signal Processing Module,YE,EMEA,MET,USD,11952.63,17080.31,Available,No,electronics
+EO-11547,Display Assembly,KR,Growth,APAC,USD,29487.7,42137.92,Available,No,electronics
+EO-11547,Display Assembly,VE,Growth,LATAM,USD,32453.62,46376.22,Available,No,electronics
+EO-11547,Display Assembly,TR,Growth,MET,EUR,37182.32,53133.54,Available,No,electronics
+EO-11547,Display Assembly,EG,Growth,MET,USD,20601.07,29438.92,Available,No,electronics
+EO-11547,Display Assembly,TN,EMEA,AFRICA,USD,56414.57,80616.43,Available,No,electronics
+EO-11547,Display Assembly,GB,EMEA,UKI,GBP,34516.75,49324.44,Available,No,electronics
+EO-11547,Display Assembly,KZ,EMEA,RCA,EUR,14376.77,20544.41,Available,No,electronics
+EO-11547,Display Assembly,CA,NAR,CANADA,CAD,32385.52,56211.55,Available,No,electronics
+EO-11403,Display Assembly,NO,EMEA,Nordics,NOK,307129.06,438887.43,Available,No,electronics
+EO-11406,Display Assembly,NZ,Growth,APAC,NZD,117797.27,168332.3,Available,No,electronics
+EO-11403,Display Assembly,NZ,Growth,APAC,NZD,33588.95,47998.6,Available,No,electronics
+EO-11406,Display Assembly,AL,EMEA,CEE,EUR,53360.75,76252.5,Available,No,electronics
+EO-11406,Display Assembly,BE,EMEA,BNL,EUR,62199.78,88883.49,Available,No,electronics
+EO-11403,Display Assembly,CA,NAR,CANADA,CAD,34163.65,65700.11,Available,No,electronics
+EO-11403,Display Assembly,AR,Growth,LATAM,USD,17451.38,24938.03,Available,No,electronics
+EO-11406,Display Assembly,IL,EMEA,IIG,USD,42765.51,61111.92,Available,No,electronics
+EO-11403,Display Assembly,TW,GRC,GRC,TWD,451480.28,2603315.64,Available,No,electronics
+EO-11403,Display Assembly,PE,Growth,LATAM,USD,28177.4,40265.5,Available,No,electronics
+EO-11406,Display Assembly,ID,Growth,APAC,USD,61768.47,88267.14,Available,No,electronics
+EO-11406,Display Assembly,KR,Growth,APAC,USD,49773.7,71126.61,Available,No,electronics
+EO-11403,Display Assembly,FI,EMEA,Nordics,EUR,24181.19,34554.92,Available,No,electronics
+EO-10846,Display Assembly,DO,Growth,LATAM,USD,6513.85,9308.28,Available,No,electronics
+EO-11405,Display Assembly,GE,EMEA,RCA,EUR,7499.98,10717.47,Available,No,electronics
+EO-10846,Display Assembly,JP,Japan,Japan,JPY,796342.84,5821325.0,Available,No,electronics
+EO-11405,Display Assembly,PE,Growth,LATAM,USD,5854.21,8365.66,Available,No,electronics
+EO-10845,Display Assembly,RU,EMEA,RCA,EUR,12136.25,17342.71,Available,No,electronics
+EO-11405,Display Assembly,RU,EMEA,RCA,EUR,5839.48,8344.62,Available,No,electronics
+EO-11404,Display Assembly,BE,EMEA,BNL,EUR,31132.33,44488.1,Available,No,electronics
+EO-11404,Display Assembly,CA,NAR,CANADA,CAD,37545.39,71677.91,Available,No,electronics
+EO-11404,Display Assembly,MY,Growth,APAC,MYR,155721.38,222525.85,Available,No,electronics
+EO-11404,Display Assembly,VE,Growth,LATAM,USD,39198.92,56015.25,Available,No,electronics
+EO-10641,Embedded Control Board,AL,EMEA,CEE,EUR,50194.37,71727.76,Available,No,electronics
+EO-10648,Display Assembly,AL,EMEA,CEE,EUR,19004.26,27157.08,Available,No,electronics
+EO-10642,Display Assembly,AU,Growth,APAC,AUD,94342.1,134814.87,Available,No,electronics
+EO-10646,Embedded Control Board,BE,EMEA,BNL,EUR,38166.94,54540.56,Available,No,electronics
+EO-11373,Display Assembly,CL,Growth,LATAM,USD,0.82,1.17,Available,No,electronics
+EO-11329,Display Assembly,CO,Growth,LATAM,USD,12125.82,17327.8,Available,No,electronics
+EO-10646,Embedded Control Board,CZ,EMEA,CEE,EUR,16187.76,23132.31,Available,No,electronics
+EO-10645,Embedded Control Board,DE,EMEA,DACH,EUR,146.97,210.01,Available,No,electronics
+EO-10642,Display Assembly,EC,Growth,LATAM,USD,55792.11,79726.93,List price not refreshed,No,electronics
+EO-11373,Display Assembly,EG,Growth,MET,USD,1.57,2.25,Available,No,electronics
+EO-10647,Embedded Control Board,ES,EMEA,Iberia,EUR,16695.16,23857.39,Available,No,electronics
+EO-10645,Embedded Control Board,ES,EMEA,Iberia,EUR,131.95,188.55,Available,No,electronics
+EO-11373,Display Assembly,FI,EMEA,Nordics,EUR,0.64,0.92,Available,No,electronics
+EO-11373,Display Assembly,GB,EMEA,UKI,GBP,0.71,1.01,List price not refreshed,No,electronics
+EO-10648,Display Assembly,GT,Growth,LATAM,USD,50353.62,71955.33,List price not refreshed,No,electronics
+EO-10646,Embedded Control Board,IE,EMEA,UKI,EUR,32602.45,46588.9,Available,No,electronics
+EO-11329,Display Assembly,IN,Growth,ISC,USD,23288.5,33279.26,Available,No,electronics
+EO-10646,Embedded Control Board,IT,EMEA,IIG,EUR,33911.06,48458.9,Available,No,electronics
+EO-10641,Embedded Control Board,IT,EMEA,IIG,EUR,22200.02,31723.83,Available,No,electronics
+EO-10646,Embedded Control Board,LY,EMEA,AFRICA,USD,38211.29,54603.94,Available,No,electronics
+EO-10645,Embedded Control Board,LY,EMEA,AFRICA,USD,206.79,295.51,Available,No,electronics
+EO-10812,Network Interface Module,LY,EMEA,AFRICA,USD,5479.05,7829.57,Available,No,electronics
+EO-10645,Embedded Control Board,MX,Growth,LATAM,USD,152.77,218.3,List price not refreshed,No,electronics
+EO-11329,Display Assembly,PE,Growth,LATAM,USD,8884.1,12695.38,Available,No,electronics
+EO-10640,Display Assembly,PR,Growth,LATAM,USD,9914.52,14167.85,Available,No,electronics
+EO-10640,Display Assembly,PT,EMEA,Iberia,EUR,6410.29,9160.3,Available,No,electronics
+EO-11329,Display Assembly,RO,EMEA,CEE,EUR,19719.76,28179.54,Available,No,electronics
+EO-10642,Display Assembly,SA,Growth,MET,USD,51737.02,73932.21,Available,No,electronics
+EO-10640,Display Assembly,SE,EMEA,Nordics,SEK,110942.75,158537.19,Available,No,electronics
+EO-11373,Display Assembly,SE,EMEA,Nordics,SEK,6.03,8.62,List price not refreshed,No,electronics
+EO-10641,Embedded Control Board,SY,EMEA,MET,EUR,42099.38,60160.02,Available,No,electronics
+EO-10648,Display Assembly,SY,EMEA,MET,EUR,41065.31,58682.33,Available,No,electronics
+EO-10642,Display Assembly,TH,Growth,APAC,THB,1337728.26,1911613.68,Available,No,electronics
+EO-10642,Display Assembly,TN,EMEA,AFRICA,USD,27339.6,39068.29,Available,No,electronics
+EO-11373,Display Assembly,TR,Growth,MET,EUR,1.7,2.43,Available,No,electronics
+EO-11329,Display Assembly,TR,Growth,MET,EUR,13461.47,19236.43,Available,No,electronics
+EO-10646,Embedded Control Board,ZA,Growth,AFR,USD,16814.56,24028.0,Available,No,electronics
+EO-10647,Embedded Control Board,ZA,Growth,AFR,USD,58641.61,83798.86,Available,No,electronics
+EO-11373,Display Assembly,ZA,Growth,AFR,USD,1.02,1.46,Available,No,electronics
+EO-11373,Display Assembly,US,NAR,US,USD,1.78,5.1,Available,No,electronics
+EO-10646,Embedded Control Board,CA,NAR,CANADA,CAD,44445.14,77143.44,Available,No,electronics
+EO-10645,Embedded Control Board,CA,NAR,CANADA,CAD,248.11,430.64,Available,No,electronics
+EO-11394,Network Interface Module,AL,EMEA,CEE,EUR,1646.96,2353.51,Available,No,electronics
+EO-11396,Network Interface Module,AT,EMEA,DACH,EUR,283.3,404.83,Available,No,electronics
+EO-11398,Network Interface Module,CA,NAR,CANADA,CAD,1.23,2.23,Available,No,electronics
+EO-11327,Network Interface Module,CH,EMEA,DACH,CHF,13465.64,19242.39,Available,No,electronics
+EO-11327,Network Interface Module,CO,Growth,LATAM,USD,38909.46,55601.62,Available,No,electronics
+EO-11384,Network Interface Module,CZ,EMEA,CEE,EUR,28586.29,40849.82,Available,No,electronics
+EO-11398,Network Interface Module,CZ,EMEA,CEE,EUR,0.56,0.8,Available,No,electronics
+EO-11394,Network Interface Module,GB,EMEA,UKI,GBP,1212.54,1732.73,Available,No,electronics
+EO-11394,Network Interface Module,IQ,EMEA,MET,USD,914.44,1306.74,Available,No,electronics
+EO-11394,Network Interface Module,KZ,EMEA,RCA,EUR,1656.99,2367.84,Available,No,electronics
+EO-11384,Network Interface Module,MY,Growth,APAC,MYR,103697.39,148183.58,Available,No,electronics
+EO-11394,Network Interface Module,NZ,Growth,APAC,NZD,4049.49,5786.73,Available,No,electronics
+EO-11396,Network Interface Module,PS,EMEA,MET,USD,235.21,336.11,Available,No,electronics
+EO-11384,Network Interface Module,PT,EMEA,Iberia,EUR,16054.34,22941.64,Available,No,electronics
+EO-11384,Network Interface Module,SE,EMEA,Nordics,SEK,262626.25,375292.91,Available,No,electronics
+EO-11327,Network Interface Module,SG,Growth,APAC,SGD,30797.88,44010.18,Available,No,electronics
+EO-11384,Network Interface Module,SG,Growth,APAC,SGD,32600.01,46585.42,Available,No,electronics
+EO-11396,Network Interface Module,TH,Growth,APAC,THB,12912.55,18452.04,Available,No,electronics
+EO-11396,Network Interface Module,TN,EMEA,AFRICA,USD,255.25,364.76,Available,No,electronics
+EO-11401,Network Interface Module,TR,Growth,MET,EUR,11456.03,16370.67,Available,No,electronics
+EO-11398,Network Interface Module,VE,Growth,LATAM,USD,1.42,2.03,Available,Yes,electronics
+EO-11384,Network Interface Module,YE,EMEA,MET,USD,22807.1,32591.35,Available,No,electronics
+EO-11398,Network Interface Module,YE,EMEA,MET,USD,0.74,1.07,Available,No,electronics
+EO-11376,Power Management Unit,CL,Growth,LATAM,USD,427449.39,610825.18,Available,No,electronics
+EO-11376,Power Management Unit,GR,EMEA,IIG,EUR,460144.08,657545.89,Available,No,electronics
+EO-11376,Power Management Unit,HK,GRC,GRC,HKD,5565071.81,16862168.61,Available,No,electronics
+EO-11376,Power Management Unit,NO,EMEA,Nordics,NOK,2003367.87,2862812.69,Available,No,electronics
+EO-11376,Power Management Unit,PR,Growth,LATAM,USD,335445.95,479352.26,Available,No,electronics
+EO-11397,Network Interface Module,AU,Growth,APAC,AUD,30888.83,44140.14,Available,No,electronics
+EO-11387,Network Interface Module,CG,EMEA,AFRICA,EUR,178.17,254.6,Available,No,electronics
+EO-11397,Network Interface Module,FI,EMEA,Nordics,EUR,13661.27,19521.95,Available,No,electronics
+EO-11387,Network Interface Module,GT,Growth,LATAM,USD,197.26,281.89,Available,No,electronics
+EO-11387,Network Interface Module,NL,EMEA,BNL,EUR,382.73,546.91,Available,No,electronics
+EO-11387,Network Interface Module,PR,Growth,LATAM,USD,297.61,425.29,Available,No,electronics
+EO-11397,Network Interface Module,PS,EMEA,MET,USD,20394.46,29143.69,Available,No,electronics
+EO-11397,Network Interface Module,VE,Growth,LATAM,USD,17673.99,25256.13,Available,Yes,electronics
+EO-11393,Network Interface Module,GE,EMEA,RCA,EUR,24576.1,35119.24,Available,No,electronics
+EO-11393,Network Interface Module,IL,EMEA,IIG,USD,25628.84,36623.61,Available,No,electronics
+EO-11393,Network Interface Module,NZ,Growth,APAC,NZD,35832.33,51204.4,Available,No,electronics
+EO-11393,Network Interface Module,SG,Growth,APAC,SGD,47412.83,67752.94,Available,No,electronics
+EO-11395,Power Management Unit,TN,EMEA,AFRICA,USD,357421.09,510754.74,Available,No,electronics
+EO-11386,Embedded Control Board,SA,Growth,MET,USD,50368.4,71976.45,Available,No,electronics
+EO-11386,Embedded Control Board,TR,Growth,MET,EUR,49284.54,70427.6,Available,No,electronics
+EO-11365,Display Assembly,AE,Growth,MET,USD,44849.16,64089.46,Available,No,electronics
+EO-11336,Display Assembly,CG,EMEA,AFRICA,EUR,23312.33,33313.32,Available,No,electronics
+EO-11356,Network Interface Module,CL,Growth,LATAM,USD,27984.74,39990.2,Available,No,electronics
+EO-11356,Network Interface Module,CO,Growth,LATAM,USD,13898.55,19861.03,Available,No,electronics
+EO-11365,Display Assembly,DK,EMEA,Nordics,DKK,205777.74,294056.38,Available,No,electronics
+EO-11357,Power Management Unit,EC,Growth,LATAM,USD,17693.91,25284.6,Available,No,electronics
+EO-11336,Display Assembly,EC,Growth,LATAM,USD,44642.24,63793.76,Available,No,electronics
+EO-11365,Display Assembly,ES,EMEA,Iberia,EUR,29910.26,42741.77,Available,No,electronics
+EO-11345,Power Management Unit,GB,EMEA,UKI,GBP,18988.46,27134.51,Available,No,electronics
+EO-11356,Network Interface Module,GB,EMEA,UKI,GBP,27565.78,39391.49,Available,No,electronics
+EO-11363,Display Assembly,GE,EMEA,RCA,EUR,20284.3,28986.26,Available,No,electronics
+EO-11334,Display Assembly,GE,EMEA,RCA,EUR,52836.92,75503.96,Available,No,electronics
+EO-11345,Power Management Unit,GR,EMEA,IIG,EUR,25474.33,36402.83,Available,No,electronics
+EO-11335,Display Assembly,IQ,EMEA,MET,USD,22650.68,32367.82,Available,No,electronics
+EO-11367,Power Management Unit,IT,EMEA,IIG,EUR,17813.16,25455.0,Available,No,electronics
+EO-11363,Display Assembly,JP,Japan,Japan,JPY,3002612.42,14142756.7,Available,No,electronics
+EO-11357,Power Management Unit,JP,Japan,Japan,JPY,3079287.41,44034352.22,Available,No,electronics
+EO-11367,Power Management Unit,KE,Growth,MET,USD,10348.86,14788.53,Available,No,electronics
+EO-11363,Display Assembly,KR,Growth,APAC,USD,48681.72,69566.18,Available,No,electronics
+EO-11363,Display Assembly,KZ,EMEA,RCA,EUR,30360.55,43385.23,Available,No,electronics
+EO-11357,Power Management Unit,KZ,EMEA,RCA,EUR,43707.92,62458.62,Available,No,electronics
+EO-11365,Display Assembly,MX,Growth,LATAM,USD,42121.57,60191.73,Available,No,electronics
+EO-11364,Display Assembly,NL,EMEA,BNL,EUR,62549.79,89383.65,Available,No,electronics
+EO-11363,Display Assembly,NL,EMEA,BNL,EUR,24783.15,35415.12,Available,No,electronics
+EO-11336,Display Assembly,NL,EMEA,BNL,EUR,28286.15,40420.91,Available,No,electronics
+EO-11334,Display Assembly,NZ,Growth,APAC,NZD,61004.11,87174.87,Available,No,electronics
+EO-11357,Power Management Unit,PH,Growth,APAC,USD,50882.71,72711.39,Available,No,electronics
+EO-11356,Network Interface Module,PL,EMEA,CEE,EUR,21511.0,30739.22,Available,No,electronics
+EO-11335,Display Assembly,PT,EMEA,Iberia,EUR,14885.96,21272.03,Available,No,electronics
+EO-11334,Display Assembly,PT,EMEA,Iberia,EUR,28898.14,41295.44,Available,No,electronics
+EO-11367,Power Management Unit,RO,EMEA,CEE,EUR,20983.44,29985.32,Available,No,electronics
+EO-11364,Display Assembly,RU,EMEA,RCA,EUR,67848.87,96956.04,Available,No,electronics
+EO-11367,Power Management Unit,SE,EMEA,Nordics,SEK,100450.16,143543.28,Available,No,electronics
+EO-11335,Display Assembly,SG,Growth,APAC,SGD,25963.46,37101.78,Available,No,electronics
+EO-11356,Network Interface Module,SY,EMEA,MET,EUR,48431.67,69208.86,Available,No,electronics
+EO-11345,Power Management Unit,TN,EMEA,AFRICA,USD,31772.14,45402.4,Available,No,electronics
+EO-11364,Display Assembly,TR,Growth,MET,EUR,18323.52,26184.31,Available,No,electronics
+EO-11345,Power Management Unit,TW,GRC,GRC,TWD,707840.03,2243852.62,Available,No,electronics
+EO-11357,Power Management Unit,ZA,Growth,AFR,USD,16623.27,23754.65,Available,No,electronics
+EO-11078,Signal Processing Module,AE,Growth,MET,USD,2.01,2.86,Available,No,electronics
+EO-11073,Signal Processing Module,AU,Growth,APAC,AUD,1.9,2.72,Available,No,electronics
+EO-11075,Signal Processing Module,BR,Growth,LATAM,USD,1.76,2.51,Available,No,electronics
+EO-11074,Signal Processing Module,BR,Growth,LATAM,USD,1.88,2.68,Available,No,electronics
+EO-11073,Signal Processing Module,CA,NAR,CANADA,CAD,1.03,1.65,Available,No,electronics
+EO-11075,Signal Processing Module,CA,NAR,CANADA,CAD,1.21,1.95,Available,No,electronics
+EO-11072,Signal Processing Module,CG,EMEA,AFRICA,EUR,1.76,2.51,Available,No,electronics
+EO-11078,Signal Processing Module,EC,Growth,LATAM,USD,1.52,2.17,Available,No,electronics
+EO-11078,Signal Processing Module,EG,Growth,MET,USD,1.87,2.67,Available,No,electronics
+EO-11074,Signal Processing Module,EG,Growth,MET,USD,0.66,0.95,Available,No,electronics
+EO-11077,Signal Processing Module,IL,EMEA,IIG,USD,1.96,2.79,Available,No,electronics
+EO-11657,Power Management Unit,IR,EMEA,MET,EUR,4201.13,6003.42,Available,No,electronics
+EO-11080,Signal Processing Module,NZ,Growth,APAC,NZD,2.11,3.01,Available,No,electronics
+EO-11074,Signal Processing Module,NZ,Growth,APAC,NZD,1.53,2.19,Available,No,electronics
+EO-11658,Signal Processing Module,NZ,Growth,APAC,NZD,26191.56,37427.74,Available,No,electronics
+EO-11076,Signal Processing Module,PR,Growth,LATAM,USD,1.95,2.78,Available,No,electronics
+EO-11073,Signal Processing Module,PR,Growth,LATAM,USD,1.77,2.52,Available,No,electronics
+EO-11657,Power Management Unit,PR,Growth,LATAM,USD,6783.75,9693.98,Available,No,electronics
+EO-11073,Signal Processing Module,SG,Growth,APAC,SGD,1.74,2.48,Available,No,electronics
+EO-11657,Power Management Unit,SG,Growth,APAC,SGD,8349.24,11931.07,Available,No,electronics
+EO-11075,Signal Processing Module,TH,Growth,APAC,THB,22.58,32.27,Available,No,electronics
+EO-11077,Signal Processing Module,YE,EMEA,MET,USD,1.86,2.66,Available,No,electronics
+EO-11073,Signal Processing Module,ZA,Growth,AFR,USD,1.4,2.0,Available,No,electronics
+EO-11077,Signal Processing Module,ZA,Growth,AFR,USD,1.29,1.84,Available,No,electronics
+EO-11317,Network Interface Module,RU,EMEA,RCA,EUR,2115.33,3022.81,Available,No,electronics
+EO-11382,Network Interface Module,RU,EMEA,RCA,EUR,5883.79,8407.93,Available,No,electronics
+EO-11306,Display Assembly,RU,EMEA,RCA,EUR,1546.3,2209.67,Available,No,electronics
+EO-11355,Embedded Control Board,RU,EMEA,RCA,EUR,95903.57,137046.2,Available,No,electronics
+EO-11317,Network Interface Module,SY,EMEA,MET,EUR,2160.18,3086.89,Available,No,electronics
+EO-11319,Display Assembly,SY,EMEA,MET,EUR,1503.93,2149.11,Available,No,electronics
+EO-11359,Network Interface Module,SY,EMEA,MET,EUR,38677.86,55270.66,Available,No,electronics
+EO-11374,Embedded Control Board,VE,Growth,LATAM,USD,48275.79,68986.1,Available,No,electronics
+EO-11382,Network Interface Module,VE,Growth,LATAM,USD,5671.46,8104.51,Available,No,electronics
+EO-11325,Embedded Control Board,VE,Growth,LATAM,USD,27850.8,39798.8,List price not refreshed,No,electronics
+EO-11323,Embedded Control Board,VE,Growth,LATAM,USD,42535.31,60782.96,List price not refreshed,No,electronics
+EO-11322,Embedded Control Board,SA,Growth,MET,USD,105077.8,150156.17,Available,No,electronics
+EO-11312,Display Assembly,SA,Growth,MET,USD,49099.98,70163.87,Available,No,electronics
+EO-11377,Power Management Unit,SA,Growth,MET,USD,17319.16,24749.08,Available,No,electronics
+EO-11306,Display Assembly,SA,Growth,MET,USD,3852.72,5505.53,Available,No,electronics
+EO-11383,Display Assembly,SA,Growth,MET,USD,1569.99,2243.52,Available,No,electronics
+EO-11370,Power Management Unit,SA,Growth,MET,USD,8054.44,11509.8,Available,No,electronics
+EO-11308,Display Assembly,SA,Growth,MET,USD,4934.74,7051.75,Available,No,electronics
+EO-11318,Display Assembly,SA,Growth,MET,USD,7202.33,10292.14,Available,No,electronics
+EO-11353,Signal Processing Module,TW,GRC,GRC,TWD,5347287.96,15507135.61,Available,No,electronics
+EO-11379,Power Management Unit,TW,GRC,GRC,TWD,517508.31,1500774.71,Available,No,electronics
+EO-11359,Network Interface Module,MY,Growth,APAC,MYR,122586.64,175176.31,Available,No,electronics
+EO-11348,Signal Processing Module,CA,NAR,CANADA,CAD,758.7,1316.87,Available,No,electronics
+EO-11324,Display Assembly,FI,EMEA,Nordics,EUR,29303.27,41874.37,Available,No,electronics
+EO-11319,Display Assembly,FI,EMEA,Nordics,EUR,2779.39,3971.76,Available,No,electronics
+EO-11378,Power Management Unit,FI,EMEA,Nordics,EUR,4731.32,6761.05,Available,No,electronics
+EO-11322,Embedded Control Board,VN,Growth,APAC,USD,27206.34,38877.87,Available,No,electronics
+EO-11324,Display Assembly,VN,Growth,APAC,USD,20837.03,29776.12,Available,No,electronics
+EO-11346,Display Assembly,VN,Growth,APAC,USD,1.6,2.28,Available,No,electronics
+EO-11366,Display Assembly,VN,Growth,APAC,USD,17115.01,24457.35,Available,No,electronics
+EO-11375,Display Assembly,VN,Growth,APAC,USD,1.63,2.34,Available,No,electronics
+EO-11349,Display Assembly,VN,Growth,APAC,USD,917.34,1310.88,Available,No,electronics
+EO-11309,Display Assembly,VN,Growth,APAC,USD,4028.2,5756.3,Available,No,electronics
+EO-11351,Embedded Control Board,VN,Growth,APAC,USD,1219.16,1742.18,Available,No,electronics
+EO-11316,Network Interface Module,RO,EMEA,CEE,EUR,1911.91,2732.13,Available,No,electronics
+EO-11353,Signal Processing Module,RO,EMEA,CEE,EUR,197792.35,282645.27,Available,No,electronics
+EO-11380,Network Interface Module,RO,EMEA,CEE,EUR,6012.85,8592.36,Available,No,electronics
+EO-11375,Display Assembly,PT,EMEA,Iberia,EUR,0.74,1.05,Available,No,electronics
+EO-11309,Display Assembly,PT,EMEA,Iberia,EUR,3338.3,4770.43,Available,No,electronics
+EO-11313,Display Assembly,PT,EMEA,Iberia,EUR,384.52,549.47,Available,No,electronics
+EO-11380,Network Interface Module,PT,EMEA,Iberia,EUR,8716.44,12455.79,Available,No,electronics
+EO-11322,Embedded Control Board,PH,Growth,APAC,USD,42762.23,61107.23,Available,No,electronics
+EO-11366,Display Assembly,PH,Growth,APAC,USD,19387.41,27704.61,Available,No,electronics
+EO-11379,Power Management Unit,PH,Growth,APAC,USD,13320.86,19035.51,Available,No,electronics
+EO-11375,Display Assembly,PH,Growth,APAC,USD,1.02,1.46,Available,No,electronics
+EO-11354,Display Assembly,PH,Growth,APAC,USD,50717.27,72474.98,Available,No,electronics
+EO-11381,Network Interface Module,PH,Growth,APAC,USD,1.03,1.47,Available,No,electronics
+EO-11374,Embedded Control Board,PL,EMEA,CEE,EUR,32939.58,47070.66,Available,No,electronics
+EO-11324,Display Assembly,PL,EMEA,CEE,EUR,13278.13,18974.46,Available,No,electronics
+EO-11361,Display Assembly,PL,EMEA,CEE,EUR,17016.87,24317.11,Available,No,electronics
+EO-11314,Display Assembly,PL,EMEA,CEE,EUR,604.79,864.24,Available,No,electronics
+EO-11304,Display Assembly,MX,Growth,LATAM,USD,3443.15,4920.26,List price not refreshed,No,electronics
+EO-11362,Power Management Unit,MX,Growth,LATAM,USD,28690.76,40999.1,Available,No,electronics
+EO-10644,Embedded Control Board,IE,EMEA,UKI,EUR,2650.42,3787.45,Available,No,electronics
+EO-11377,Power Management Unit,IE,EMEA,UKI,EUR,9661.24,13805.91,Available,No,electronics
+EO-11352,Display Assembly,IE,EMEA,UKI,EUR,468.75,669.83,Available,No,electronics
+EO-11368,Network Interface Module,IE,EMEA,UKI,EUR,983.78,1405.82,Available,No,electronics
+EO-11321,Display Assembly,IE,EMEA,UKI,EUR,9343.04,13351.21,Available,No,electronics
+EO-11353,Signal Processing Module,HU,EMEA,CEE,EUR,233725.27,333993.4,Available,No,electronics
+EO-11326,Display Assembly,HU,EMEA,CEE,EUR,14804.11,21155.08,Available,No,electronics
+EO-11349,Display Assembly,HU,EMEA,CEE,EUR,1003.22,1433.6,Available,No,electronics
+EO-11361,Display Assembly,HU,EMEA,CEE,EUR,26287.52,37564.87,Available,No,electronics
+EO-11304,Display Assembly,GR,EMEA,IIG,EUR,3788.46,5413.71,Available,No,electronics
+EO-11379,Power Management Unit,GR,EMEA,IIG,EUR,8078.16,11543.69,Available,No,electronics
+EO-11382,Network Interface Module,GR,EMEA,IIG,EUR,3072.37,4390.41,Available,No,electronics
+EO-11360,Display Assembly,GR,EMEA,IIG,EUR,16154.16,23084.29,Available,No,electronics
+EO-11361,Display Assembly,GR,EMEA,IIG,EUR,11653.85,16653.35,Available,No,electronics
+EO-11317,Network Interface Module,CZ,EMEA,CEE,EUR,1042.0,1489.03,Available,No,electronics
+EO-10643,Display Assembly,CZ,EMEA,CEE,EUR,3421.32,4889.07,Available,No,electronics
+EO-11346,Display Assembly,CZ,EMEA,CEE,EUR,1.28,1.84,Available,No,electronics
+EO-11316,Network Interface Module,CZ,EMEA,CEE,EUR,1247.02,1781.99,Available,No,electronics
+EO-11375,Display Assembly,CZ,EMEA,CEE,EUR,0.8,1.14,Available,No,electronics
+EO-11381,Network Interface Module,CZ,EMEA,CEE,EUR,1.18,1.68,Available,No,electronics
+EO-11312,Display Assembly,BE,EMEA,BNL,EUR,16035.93,22915.35,Available,No,electronics
+EO-11315,Display Assembly,BE,EMEA,BNL,EUR,1153.91,1648.95,Available,No,electronics
+EO-11366,Display Assembly,BE,EMEA,BNL,EUR,27443.29,39216.46,Available,No,electronics
+EO-11349,Display Assembly,BE,EMEA,BNL,EUR,1027.93,1468.91,Available,No,electronics
+EO-11378,Power Management Unit,BE,EMEA,BNL,EUR,2698.31,3855.88,Available,No,electronics
+EO-11318,Display Assembly,BE,EMEA,BNL,EUR,2652.84,3790.91,Available,No,electronics
+EO-10643,Display Assembly,JP,Japan,Japan,JPY,159413.99,2232301.85,Available,No,electronics
+EO-11379,Power Management Unit,JP,Japan,Japan,JPY,1840952.98,25774368.52,Available,No,electronics
+EO-11305,Display Assembly,JP,Japan,Japan,JPY,143768.65,2012873.59,Available,No,electronics
+EO-11381,Network Interface Module,JP,Japan,Japan,JPY,77.26,1839.51,Available,No,electronics
+EO-11326,Display Assembly,IR,EMEA,MET,EUR,17097.42,24432.22,Available,No,electronics
+EO-11318,Display Assembly,IR,EMEA,MET,EUR,6545.64,9353.72,Available,No,electronics
+EO-11383,Display Assembly,ID,Growth,APAC,USD,2056.69,2939.0,Available,No,electronics
+EO-11368,Network Interface Module,ID,Growth,APAC,USD,1448.09,2069.32,Available,No,electronics
+EO-11308,Display Assembly,ID,Growth,APAC,USD,9791.59,13992.17,Available,No,electronics
+EO-11377,Power Management Unit,IL,EMEA,IIG,USD,10082.81,14408.35,Available,No,electronics
+EO-11362,Power Management Unit,IL,EMEA,IIG,USD,16998.1,24290.28,Available,No,electronics
+EO-11375,Display Assembly,TR,Growth,MET,EUR,1.3,1.87,Available,No,electronics
+EO-11318,Display Assembly,TR,Growth,MET,EUR,3559.26,5086.18,Available,No,electronics
+EO-11346,Display Assembly,PE,Growth,LATAM,USD,1.26,1.81,Available,No,electronics
+EO-11316,Network Interface Module,BR,Growth,LATAM,USD,2884.57,4122.05,Available,No,electronics
+EO-11374,Embedded Control Board,KR,Growth,APAC,USD,26743.77,38216.84,Available,No,electronics
+EO-11308,Display Assembly,KR,Growth,APAC,USD,5286.39,7554.25,Available,No,electronics
+EO-11326,Display Assembly,LY,EMEA,AFRICA,USD,15715.64,22457.65,Available,No,electronics
+EO-11314,Display Assembly,LY,EMEA,AFRICA,USD,890.93,1273.14,Available,No,electronics
+EO-11324,Display Assembly,HK,GRC,GRC,HKD,141160.35,345842.09,Available,No,electronics
+EO-11366,Display Assembly,HK,GRC,GRC,HKD,186855.97,457798.05,Available,No,electronics
+EO-11382,Network Interface Module,HK,GRC,GRC,HKD,28400.33,69580.04,Available,No,electronics
+EO-11359,Network Interface Module,HK,GRC,GRC,HKD,268615.21,658108.36,Available,No,electronics
+EO-11380,Network Interface Module,HK,GRC,GRC,HKD,86013.68,210733.67,Available,No,electronics
+EO-11317,Network Interface Module,EC,Growth,LATAM,USD,2129.03,3042.38,Available,No,electronics
+EO-11305,Display Assembly,EC,Growth,LATAM,USD,639.23,913.46,List price not refreshed,No,electronics
+EO-11361,Display Assembly,EC,Growth,LATAM,USD,24694.76,35288.81,Available,No,electronics
+EO-11383,Display Assembly,EC,Growth,LATAM,USD,1479.23,2113.82,Available,No,electronics
+EO-11348,Signal Processing Module,EC,Growth,LATAM,USD,1011.95,1446.07,Available,No,electronics
+EO-11358,Embedded Control Board,EC,Growth,LATAM,USD,52953.26,75670.21,Available,No,electronics
+EO-11314,Display Assembly,EC,Growth,LATAM,USD,1120.91,1601.78,Available,No,electronics
+EO-11346,Display Assembly,DE,EMEA,DACH,EUR,2.1,3.01,Available,No,electronics
+EO-11377,Power Management Unit,DE,EMEA,DACH,EUR,5212.28,7448.35,Available,No,electronics
+EO-11321,Display Assembly,DE,EMEA,DACH,EUR,16212.11,23167.1,Available,No,electronics
+EO-11362,Power Management Unit,DE,EMEA,DACH,EUR,18600.29,26579.82,Available,No,electronics
+EO-11304,Display Assembly,CO,Growth,LATAM,USD,3270.94,4674.17,List price not refreshed,No,electronics
+EO-11353,Signal Processing Module,CO,Growth,LATAM,USD,364923.07,521475.07,Available,No,electronics
+EO-11306,Display Assembly,CO,Growth,LATAM,USD,3346.67,4782.4,Available,No,electronics
+EO-11319,Display Assembly,CO,Growth,LATAM,USD,1946.76,2781.92,List price not refreshed,No,electronics
+EO-11381,Network Interface Module,CO,Growth,LATAM,USD,1.21,1.74,Available,No,electronics
+EO-11347,Embedded Control Board,CH,EMEA,DACH,CHF,373.2,533.31,Available,No,electronics
+EO-11319,Display Assembly,CH,EMEA,DACH,CHF,2146.03,3066.68,Available,No,electronics
+EO-11349,Display Assembly,CH,EMEA,DACH,CHF,447.55,639.55,Available,No,electronics
+EO-11383,Display Assembly,CH,EMEA,DACH,CHF,1685.74,2408.92,Available,No,electronics
+EO-11359,Network Interface Module,CH,EMEA,DACH,CHF,39985.41,57139.15,Available,No,electronics
+EO-11362,Power Management Unit,CH,EMEA,DACH,CHF,12274.44,17540.18,Available,No,electronics
+EO-11380,Network Interface Module,CH,EMEA,DACH,CHF,5885.15,8409.88,Available,No,electronics
+EO-11304,Display Assembly,ZA,Growth,AFR,USD,3190.43,4559.11,Available,No,electronics
+EO-11358,Embedded Control Board,ZA,Growth,AFR,USD,27345.62,39076.9,Available,No,electronics
+EO-11378,Power Management Unit,ZA,Growth,AFR,USD,3045.99,4352.72,Available,No,electronics
+EO-11380,Network Interface Module,ZA,Growth,AFR,USD,5719.94,8173.8,Available,No,electronics
+EO-10644,Embedded Control Board,GE,EMEA,RCA,EUR,5256.18,7511.09,Available,No,electronics
+EO-11305,Display Assembly,GE,EMEA,RCA,EUR,457.2,653.34,Available,No,electronics
+EO-11374,Embedded Control Board,YE,EMEA,MET,USD,27515.85,39320.15,Available,No,electronics
+EO-11379,Power Management Unit,YE,EMEA,MET,USD,23453.83,33515.52,Available,No,electronics
+EO-11304,Display Assembly,TN,EMEA,AFRICA,USD,5532.68,7906.2,Available,No,electronics
+EO-11375,Display Assembly,TN,EMEA,AFRICA,USD,1.23,1.76,Available,No,electronics
+EO-11354,Display Assembly,TN,EMEA,AFRICA,USD,91814.84,131203.41,Available,No,electronics
+EO-11355,Embedded Control Board,TN,EMEA,AFRICA,USD,54833.84,78357.55,Available,No,electronics
+EO-11315,Display Assembly,TH,Growth,APAC,THB,55871.67,79840.62,Available,No,electronics
+EO-11374,Embedded Control Board,PS,EMEA,MET,USD,38378.22,54842.47,Available,No,electronics
+EO-11304,Display Assembly,PS,EMEA,MET,USD,4104.05,5864.68,Available,No,electronics
+EO-11379,Power Management Unit,PS,EMEA,MET,USD,30564.6,43676.82,Available,No,electronics
+EO-11313,Display Assembly,PS,EMEA,MET,USD,544.38,777.93,Available,No,electronics
+EO-10644,Embedded Control Board,PR,Growth,LATAM,USD,4331.49,6189.7,Available,No,electronics
+EO-11354,Display Assembly,PR,Growth,LATAM,USD,68329.81,97643.3,Available,No,electronics
+EO-11383,Display Assembly,PR,Growth,LATAM,USD,919.12,1313.43,Available,No,electronics
+EO-11362,Power Management Unit,PR,Growth,LATAM,USD,26330.06,37625.65,Available,No,electronics
+EO-11315,Display Assembly,NZ,Growth,APAC,NZD,2371.54,3388.92,Available,No,electronics
+EO-11366,Display Assembly,NZ,Growth,APAC,NZD,33410.09,47743.02,Available,No,electronics
+EO-11375,Display Assembly,NZ,Growth,APAC,NZD,1.55,2.21,Available,No,electronics
+EO-11319,Display Assembly,NZ,Growth,APAC,NZD,2961.65,4232.2,Available,No,electronics
+EO-10643,Display Assembly,KE,Growth,MET,USD,3233.42,4620.55,Available,No,electronics
+EO-11326,Display Assembly,KE,Growth,MET,USD,8515.29,12168.35,Available,No,electronics
+EO-10643,Display Assembly,IQ,EMEA,MET,USD,1999.74,2857.63,Available,No,electronics
+EO-11306,Display Assembly,IQ,EMEA,MET,USD,1581.68,2260.22,Available,No,electronics
+EO-11378,Power Management Unit,IQ,EMEA,MET,USD,5053.44,7221.37,Available,No,electronics
+EO-11380,Network Interface Module,IQ,EMEA,MET,USD,14461.07,20664.87,Available,No,electronics
+EO-11323,Embedded Control Board,IQ,EMEA,MET,USD,27061.91,38671.47,Available,No,electronics
+EO-11361,Display Assembly,IN,Growth,ISC,USD,17548.08,25076.21,Available,No,electronics
+EO-11382,Network Interface Module,GT,Growth,LATAM,USD,6252.99,8935.52,Available,No,electronics
+EO-11326,Display Assembly,GT,Growth,LATAM,USD,5221.69,7461.79,List price not refreshed,No,electronics
+EO-11319,Display Assembly,GT,Growth,LATAM,USD,1091.91,1560.34,List price not refreshed,No,electronics
+EO-11360,Display Assembly,GT,Growth,LATAM,USD,17543.53,25069.7,Available,No,electronics
+EO-11312,Display Assembly,EG,Growth,MET,USD,33298.36,47583.35,Available,No,electronics
+EO-11375,Display Assembly,EG,Growth,MET,USD,1.31,1.87,Available,No,electronics
+EO-11319,Display Assembly,EG,Growth,MET,USD,1326.31,1895.3,Available,No,electronics
+EO-11370,Power Management Unit,EG,Growth,MET,USD,5785.44,8267.39,Available,No,electronics
+EO-11320,Display Assembly,CL,Growth,LATAM,USD,5281.95,7547.9,Available,No,electronics
+EO-10644,Embedded Control Board,CL,Growth,LATAM,USD,5103.93,7293.51,Available,No,electronics
+EO-11379,Power Management Unit,CL,Growth,LATAM,USD,10658.99,15231.69,Available,No,electronics
+EO-11381,Network Interface Module,CL,Growth,LATAM,USD,1.25,1.79,Available,No,electronics
+EO-11323,Embedded Control Board,CL,Growth,LATAM,USD,57985.83,82861.75,List price not refreshed,No,electronics
+EO-11320,Display Assembly,CG,EMEA,AFRICA,EUR,4622.38,6605.39,Available,No,electronics
+EO-11319,Display Assembly,AU,Growth,APAC,AUD,5046.53,7211.5,Available,No,electronics
+EO-11383,Display Assembly,AU,Growth,APAC,AUD,1337.78,1911.68,Available,No,electronics
+EO-11348,Signal Processing Module,AU,Growth,APAC,AUD,509.42,727.96,Available,No,electronics
+EO-11382,Network Interface Module,AE,Growth,MET,USD,7274.93,10395.89,Available,No,electronics
+EO-11380,Network Interface Module,AE,Growth,MET,USD,12810.54,18306.26,Available,No,electronics
+EO-11312,Display Assembly,US,NAR,US,USD,41625.15,118927.2,Available,No,electronics
+EO-11316,Network Interface Module,US,NAR,US,USD,2242.47,6406.97,Available,No,electronics
+EO-11383,Display Assembly,US,NAR,US,USD,1205.51,3444.25,Available,No,electronics
+EO-11370,Power Management Unit,US,NAR,US,USD,2207.69,6307.6,Available,No,electronics
+EO-11318,Display Assembly,US,NAR,US,USD,4154.51,11869.85,Available,No,electronics
+EO-11375,Display Assembly,SG,Growth,APAC,SGD,1.41,2.01,Available,No,electronics
+EO-11319,Display Assembly,SG,Growth,APAC,SGD,3729.56,5329.55,Available,No,electronics
+EO-11321,Display Assembly,SG,Growth,APAC,SGD,22811.8,32598.06,Available,No,electronics
+EO-11319,Display Assembly,SE,EMEA,Nordics,SEK,25259.29,36095.52,Available,No,electronics
+EO-11321,Display Assembly,SE,EMEA,Nordics,SEK,87341.69,124811.27,Available,No,electronics
+EO-11313,Display Assembly,SE,EMEA,Nordics,SEK,4528.64,6471.43,Available,No,electronics
+EO-11325,Embedded Control Board,SE,EMEA,Nordics,SEK,127684.17,182460.68,Available,No,electronics
+EO-11317,Network Interface Module,NO,EMEA,Nordics,NOK,20049.12,28650.18,Available,No,electronics
+EO-11346,Display Assembly,NO,EMEA,Nordics,NOK,11.47,16.39,Available,No,electronics
+EO-11375,Display Assembly,NO,EMEA,Nordics,NOK,8.3,11.85,Available,No,electronics
+EO-11383,Display Assembly,NO,EMEA,Nordics,NOK,15044.79,21499.01,Available,No,electronics
+EO-11325,Embedded Control Board,NO,EMEA,Nordics,NOK,331774.61,474105.91,Available,No,electronics
+EO-11317,Network Interface Module,ES,EMEA,Iberia,EUR,1713.85,2449.09,Available,No,electronics
+EO-11374,Embedded Control Board,ES,EMEA,Iberia,EUR,19917.45,28462.03,Available,No,electronics
+EO-11322,Embedded Control Board,ES,EMEA,Iberia,EUR,17868.31,25533.81,Available,No,electronics
+EO-11346,Display Assembly,ES,EMEA,Iberia,EUR,1.44,2.06,Available,No,electronics
+EO-11350,Embedded Control Board,ES,EMEA,Iberia,EUR,989.94,1414.62,Available,No,electronics
+EO-11348,Signal Processing Module,ES,EMEA,Iberia,EUR,457.62,653.93,Available,No,electronics
+EO-11378,Power Management Unit,ES,EMEA,Iberia,EUR,3593.7,5135.4,Available,No,electronics
+EO-11360,Display Assembly,DO,Growth,LATAM,USD,36235.26,51780.18,Available,No,electronics
+EO-11316,Network Interface Module,DK,EMEA,Nordics,DKK,11580.77,16548.92,Available,No,electronics
+EO-11382,Network Interface Module,DK,EMEA,Nordics,DKK,41305.24,59025.19,Available,No,electronics
+EO-11353,Signal Processing Module,AL,EMEA,CEE,EUR,285879.85,408522.31,Available,No,electronics
+EO-11379,Power Management Unit,AL,EMEA,CEE,EUR,18876.82,26974.98,Available,No,electronics
+EO-11383,Display Assembly,AL,EMEA,CEE,EUR,1386.01,1980.61,Available,No,electronics
+EO-11323,Embedded Control Board,AL,EMEA,CEE,EUR,30142.05,43072.98,Available,No,electronics
+EO-11360,Display Assembly,NL,EMEA,BNL,EUR,16509.58,23592.19,Available,No,electronics
+EO-11381,Network Interface Module,NL,EMEA,BNL,EUR,0.65,0.93,Available,No,electronics
+EO-11316,Network Interface Module,KZ,EMEA,RCA,EUR,2814.51,4021.94,Available,No,electronics
+EO-11321,Display Assembly,KZ,EMEA,RCA,EUR,9584.03,13695.57,Available,No,electronics
+EO-11325,Embedded Control Board,KZ,EMEA,RCA,EUR,18199.97,26007.76,Available,No,electronics
+EO-11380,Network Interface Module,AR,Growth,LATAM,USD,13410.78,19164.01,Available,No,electronics
+EO-11316,Network Interface Module,IT,EMEA,IIG,EUR,2059.84,2943.52,Available,No,electronics
+EO-11305,Display Assembly,IT,EMEA,IIG,EUR,466.44,666.55,Available,No,electronics
+EO-11354,Display Assembly,IT,EMEA,IIG,EUR,44756.16,63956.56,Available,No,electronics
+EO-11351,Embedded Control Board,IT,EMEA,IIG,EUR,2276.66,3253.35,Available,No,electronics
+EO-11312,Display Assembly,GB,EMEA,UKI,GBP,23021.54,32897.78,Available,No,electronics
+EO-11312,Display Assembly,FR,EMEA,France,EUR,40791.88,58291.6,Available,No,electronics
+EO-11305,Display Assembly,FR,EMEA,France,EUR,1027.31,1468.03,Available,No,electronics
+EO-11313,Display Assembly,FR,EMEA,France,EUR,348.13,497.48,Available,No,electronics
+EO-10850,Display Assembly,DE,EMEA,DACH,EUR,4749.44,6786.95,Available,No,electronics
+EO-10850,Display Assembly,GB,EMEA,UKI,GBP,6494.15,9280.14,Available,No,electronics
+EO-10850,Display Assembly,NL,EMEA,BNL,EUR,4253.95,6078.89,Available,No,electronics
+EO-10850,Display Assembly,TH,Growth,APAC,THB,163475.71,233606.79,Available,No,electronics
+EO-11478,Embedded Control Board,CZ,EMEA,CEE,EUR,2.31,3.3,Available,No,electronics
+EO-11478,Embedded Control Board,IQ,EMEA,MET,USD,4.23,6.04,Available,No,electronics
+EO-11478,Embedded Control Board,JP,Japan,Japan,JPY,326.81,1302.01,Available,No,electronics
+EO-10851,Signal Processing Module,PR,Growth,LATAM,USD,3.37,4.81,Available,No,electronics
+EO-11478,Embedded Control Board,VN,Growth,APAC,USD,1.88,2.69,Available,No,electronics
+EO-11532,Power Management Unit,AL,EMEA,CEE,EUR,2563.83,3663.71,Available,No,electronics
+EO-11537,Power Management Unit,AR,Growth,LATAM,USD,5657.29,8084.27,Available,No,electronics
+EO-11535,Power Management Unit,AT,EMEA,DACH,EUR,5021.05,7175.08,Available,No,electronics
+EO-11532,Power Management Unit,BE,EMEA,BNL,EUR,2924.18,4178.66,Available,No,electronics
+EO-11534,Power Management Unit,BE,EMEA,BNL,EUR,4134.99,5908.9,Available,No,electronics
+EO-11535,Power Management Unit,CA,NAR,CANADA,CAD,6505.79,12420.2,Available,No,electronics
+EO-11537,Power Management Unit,CG,EMEA,AFRICA,EUR,2152.87,3076.45,Available,No,electronics
+EO-11532,Power Management Unit,CG,EMEA,AFRICA,EUR,1901.6,2717.39,Available,No,electronics
+EO-11535,Power Management Unit,CL,Growth,LATAM,USD,7287.62,10414.01,Available,No,electronics
+EO-11532,Power Management Unit,CO,Growth,LATAM,USD,4790.07,6845.01,Available,No,electronics
+EO-11534,Power Management Unit,DE,EMEA,DACH,EUR,4609.22,6586.57,Available,No,electronics
+EO-11536,Power Management Unit,EC,Growth,LATAM,USD,46.57,66.55,List price not refreshed,No,electronics
+EO-11535,Power Management Unit,FR,EMEA,France,EUR,4577.64,6541.44,Available,No,electronics
+EO-11534,Power Management Unit,GB,EMEA,UKI,GBP,3725.29,5323.44,Available,No,electronics
+EO-11534,Power Management Unit,HK,GRC,GRC,HKD,18269.2,58462.01,Available,No,electronics
+EO-11532,Power Management Unit,HU,EMEA,CEE,EUR,4088.79,5842.88,Available,No,electronics
+EO-11534,Power Management Unit,HU,EMEA,CEE,EUR,2148.26,3069.86,Available,No,electronics
+EO-11535,Power Management Unit,IL,EMEA,IIG,USD,3016.08,4309.98,Available,No,electronics
+EO-11532,Power Management Unit,IT,EMEA,IIG,EUR,3916.89,5597.25,Available,No,electronics
+EO-11534,Power Management Unit,PE,Growth,LATAM,USD,2576.73,3682.14,Available,No,electronics
+EO-11535,Power Management Unit,PR,Growth,LATAM,USD,3914.72,5594.14,Available,No,electronics
+EO-11535,Power Management Unit,RO,EMEA,CEE,EUR,3320.49,4744.99,Available,No,electronics
+EO-11537,Power Management Unit,RU,EMEA,RCA,EUR,4233.2,6049.24,Available,No,electronics
+EO-11535,Power Management Unit,TW,GRC,GRC,TWD,197446.4,651572.78,Available,No,electronics
+EO-11535,Power Management Unit,YE,EMEA,MET,USD,6884.94,9838.57,Available,No,electronics
+EO-11531,Power Management Unit,AR,Growth,LATAM,USD,17158.53,24519.54,Available,No,electronics
+EO-11531,Power Management Unit,ES,EMEA,Iberia,EUR,8929.48,12760.22,Available,No,electronics
+EO-11531,Power Management Unit,GT,Growth,LATAM,USD,14990.23,21421.05,Available,No,electronics
+EO-11531,Power Management Unit,HK,GRC,GRC,HKD,42679.29,141694.83,Available,No,electronics
+EO-11531,Power Management Unit,IL,EMEA,IIG,USD,5536.37,7911.48,Available,No,electronics
+EO-11531,Power Management Unit,LY,EMEA,AFRICA,USD,17923.79,25613.11,Available,No,electronics
+EO-11531,Power Management Unit,PE,Growth,LATAM,USD,7102.98,10150.16,Available,No,electronics
+EO-11531,Power Management Unit,SA,Growth,MET,USD,15380.6,21978.87,Available,No,electronics
+EO-11531,Power Management Unit,SY,EMEA,MET,EUR,9390.15,13418.51,Available,No,electronics
+EO-10762,Embedded Control Board,CH,EMEA,DACH,CHF,507.23,724.82,Available,No,electronics
+EO-10769,Embedded Control Board,CH,EMEA,DACH,CHF,245.71,351.12,Available,No,electronics
+EO-10765,Embedded Control Board,DE,EMEA,DACH,EUR,286.06,408.78,Available,No,electronics
+EO-10768,Embedded Control Board,DK,EMEA,Nordics,DKK,2462.12,3518.37,Available,No,electronics
+EO-10766,Embedded Control Board,DK,EMEA,Nordics,DKK,5595.11,7995.42,Available,No,electronics
+EO-10764,Embedded Control Board,DK,EMEA,Nordics,DKK,2200.52,3144.54,Available,No,electronics
+EO-10765,Embedded Control Board,ES,EMEA,Iberia,EUR,322.23,460.47,Available,No,electronics
+EO-10767,Embedded Control Board,HK,GRC,GRC,HKD,3837.3,9133.29,Available,No,electronics
+EO-10769,Embedded Control Board,IE,EMEA,UKI,EUR,599.06,856.06,Available,No,electronics
+EO-10766,Embedded Control Board,IN,Growth,ISC,USD,481.3,687.78,Available,No,electronics
+EO-10762,Embedded Control Board,JP,Japan,Japan,JPY,44675.96,313248.57,Available,No,electronics
+EO-10768,Embedded Control Board,MY,Growth,APAC,MYR,2434.28,3478.59,Available,No,electronics
+EO-10768,Embedded Control Board,NL,EMEA,BNL,EUR,739.34,1056.52,Available,No,electronics
+EO-10779,Embedded Control Board,NL,EMEA,BNL,EUR,493.23,704.84,Available,No,electronics
+EO-10762,Embedded Control Board,NO,EMEA,Nordics,NOK,7871.41,11248.26,Available,No,electronics
+EO-10764,Embedded Control Board,PT,EMEA,Iberia,EUR,791.85,1131.57,Available,No,electronics
+EO-10764,Embedded Control Board,SG,Growth,APAC,SGD,708.94,1013.08,Available,No,electronics
+EO-11299,Signal Processing Module,US,NAR,US,USD,23877.92,40172.2,Available,No,electronics
+EO-11298,Signal Processing Module,FR,EMEA,France,EUR,76012.25,108621.5,Available,No,electronics
+EO-11298,Signal Processing Module,IN,Growth,ISC,USD,97404.17,139190.56,Available,No,electronics
+EO-11298,Signal Processing Module,JP,Japan,Japan,JPY,6664081.41,46649051.78,Available,No,electronics
+EO-11301,Signal Processing Module,DE,EMEA,DACH,EUR,439.6,628.19,Available,No,electronics
+EO-11295,Power Management Unit,FI,EMEA,Nordics,EUR,6491.41,9276.22,Available,No,electronics
+EO-11296,Signal Processing Module,JP,Japan,Japan,JPY,7200616.52,50404721.78,Available,No,electronics
+EO-11295,Power Management Unit,NL,EMEA,BNL,EUR,8699.82,12432.05,Available,No,electronics
+EO-11301,Signal Processing Module,NL,EMEA,BNL,EUR,744.82,1064.35,Available,No,electronics
+EO-11301,Signal Processing Module,SG,Growth,APAC,SGD,809.02,1156.1,Available,No,electronics
+EO-11296,Signal Processing Module,SG,Growth,APAC,SGD,90571.2,129426.24,Available,No,electronics
+EO-11292,Power Management Unit,AE,Growth,MET,USD,9353.11,13365.6,Available,No,electronics
+EO-11290,Power Management Unit,AE,Growth,MET,USD,30325.57,43335.24,Available,No,electronics
+EO-11293,Power Management Unit,AE,Growth,MET,USD,7225.28,10324.92,Available,No,electronics
+EO-11289,Power Management Unit,AU,Growth,APAC,AUD,1004.65,1435.65,Available,No,electronics
+EO-11290,Power Management Unit,CH,EMEA,DACH,CHF,19387.79,27705.15,Available,No,electronics
+EO-11291,Power Management Unit,CO,Growth,LATAM,USD,34916.81,49896.13,Available,No,electronics
+EO-11292,Power Management Unit,EG,Growth,MET,USD,8225.47,11754.2,Available,No,electronics
+EO-11293,Power Management Unit,FI,EMEA,Nordics,EUR,13767.86,19674.26,Available,No,electronics
+EO-11292,Power Management Unit,FR,EMEA,France,EUR,8317.29,11885.41,Available,No,electronics
+EO-11289,Power Management Unit,GR,EMEA,IIG,EUR,1178.54,1684.13,Available,No,electronics
+EO-11293,Power Management Unit,IE,EMEA,UKI,EUR,10317.55,14743.78,Available,No,electronics
+EO-11291,Power Management Unit,IQ,EMEA,MET,USD,37211.63,53175.43,Available,No,electronics
+EO-11290,Power Management Unit,NO,EMEA,Nordics,NOK,219572.81,313769.54,Available,No,electronics
+EO-11292,Power Management Unit,SE,EMEA,Nordics,SEK,72508.83,103615.13,Available,No,electronics
+EO-11297,Network Interface Module,TW,GRC,GRC,TWD,16191.99,52785.74,Available,No,electronics
+EO-11289,Power Management Unit,YE,EMEA,MET,USD,1034.08,1477.7,Available,No,electronics
+EO-11719,Signal Processing Module,PT,EMEA,Iberia,EUR,2271.9,3246.55,Available,No,electronics
+EO-10796,Network Interface Module,AT,EMEA,DACH,,,,Cost and list price missing,No,electronics
+EO-10787,Network Interface Module,BE,EMEA,BNL,,,,Cost and list price missing,No,electronics
+EO-10796,Network Interface Module,CH,EMEA,DACH,,,,Cost and list price missing,No,electronics
+EO-10797,Network Interface Module,FR,EMEA,France,,,,Cost and list price missing,No,electronics
+EO-10797,Network Interface Module,IT,EMEA,IIG,,,,Cost and list price missing,No,electronics
+EO-10797,Network Interface Module,PH,Growth,APAC,,,,Cost and list price missing,No,electronics
+EO-10787,Network Interface Module,PT,EMEA,Iberia,,,,Cost and list price missing,No,electronics
+EO-10797,Network Interface Module,YE,EMEA,MET,,,,Cost and list price missing,No,electronics
+EO-11088,Network Interface Module,AR,Growth,LATAM,USD,220.1,314.52,Available,No,electronics
+EO-11087,Network Interface Module,AR,Growth,LATAM,USD,344.17,491.82,Available,No,electronics
+EO-11088,Network Interface Module,AT,EMEA,DACH,EUR,445.5,636.63,Available,No,electronics
+EO-11085,Network Interface Module,AU,Growth,APAC,AUD,189.11,270.23,Available,No,electronics
+EO-11087,Network Interface Module,BE,EMEA,BNL,EUR,284.25,406.2,Available,No,electronics
+EO-11087,Network Interface Module,BR,Growth,LATAM,USD,372.28,531.99,Available,No,electronics
+EO-11086,Network Interface Module,BR,Growth,LATAM,USD,82.72,118.21,Available,No,electronics
+EO-11088,Network Interface Module,CL,Growth,LATAM,USD,269.88,385.66,Available,No,electronics
+EO-11085,Network Interface Module,DO,Growth,LATAM,USD,272.84,389.9,Available,No,electronics
+EO-11088,Network Interface Module,EG,Growth,MET,USD,383.03,547.35,Available,No,electronics
+EO-11085,Network Interface Module,MX,Growth,LATAM,USD,112.8,161.19,Available,No,electronics
+EO-11085,Network Interface Module,NO,EMEA,Nordics,NOK,2357.09,3368.28,Available,No,electronics
+EO-11087,Network Interface Module,NZ,Growth,APAC,NZD,580.68,829.79,Available,No,electronics
+EO-11085,Network Interface Module,SE,EMEA,Nordics,SEK,2093.11,2991.06,Available,No,electronics
+EO-11087,Network Interface Module,SE,EMEA,Nordics,SEK,3988.65,5699.78,Available,No,electronics
+EO-11093,Power Management Unit,CL,Growth,LATAM,USD,121.44,173.54,Available,No,electronics
+EO-11092,Power Management Unit,HU,EMEA,CEE,,,,Cost and list price missing,No,electronics
+EO-11092,Power Management Unit,IL,EMEA,IIG,,,,Cost and list price missing,No,electronics
+EO-11092,Power Management Unit,NO,EMEA,Nordics,NOK,1426.82,2038.93,Available,No,electronics
+EO-11093,Power Management Unit,PR,Growth,LATAM,,,,Cost and list price missing,No,electronics
+EO-11092,Power Management Unit,SE,EMEA,Nordics,,,,Cost and list price missing,No,electronics
+EO-11093,Power Management Unit,SY,EMEA,MET,,,,Cost and list price missing,No,electronics
+EO-11093,Power Management Unit,TH,Growth,APAC,THB,8582.07,12263.78,Available,No,electronics
+EO-11093,Power Management Unit,TR,Growth,MET,,,,Cost and list price missing,No,electronics
+EO-11092,Power Management Unit,TW,GRC,GRC,TWD,0.0,0.0,Available,No,electronics
+EO-11092,Power Management Unit,YE,EMEA,MET,,,,Cost and list price missing,No,electronics
+EO-11068,Power Management Unit,AE,Growth,MET,USD,6086.73,8697.94,Available,No,electronics
+EO-11063,Power Management Unit,NZ,Growth,APAC,NZD,5754.63,8223.36,Available,No,electronics
+EO-11062,Power Management Unit,PH,Growth,APAC,USD,5020.57,7174.39,Available,No,electronics
+EO-11068,Power Management Unit,PH,Growth,APAC,USD,4671.44,6675.49,Available,No,electronics
+EO-11063,Power Management Unit,PH,Growth,APAC,USD,6551.32,9361.84,Available,No,electronics
+EO-11065,Power Management Unit,PH,Growth,APAC,USD,6321.87,9033.95,Available,No,electronics
+EO-11068,Power Management Unit,VN,Growth,APAC,USD,4882.89,6977.65,Available,No,electronics
+EO-11729,Embedded Control Board,AE,Growth,MET,,,,Cost and list price missing,No,electronics
+EO-11729,Embedded Control Board,PT,EMEA,Iberia,EUR,537.0,767.38,List price not refreshed,No,electronics
+EO-11729,Embedded Control Board,TW,GRC,GRC,TWD,0.0,239.32,Available,No,electronics
+EO-11729,Embedded Control Board,VN,Growth,APAC,USD,540.73,772.69,Available,No,electronics
+EO-11732,Display Assembly,CG,EMEA,AFRICA,,,,Cost and list price missing,No,electronics
+EO-11731,Display Assembly,CH,EMEA,DACH,CHF,28244.96,40362.04,Available,No,electronics
+EO-11731,Display Assembly,IE,EMEA,UKI,EUR,25182.24,35985.43,Available,No,electronics
+EO-11732,Display Assembly,IN,Growth,ISC,USD,33911.19,48459.09,Available,No,electronics
+EO-11731,Display Assembly,KR,Growth,APAC,USD,90527.16,129363.31,Available,No,electronics
+EO-11731,Display Assembly,NO,EMEA,Nordics,NOK,618861.37,884352.89,Available,No,electronics
+EO-11731,Display Assembly,TW,GRC,GRC,TWD,0.0,1643205.08,Available,No,electronics
+EO-11730,Display Assembly,AL,EMEA,CEE,,,,Cost and list price missing,No,electronics
+EO-11730,Display Assembly,DE,EMEA,DACH,EUR,841.37,1202.31,Available,No,electronics
+EO-10045,Embedded Control Board,CZ,EMEA,CEE,EUR,682.42,974.89,Available,No,electronics
+EO-10045,Embedded Control Board,HK,GRC,GRC,HKD,4597.23,7662.36,Available,No,electronics
+EO-10045,Embedded Control Board,KE,Growth,MET,USD,1054.42,1506.32,Available,No,electronics
+EO-10045,Embedded Control Board,PH,Growth,APAC,,22948.33,32783.33,Available,No,electronics
+EO-10045,Embedded Control Board,PL,EMEA,CEE,EUR,890.0,1271.42,Available,No,electronics
+EO-10084,Power Management Unit,TH,Growth,APAC,THB,0.0,0.0,Available,No,electronics
+EO-10075,Network Interface Module,GE,EMEA,RCA,EUR,0.0,0.0,Available,No,electronics
+EO-10077,Signal Processing Module,GE,EMEA,RCA,EUR,294.39,420.55,Available,No,electronics
+EO-10047,Power Management Unit,GE,EMEA,RCA,EUR,1614.03,2305.75,Available,No,electronics
+EO-10051,Power Management Unit,GE,EMEA,RCA,EUR,77.01,110.01,Available,No,electronics
+EO-10084,Power Management Unit,GE,EMEA,RCA,EUR,0.0,0.0,Available,No,electronics
+EO-10102,Embedded Control Board,GE,EMEA,RCA,EUR,227.37,324.82,Available,No,electronics
+EO-10052,Power Management Unit,GE,EMEA,RCA,EUR,19.07,27.25,Available,No,electronics
+EO-10082,Power Management Unit,GE,EMEA,RCA,EUR,459.44,656.34,Available,No,electronics
+EO-10088,Power Management Unit,KR,Growth,APAC,,3346162.8,4780232.57,Available,No,electronics
+EO-10049,Power Management Unit,TN,EMEA,AFRICA,USD,941.08,1344.4,Available,No,electronics
+EO-10072,Network Interface Module,TN,EMEA,AFRICA,USD,152.85,218.35,Available,No,electronics
+EO-10071,Network Interface Module,TN,EMEA,AFRICA,USD,237.76,339.66,Available,No,electronics
+EO-10075,Network Interface Module,MX,Growth,LATAM,USD,0.0,0.0,Available,No,electronics
+EO-10100,Embedded Control Board,MX,Growth,LATAM,USD,38.6,55.14,Available,No,electronics
+EO-10077,Signal Processing Module,MX,Growth,LATAM,USD,342.08,488.68,Available,No,electronics
+EO-10084,Power Management Unit,TW,GRC,GRC,TWD,0.0,0.0,Available,No,electronics
+EO-10075,Network Interface Module,EC,Growth,LATAM,USD,0.0,0.0,Available,No,electronics
+EO-10051,Power Management Unit,EC,Growth,LATAM,USD,89.11,127.29,Available,No,electronics
+EO-10051,Power Management Unit,IL,EMEA,IIG,USD,40.02,57.17,Available,No,electronics
+EO-10075,Network Interface Module,SY,EMEA,MET,EUR,0.0,0.0,Available,No,electronics
+EO-10073,Network Interface Module,SY,EMEA,MET,EUR,43.47,62.1,Available,No,electronics
+EO-10049,Power Management Unit,IN,Growth,ISC,,97745.5,139636.43,Available,No,electronics
+EO-10070,Network Interface Module,GT,Growth,LATAM,USD,327.41,467.73,Available,No,electronics
+EO-10085,Power Management Unit,GT,Growth,LATAM,USD,530.92,758.46,Available,No,electronics
+EO-10097,Embedded Control Board,GT,Growth,LATAM,USD,449.33,641.9,Available,No,electronics
+EO-10075,Network Interface Module,RO,EMEA,CEE,EUR,0.0,0.0,Available,No,electronics
+EO-10086,Power Management Unit,RO,EMEA,CEE,EUR,0.0,0.0,Available,No,electronics
+EO-10099,Embedded Control Board,TR,Growth,MET,EUR,190.69,272.41,Available,No,electronics
+EO-10083,Power Management Unit,AE,Growth,MET,USD,364.47,520.68,Available,No,electronics
+EO-10097,Embedded Control Board,AE,Growth,MET,USD,855.17,1221.68,Available,No,electronics
+EO-10081,Power Management Unit,SA,Growth,MET,USD,344.52,492.17,Available,No,electronics
+EO-10102,Embedded Control Board,SA,Growth,MET,USD,90.66,129.52,Available,No,electronics
+EO-10070,Network Interface Module,ID,Growth,APAC,,10937827.06,15625467.36,Available,No,electronics
+EO-10073,Network Interface Module,ID,Growth,APAC,,1996392.81,2851989.52,Available,No,electronics
+EO-10099,Embedded Control Board,ID,Growth,APAC,,3826477.93,5466397.04,Available,No,electronics
+EO-10086,Power Management Unit,ID,Growth,APAC,,0.0,0.0,Available,No,electronics
+EO-10097,Embedded Control Board,ID,Growth,APAC,,7283354.4,10404792.0,Available,No,electronics
+EO-10075,Network Interface Module,HK,GRC,GRC,HKD,0.0,0.0,Available,No,electronics
+EO-10078,Power Management Unit,HK,GRC,GRC,HKD,38639.93,64399.88,Available,No,electronics
+EO-10073,Network Interface Module,HK,GRC,GRC,HKD,1149.78,1916.76,Available,No,electronics
+EO-10087,Power Management Unit,HK,GRC,GRC,HKD,510.73,850.53,Available,No,electronics
+EO-10099,Embedded Control Board,HK,GRC,GRC,HKD,1698.45,2830.27,Available,No,electronics
+EO-10047,Power Management Unit,HK,GRC,GRC,HKD,4249.95,7083.04,Available,No,electronics
+EO-10097,Embedded Control Board,HK,GRC,GRC,HKD,6066.87,10111.89,Available,No,electronics
+EO-10098,Embedded Control Board,PL,EMEA,CEE,EUR,618.55,883.64,Available,No,electronics
+EO-10097,Embedded Control Board,PL,EMEA,CEE,EUR,678.18,968.83,Available,No,electronics
+EO-10084,Power Management Unit,PL,EMEA,CEE,EUR,0.0,0.0,Available,No,electronics
+EO-10086,Power Management Unit,CZ,EMEA,CEE,EUR,0.0,0.0,Available,No,electronics
+EO-10075,Network Interface Module,CA,NAR,CANADA,CAD,0.0,0.0,Available,No,electronics
+EO-10097,Embedded Control Board,CA,NAR,CANADA,CAD,1397.94,2329.89,Available,No,electronics
+EO-10088,Power Management Unit,MY,Growth,APAC,MYR,7551.77,10788.24,Available,No,electronics
+EO-10078,Power Management Unit,DK,EMEA,Nordics,DKK,28660.24,40943.2,Available,No,electronics
+EO-10076,Signal Processing Module,NZ,Growth,APAC,NZD,936.09,1337.28,Available,No,electronics
+EO-10081,Power Management Unit,AU,Growth,APAC,AUD,1334.44,1906.35,Available,No,electronics
+EO-10087,Power Management Unit,AU,Growth,APAC,AUD,113.93,162.75,Available,No,electronics
+EO-10047,Power Management Unit,AU,Growth,APAC,AUD,997.77,1425.38,Available,No,electronics
+EO-10087,Power Management Unit,KZ,EMEA,RCA,EUR,39.22,56.02,Available,No,electronics
+EO-10088,Power Management Unit,KZ,EMEA,RCA,EUR,2356.79,3366.84,Available,No,electronics
+EO-10075,Network Interface Module,ZA,Growth,AFR,USD,0.0,0.0,Available,No,electronics
+EO-10072,Network Interface Module,VN,Growth,APAC,,5348733.76,7641048.23,Available,No,electronics
+EO-10086,Power Management Unit,VN,Growth,APAC,,0.0,0.0,Available,No,electronics
+EO-10051,Power Management Unit,VN,Growth,APAC,,1281193.95,1830277.07,Available,No,electronics
+EO-10097,Embedded Control Board,VN,Growth,APAC,,15176382.67,21680546.67,Available,No,electronics
+EO-10049,Power Management Unit,PH,Growth,APAC,,29208.47,41726.38,Available,No,electronics
+EO-10097,Embedded Control Board,PH,Growth,APAC,,26512.91,37875.58,Available,No,electronics
+EO-10078,Power Management Unit,IE,EMEA,UKI,EUR,5225.14,7464.49,Available,No,electronics
+EO-10101,Embedded Control Board,IE,EMEA,UKI,EUR,49.77,71.1,Available,No,electronics
+EO-10102,Embedded Control Board,IE,EMEA,UKI,EUR,132.51,189.3,Available,No,electronics
+EO-10081,Power Management Unit,HU,EMEA,CEE,EUR,246.41,352.02,Available,No,electronics
+EO-10083,Power Management Unit,HU,EMEA,CEE,EUR,292.95,418.5,Available,No,electronics
+EO-10080,Power Management Unit,HU,EMEA,CEE,EUR,451.15,644.51,Available,No,electronics
+EO-10072,Network Interface Module,GR,EMEA,IIG,EUR,215.88,308.41,Available,No,electronics
+EO-10075,Network Interface Module,GR,EMEA,IIG,EUR,0.0,0.0,Available,No,electronics
+EO-10078,Power Management Unit,GR,EMEA,IIG,EUR,4766.03,6808.62,Available,No,electronics
+EO-10084,Power Management Unit,GR,EMEA,IIG,EUR,0.0,0.0,Available,No,electronics
+EO-10075,Network Interface Module,CH,EMEA,DACH,CHF,0.0,0.0,Available,No,electronics
+EO-10085,Power Management Unit,CH,EMEA,DACH,CHF,576.33,823.33,Available,No,electronics
+EO-10097,Embedded Control Board,CH,EMEA,DACH,CHF,985.49,1407.85,Available,No,electronics
+EO-10085,Power Management Unit,BE,EMEA,BNL,EUR,466.36,666.23,Available,No,electronics
+EO-10097,Embedded Control Board,BE,EMEA,BNL,EUR,586.87,838.38,Available,No,electronics
+EO-10098,Embedded Control Board,AT,EMEA,DACH,EUR,554.1,791.58,Available,No,electronics
+EO-10101,Embedded Control Board,AT,EMEA,DACH,EUR,74.9,107.0,Available,No,electronics
+EO-10076,Signal Processing Module,AT,EMEA,DACH,EUR,791.82,1131.17,Available,No,electronics
+EO-10081,Power Management Unit,YE,EMEA,MET,USD,237.87,339.81,Available,No,electronics
+EO-10084,Power Management Unit,PT,EMEA,Iberia,EUR,0.0,0.0,Available,No,electronics
+EO-10102,Embedded Control Board,PT,EMEA,Iberia,EUR,134.8,192.57,Available,No,electronics
+EO-10069,Network Interface Module,PT,EMEA,Iberia,EUR,274.32,391.89,Available,No,electronics
+EO-10082,Power Management Unit,PT,EMEA,Iberia,EUR,320.93,458.48,Available,No,electronics
+EO-10087,Power Management Unit,KE,Growth,MET,USD,64.92,92.74,Available,No,electronics
+EO-10102,Embedded Control Board,KE,Growth,MET,USD,197.65,282.36,Available,No,electronics
+EO-10086,Power Management Unit,NL,EMEA,BNL,EUR,0.0,0.0,Available,No,electronics
+EO-10077,Signal Processing Module,LY,EMEA,AFRICA,USD,734.87,1049.81,Available,No,electronics
+EO-10083,Power Management Unit,LY,EMEA,AFRICA,USD,309.29,441.84,Available,No,electronics
+EO-10099,Embedded Control Board,LY,EMEA,AFRICA,USD,87.34,124.77,Available,No,electronics
+EO-10047,Power Management Unit,LY,EMEA,AFRICA,USD,1460.08,2085.83,Available,No,electronics
+EO-10052,Power Management Unit,LY,EMEA,AFRICA,USD,21.72,31.03,Available,No,electronics
+EO-10077,Signal Processing Module,IQ,EMEA,MET,USD,1311.44,1873.49,Available,No,electronics
+EO-10078,Power Management Unit,ES,EMEA,Iberia,EUR,5667.83,8096.9,Available,No,electronics
+EO-10088,Power Management Unit,ES,EMEA,Iberia,EUR,1917.9,2739.86,Available,No,electronics
+EO-10075,Network Interface Module,EG,Growth,MET,USD,0.0,0.0,Available,No,electronics
+EO-10099,Embedded Control Board,EG,Growth,MET,USD,96.69,138.14,Available,No,electronics
+EO-10086,Power Management Unit,EG,Growth,MET,USD,0.0,0.0,Available,No,electronics
+EO-10081,Power Management Unit,CG,EMEA,AFRICA,EUR,173.58,247.97,Available,No,electronics
+EO-10098,Embedded Control Board,CG,EMEA,AFRICA,EUR,903.23,1290.33,Available,No,electronics
+EO-10052,Power Management Unit,CG,EMEA,AFRICA,EUR,25.47,36.38,Available,No,electronics
+EO-10083,Power Management Unit,AR,Growth,LATAM,USD,488.13,697.33,Available,No,electronics
+EO-10047,Power Management Unit,SG,Growth,APAC,,754.25,1077.5,Available,No,electronics
+EO-10083,Power Management Unit,PR,Growth,LATAM,USD,309.76,442.52,Available,No,electronics
+EO-10087,Power Management Unit,PR,Growth,LATAM,USD,75.39,107.7,Available,No,electronics
+EO-10101,Embedded Control Board,PR,Growth,LATAM,USD,68.79,98.26,Available,No,electronics
+EO-10069,Network Interface Module,PR,Growth,LATAM,USD,416.13,594.47,Available,No,electronics
+EO-10078,Power Management Unit,GB,EMEA,UKI,GBP,5861.38,8373.41,Available,No,electronics
+EO-10083,Power Management Unit,GB,EMEA,UKI,GBP,217.79,311.13,Available,No,electronics
+EO-10084,Power Management Unit,GB,EMEA,UKI,GBP,0.0,0.0,Available,No,electronics
+EO-10070,Network Interface Module,DO,Growth,LATAM,USD,390.15,557.36,Available,No,electronics
+EO-10075,Network Interface Module,AL,EMEA,CEE,EUR,0.0,0.0,Available,No,electronics
+EO-10071,Network Interface Module,FR,EMEA,France,EUR,138.49,197.85,Available,No,electronics
+EO-10094,Embedded Control Board,US,NAR,US,USD,323.18,566.98,Available,No,electronics
+EO-10099,Embedded Control Board,US,NAR,US,USD,233.86,410.29,Available,No,electronics
+EO-10053,Power Management Unit,US,NAR,US,USD,971.17,1703.8,Available,No,electronics
+EO-10088,Power Management Unit,US,NAR,US,USD,2570.14,4509.01,Available,No,electronics
+EO-10056,Display Assembly,AE,Growth,MET,USD,2313.5,3305.0,Available,No,electronics
+EO-10103,Power Management Unit,CA,NAR,CANADA,CAD,7687.61,12812.68,Available,Yes,electronics
+EO-10057,Display Assembly,YE,EMEA,MET,USD,2739.38,3913.4,Available,No,electronics
+EO-10058,Display Assembly,ZA,Growth,AFR,USD,3160.66,4515.23,Available,No,electronics
+EO-10060,Signal Processing Module,AE,Growth,MET,USD,0.0,0.0,Available,No,electronics
+EO-10065,Signal Processing Module,AL,EMEA,CEE,EUR,120.75,172.49,Available,No,electronics
+EO-10061,Signal Processing Module,AT,EMEA,DACH,EUR,1078.36,1540.51,Available,No,electronics
+EO-10060,Signal Processing Module,AU,Growth,APAC,AUD,0.0,0.0,Available,No,electronics
+EO-10060,Signal Processing Module,CA,NAR,CANADA,CAD,0.0,0.0,Available,No,electronics
+EO-10063,Signal Processing Module,CA,NAR,CANADA,CAD,3457.98,5763.3,Available,No,electronics
+EO-10065,Signal Processing Module,DE,EMEA,DACH,EUR,343.81,491.16,Available,No,electronics
+EO-10064,Signal Processing Module,DK,EMEA,Nordics,DKK,1957.31,2796.15,Available,No,electronics
+EO-10065,Signal Processing Module,DO,Growth,LATAM,USD,185.91,265.58,Available,No,electronics
+EO-10061,Signal Processing Module,EG,Growth,MET,USD,826.37,1180.53,Available,No,electronics
+EO-10061,Signal Processing Module,FR,EMEA,France,EUR,570.73,815.32,Available,No,electronics
+EO-10064,Signal Processing Module,GB,EMEA,UKI,GBP,372.03,531.48,Available,No,electronics
+EO-10065,Signal Processing Module,GB,EMEA,UKI,GBP,128.32,183.31,Available,No,electronics
+EO-10063,Signal Processing Module,GR,EMEA,IIG,EUR,2646.95,3781.36,Available,No,electronics
+EO-10060,Signal Processing Module,IN,Growth,ISC,,0.0,0.0,Available,No,electronics
+EO-10061,Signal Processing Module,KZ,EMEA,RCA,EUR,1362.83,1946.9,Available,No,electronics
+EO-10065,Signal Processing Module,KZ,EMEA,RCA,EUR,243.35,347.65,Available,No,electronics
+EO-10062,Signal Processing Module,LY,EMEA,AFRICA,USD,250.81,358.31,Available,No,electronics
+EO-10061,Signal Processing Module,LY,EMEA,AFRICA,USD,610.92,872.75,Available,No,electronics
+EO-10063,Signal Processing Module,MY,Growth,APAC,MYR,9947.76,14211.09,Available,No,electronics
+EO-10060,Signal Processing Module,NL,EMEA,BNL,EUR,0.0,0.0,Available,No,electronics
+EO-10065,Signal Processing Module,NL,EMEA,BNL,EUR,242.88,346.97,Available,No,electronics
+EO-10061,Signal Processing Module,NO,EMEA,Nordics,NOK,11983.49,17119.27,Available,No,electronics
+EO-10065,Signal Processing Module,TN,EMEA,AFRICA,USD,178.19,254.56,Available,No,electronics
+EO-10064,Signal Processing Module,US,NAR,US,USD,534.19,937.17,Available,No,electronics
+EO-10911,Power Management Unit,DK,EMEA,Nordics,DKK,11427.39,16329.75,Available,No,electronics
+EO-10913,Power Management Unit,FI,EMEA,Nordics,EUR,16122.15,23038.55,Available,No,electronics
+EO-10911,Power Management Unit,FR,EMEA,France,EUR,1567.68,2240.23,Available,No,electronics
+EO-11509,Signal Processing Module,MX,Growth,LATAM,USD,2.18,3.12,Available,No,electronics
+EO-10912,Power Management Unit,PL,EMEA,CEE,EUR,6189.51,8844.81,Available,No,electronics
+EO-10913,Power Management Unit,SA,Growth,MET,USD,12515.24,17884.28,Available,No,electronics
+EO-10911,Power Management Unit,IR,EMEA,MET,EUR,1408.76,2013.12,Available,No,electronics
+EO-10913,Power Management Unit,YE,EMEA,MET,USD,20142.88,28784.17,Available,No,electronics
+EO-11509,Signal Processing Module,EG,Growth,MET,USD,4.27,6.11,Available,No,electronics
+EO-10912,Power Management Unit,TR,Growth,MET,EUR,7357.44,10513.79,Available,No,electronics
+EO-11509,Signal Processing Module,TR,Growth,MET,EUR,3.23,4.61,Available,No,electronics
+EO-11509,Signal Processing Module,CG,EMEA,AFRICA,EUR,1.95,2.8,Available,No,electronics
+EO-10911,Power Management Unit,BR,Growth,LATAM,USD,1397.7,1997.32,Available,No,electronics
+EO-11509,Signal Processing Module,NL,EMEA,BNL,EUR,3.6,5.15,Available,No,electronics
+EO-10912,Power Management Unit,DE,EMEA,DACH,EUR,6426.46,9183.41,Available,No,electronics
+EO-10915,Power Management Unit,CA,NAR,CANADA,CAD,19220.46,32547.93,Available,No,electronics
+EO-10911,Power Management Unit,CA,NAR,CANADA,CAD,1634.82,2768.4,Available,No,electronics
+EO-10912,Power Management Unit,AE,Growth,MET,USD,6509.53,9302.12,Available,No,electronics
+EO-11509,Signal Processing Module,AE,Growth,MET,USD,2.43,3.48,Available,No,electronics
+EO-10911,Power Management Unit,JP,Japan,Japan,JPY,178031.25,1123612.21,Available,No,electronics
+EO-11228,Power Management Unit,US,NAR,US,USD,19500.6,33621.72,Available,No,electronics
+EO-10410,Power Management Unit,AE,Growth,MET,USD,96.05,137.22,Available,No,electronics
+EO-10410,Power Management Unit,FI,EMEA,Nordics,EUR,109.34,156.2,Available,No,electronics
+EO-10410,Power Management Unit,IN,Growth,ISC,,6746.36,9637.66,Available,No,electronics
+EO-10410,Power Management Unit,TR,Growth,MET,EUR,81.14,115.91,Available,No,electronics
+EO-10247,Embedded Control Board,AL,EMEA,CEE,EUR,35419.48,50599.26,Available,No,electronics
+EO-10246,Embedded Control Board,AU,Growth,APAC,AUD,114197.41,163139.16,Available,No,electronics
+EO-10246,Embedded Control Board,BE,EMEA,BNL,EUR,33489.11,47841.59,Available,No,electronics
+EO-10243,Embedded Control Board,BE,EMEA,BNL,EUR,0.0,0.0,Available,No,electronics
+EO-10243,Embedded Control Board,CA,NAR,CANADA,CAD,0.0,0.0,Available,No,electronics
+EO-10243,Embedded Control Board,CO,Growth,LATAM,USD,0.0,0.0,Available,No,electronics
+EO-10247,Embedded Control Board,DE,EMEA,DACH,EUR,50821.85,72602.64,Available,No,electronics
+EO-10247,Embedded Control Board,EG,Growth,MET,USD,31463.58,44947.97,Available,No,electronics
+EO-10247,Embedded Control Board,FR,EMEA,France,EUR,41931.41,59902.02,Available,No,electronics
+EO-10245,Embedded Control Board,GE,EMEA,RCA,EUR,65524.42,93606.32,Available,No,electronics
+EO-10243,Embedded Control Board,GR,EMEA,IIG,EUR,0.0,0.0,Available,No,electronics
+EO-10247,Embedded Control Board,HK,GRC,GRC,HKD,370737.18,617894.13,Available,No,electronics
+EO-10246,Embedded Control Board,ID,Growth,APAC,,697221881.58,996031259.4,Available,No,electronics
+EO-10247,Embedded Control Board,NL,EMEA,BNL,EUR,34476.44,49252.05,Available,No,electronics
+EO-10247,Embedded Control Board,NO,EMEA,Nordics,NOK,435768.39,622526.28,Available,No,electronics
+EO-10247,Embedded Control Board,NZ,Growth,APAC,NZD,67586.84,96552.63,Available,No,electronics
+EO-10245,Embedded Control Board,NZ,Growth,APAC,NZD,166530.08,237900.12,Available,No,electronics
+EO-10245,Embedded Control Board,PH,Growth,APAC,,1472126.66,2103038.09,Available,No,electronics
+EO-10247,Embedded Control Board,PR,Growth,LATAM,USD,76179.63,108828.04,Available,No,electronics
+EO-10246,Embedded Control Board,RO,EMEA,CEE,EUR,45832.08,65474.4,Available,No,electronics
+EO-10246,Embedded Control Board,SG,Growth,APAC,,51956.6,74223.71,Available,No,electronics
+EO-10247,Embedded Control Board,TH,Growth,APAC,THB,1471443.98,2102062.82,Available,No,electronics
+EO-10246,Embedded Control Board,TW,GRC,GRC,TWD,1318005.76,3468436.21,Available,No,electronics
+EO-10246,Embedded Control Board,US,NAR,US,USD,52363.73,90282.29,Available,No,electronics
+EO-10246,Embedded Control Board,VE,Growth,LATAM,USD,46475.92,66394.17,Available,Yes,electronics
+EO-10294,Embedded Control Board,US,NAR,US,USD,827.78,1427.21,Available,No,electronics
+EO-10314,Embedded Control Board,AE,Growth,MET,USD,18027.11,25753.02,Available,No,electronics
+EO-10306,Embedded Control Board,AE,Growth,MET,USD,1380.17,1971.68,Available,No,electronics
+EO-10308,Embedded Control Board,AR,Growth,LATAM,USD,680.93,972.76,Available,No,electronics
+EO-10308,Embedded Control Board,CA,NAR,CANADA,CAD,2426.22,4043.7,Available,No,electronics
+EO-10308,Embedded Control Board,CO,Growth,LATAM,USD,828.32,1183.32,Available,No,electronics
+EO-10307,Embedded Control Board,CZ,EMEA,CEE,EUR,833.44,1190.63,Available,No,electronics
+EO-10306,Embedded Control Board,DE,EMEA,DACH,EUR,1510.79,2158.27,Available,No,electronics
+EO-10308,Embedded Control Board,DE,EMEA,DACH,EUR,1857.22,2653.17,Available,No,electronics
+EO-10307,Embedded Control Board,DE,EMEA,DACH,EUR,1218.41,1740.58,Available,No,electronics
+EO-10310,Embedded Control Board,FI,EMEA,Nordics,EUR,2254.5,3220.71,Available,No,electronics
+EO-10308,Embedded Control Board,FR,EMEA,France,EUR,1133.36,1619.09,Available,No,electronics
+EO-10308,Embedded Control Board,GE,EMEA,RCA,EUR,1117.28,1596.12,Available,No,electronics
+EO-10306,Embedded Control Board,HK,GRC,GRC,HKD,15967.93,26613.72,Available,No,electronics
+EO-10306,Embedded Control Board,ID,Growth,APAC,,14992002.96,21417147.08,Available,No,electronics
+EO-10309,Embedded Control Board,IE,EMEA,UKI,EUR,996.93,1424.18,Available,No,electronics
+EO-10306,Embedded Control Board,IQ,EMEA,MET,USD,2904.21,4148.86,Available,No,electronics
+EO-10308,Embedded Control Board,IT,EMEA,IIG,EUR,842.3,1203.29,Available,No,electronics
+EO-10309,Embedded Control Board,KZ,EMEA,RCA,EUR,1021.33,1459.05,Available,No,electronics
+EO-10311,Embedded Control Board,KZ,EMEA,RCA,EUR,594.71,849.59,Available,No,electronics
+EO-10314,Embedded Control Board,NO,EMEA,Nordics,NOK,166217.17,237453.1,Available,No,electronics
+EO-10307,Embedded Control Board,NO,EMEA,Nordics,NOK,12010.4,17157.71,Available,No,electronics
+EO-10314,Embedded Control Board,PL,EMEA,CEE,EUR,14738.46,21054.94,Available,No,electronics
+EO-10306,Embedded Control Board,PL,EMEA,CEE,EUR,1268.24,1811.77,Available,No,electronics
+EO-10308,Embedded Control Board,PS,EMEA,MET,USD,2347.57,3353.67,Available,No,electronics
+EO-10306,Embedded Control Board,SE,EMEA,Nordics,SEK,27101.82,38716.89,Available,No,electronics
+EO-10305,Embedded Control Board,TW,GRC,GRC,TWD,28002.38,73691.14,Available,No,electronics
+EO-10310,Embedded Control Board,VE,Growth,LATAM,USD,1306.83,1866.91,Available,No,electronics
+EO-10172,Power Management Unit,AE,Growth,MET,USD,494.73,706.76,Available,No,electronics
+EO-10171,Power Management Unit,AL,EMEA,CEE,EUR,65.31,93.3,Available,No,electronics
+EO-10174,Power Management Unit,CO,Growth,LATAM,USD,405.7,579.57,Available,No,electronics
+EO-10172,Power Management Unit,CO,Growth,LATAM,USD,650.72,929.6,Available,No,electronics
+EO-10167,Power Management Unit,CO,Growth,LATAM,USD,530.42,757.74,Available,No,electronics
+EO-10167,Power Management Unit,EC,Growth,LATAM,USD,220.36,314.8,Available,No,electronics
+EO-10167,Power Management Unit,EG,Growth,MET,USD,320.89,458.41,Available,No,electronics
+EO-10169,Power Management Unit,ES,EMEA,Iberia,EUR,2701.13,3858.76,Available,No,electronics
+EO-10171,Power Management Unit,GR,EMEA,IIG,EUR,105.62,150.89,Available,No,electronics
+EO-10171,Power Management Unit,GT,Growth,LATAM,USD,253.8,362.57,Available,No,electronics
+EO-10172,Power Management Unit,IL,EMEA,IIG,USD,329.11,470.16,Available,No,electronics
+EO-10167,Power Management Unit,IQ,EMEA,MET,USD,332.37,474.82,Available,No,electronics
+EO-10167,Power Management Unit,NL,EMEA,BNL,EUR,513.84,734.06,Available,No,electronics
+EO-10174,Power Management Unit,PS,EMEA,MET,USD,397.24,567.48,Available,No,electronics
+EO-10169,Power Management Unit,YE,EMEA,MET,USD,7471.69,10673.84,Available,No,electronics
+EO-10167,Power Management Unit,YE,EMEA,MET,USD,284.29,406.13,Available,No,electronics
+EO-10174,Power Management Unit,ZA,Growth,AFR,USD,369.89,528.41,Available,No,electronics
+EO-10235,Embedded Control Board,AR,Growth,LATAM,USD,175.93,251.32,Available,No,electronics
+EO-10200,Embedded Control Board,BE,EMEA,BNL,EUR,267.0,381.42,Available,No,electronics
+EO-10203,Embedded Control Board,CH,EMEA,DACH,CHF,298.25,426.07,Available,No,electronics
+EO-10200,Embedded Control Board,DE,EMEA,DACH,EUR,299.39,427.7,Available,No,electronics
+EO-10235,Embedded Control Board,DE,EMEA,DACH,EUR,219.12,313.03,Available,No,electronics
+EO-10207,Embedded Control Board,DK,EMEA,Nordics,DKK,29615.18,42307.41,Available,No,electronics
+EO-10203,Embedded Control Board,DK,EMEA,Nordics,DKK,1007.48,1439.25,Available,No,electronics
+EO-10201,Embedded Control Board,ES,EMEA,Iberia,EUR,72.74,103.91,Available,No,electronics
+EO-10200,Embedded Control Board,FI,EMEA,Nordics,EUR,255.9,365.57,Available,No,electronics
+EO-10235,Embedded Control Board,FI,EMEA,Nordics,EUR,385.4,550.57,Available,No,electronics
+EO-10206,Embedded Control Board,FR,EMEA,France,EUR,2430.26,3471.8,Available,No,electronics
+EO-10207,Embedded Control Board,FR,EMEA,France,EUR,2622.84,3746.91,Available,No,electronics
+EO-10200,Embedded Control Board,GE,EMEA,RCA,EUR,449.67,642.38,Available,No,electronics
+EO-10207,Embedded Control Board,IL,EMEA,IIG,USD,4564.41,6520.59,Available,No,electronics
+EO-10207,Embedded Control Board,IN,Growth,ISC,,181493.24,259276.06,Available,No,electronics
+EO-10201,Embedded Control Board,IT,EMEA,IIG,EUR,89.12,127.31,Available,No,electronics
+EO-10206,Embedded Control Board,MY,Growth,APAC,MYR,7610.82,10872.6,Available,No,electronics
+EO-10200,Embedded Control Board,NZ,Growth,APAC,NZD,292.24,417.49,Available,No,electronics
+EO-10204,Embedded Control Board,PR,Growth,LATAM,USD,138.47,197.81,Available,No,electronics
+EO-10201,Embedded Control Board,PR,Growth,LATAM,USD,132.02,188.6,Available,No,electronics
+EO-10197,Network Interface Module,PR,Growth,LATAM,USD,338.94,484.2,Available,No,electronics
+EO-10207,Embedded Control Board,RO,EMEA,CEE,EUR,3051.06,4358.65,Available,No,electronics
+EO-10235,Embedded Control Board,SY,EMEA,MET,EUR,234.79,335.41,Available,No,electronics
+EO-10201,Embedded Control Board,TH,Growth,APAC,THB,3501.16,5001.66,Available,No,electronics
+EO-10204,Embedded Control Board,TR,Growth,MET,EUR,143.07,204.38,Available,No,electronics
+EO-10200,Embedded Control Board,ZA,Growth,AFR,USD,263.67,376.67,Available,No,electronics
+EO-10203,Embedded Control Board,ZA,Growth,AFR,USD,374.98,535.69,Available,No,electronics
+EO-10440,Embedded Control Board,FI,EMEA,Nordics,EUR,3981.44,5687.77,Available,No,electronics
+EO-10440,Embedded Control Board,RO,EMEA,CEE,EUR,4200.44,6000.63,Available,No,electronics
+EO-10324,Display Assembly,CA,NAR,CANADA,CAD,106.99,178.32,Available,No,electronics
+EO-10326,Display Assembly,CA,NAR,CANADA,CAD,3467.6,5779.34,Available,No,electronics
+EO-10326,Display Assembly,CH,EMEA,DACH,CHF,2875.54,4107.91,Available,No,electronics
+EO-10327,Display Assembly,DK,EMEA,Nordics,DKK,18.41,26.23,Available,No,electronics
+EO-10326,Display Assembly,DK,EMEA,Nordics,DKK,13644.17,19491.68,Available,No,electronics
+EO-10324,Display Assembly,ES,EMEA,Iberia,EUR,111.33,159.04,Available,No,electronics
+EO-10327,Display Assembly,GB,EMEA,UKI,GBP,1.21,1.74,Available,No,electronics
+EO-10326,Display Assembly,GE,EMEA,RCA,EUR,7633.5,10905.0,Available,No,electronics
+EO-10327,Display Assembly,ID,Growth,APAC,,1.72,2.59,Available,No,electronics
+EO-10326,Display Assembly,IT,EMEA,IIG,EUR,1963.27,2804.66,Available,No,electronics
+EO-10326,Display Assembly,NZ,Growth,APAC,NZD,2193.36,3133.38,Available,No,electronics
+EO-10324,Display Assembly,SY,EMEA,MET,EUR,49.65,70.93,Available,No,electronics
+EO-10327,Display Assembly,TW,GRC,GRC,TWD,0.88,2.64,Available,No,electronics
+EO-10324,Display Assembly,VN,Growth,APAC,,42.75,61.07,Available,No,electronics
+EO-10324,Display Assembly,ZA,Growth,AFR,USD,114.99,164.27,Available,No,electronics
+EO-10212,Display Assembly,AU,Growth,APAC,AUD,359.76,513.94,Available,No,electronics
+EO-10209,Display Assembly,CA,NAR,CANADA,CAD,75.13,125.22,Available,No,electronics
+EO-10211,Display Assembly,CA,NAR,CANADA,CAD,408.17,680.28,Available,No,electronics
+EO-10213,Display Assembly,FR,EMEA,France,EUR,1069.27,1527.52,Available,No,electronics
+EO-10209,Display Assembly,GB,EMEA,UKI,GBP,60.03,85.75,Available,No,electronics
+EO-10212,Display Assembly,GB,EMEA,UKI,GBP,359.04,512.91,Available,No,electronics
+EO-10212,Display Assembly,MX,Growth,LATAM,USD,256.47,366.39,Available,No,electronics
+EO-10209,Display Assembly,NL,EMEA,BNL,EUR,82.09,117.28,Available,No,electronics
+EO-10209,Display Assembly,NZ,Growth,APAC,NZD,142.52,203.6,Available,No,electronics
+EO-10211,Display Assembly,NZ,Growth,APAC,NZD,310.53,443.62,Available,No,electronics
+EO-10210,Display Assembly,PH,Growth,APAC,,248018.67,354312.39,Available,No,electronics
+EO-10212,Display Assembly,PT,EMEA,Iberia,EUR,267.02,381.46,Available,No,electronics
+EO-10209,Display Assembly,VN,Growth,APAC,,3943447.75,5633496.78,Available,No,electronics
+EO-10254,Network Interface Module,AE,Growth,MET,USD,363.97,519.95,Available,No,electronics
+EO-10251,Network Interface Module,AE,Growth,MET,USD,3074.91,4392.73,Available,No,electronics
+EO-10250,Network Interface Module,AL,EMEA,CEE,EUR,6720.62,9600.88,Available,No,electronics
+EO-10256,Network Interface Module,AU,Growth,APAC,AUD,31183.93,44548.47,Available,No,electronics
+EO-10254,Network Interface Module,CA,NAR,CANADA,CAD,1452.24,2074.63,Available,No,electronics
+EO-10256,Network Interface Module,CG,EMEA,AFRICA,EUR,28360.69,40515.28,Available,No,electronics
+EO-10255,Network Interface Module,CH,EMEA,DACH,CHF,37912.25,54160.36,Available,No,electronics
+EO-10250,Network Interface Module,CZ,EMEA,CEE,EUR,3865.58,5522.25,Available,No,electronics
+EO-10255,Network Interface Module,DK,EMEA,Nordics,DKK,352766.44,503952.06,Available,No,electronics
+EO-10254,Network Interface Module,DK,EMEA,Nordics,DKK,7233.21,10333.15,Available,No,electronics
+EO-10253,Network Interface Module,ES,EMEA,Iberia,EUR,0.0,0.0,Available,No,electronics
+EO-10257,Network Interface Module,GE,EMEA,RCA,EUR,682.18,974.54,Available,No,electronics
+EO-10254,Network Interface Module,HK,GRC,GRC,HKD,3856.31,7011.37,Available,No,electronics
+EO-10255,Network Interface Module,HU,EMEA,CEE,EUR,38029.38,54327.69,Available,No,electronics
+EO-10252,Network Interface Module,HU,EMEA,CEE,EUR,180095.28,257278.98,Available,No,electronics
+EO-10255,Network Interface Module,IL,EMEA,IIG,USD,26604.9,38007.0,Available,No,electronics
+EO-10251,Network Interface Module,IL,EMEA,IIG,USD,2766.76,3952.51,Available,No,electronics
+EO-10257,Network Interface Module,IT,EMEA,IIG,EUR,608.94,869.92,Available,No,electronics
+EO-10253,Network Interface Module,KZ,EMEA,RCA,EUR,0.0,0.0,Available,No,electronics
+EO-10250,Network Interface Module,MY,Growth,APAC,MYR,11290.34,16129.06,Available,No,electronics
+EO-10252,Network Interface Module,MY,Growth,APAC,MYR,530487.27,757838.95,Available,No,electronics
+EO-10257,Network Interface Module,NL,EMEA,BNL,EUR,445.08,635.82,Available,No,electronics
+EO-10250,Network Interface Module,NZ,Growth,APAC,NZD,3845.21,5493.15,Available,No,electronics
+EO-10251,Network Interface Module,PH,Growth,APAC,,147150.65,210215.22,Available,No,electronics
+EO-10254,Network Interface Module,PL,EMEA,CEE,EUR,584.53,835.05,Available,No,electronics
+EO-10251,Network Interface Module,RU,EMEA,RCA,EUR,2726.97,4645.6,Available,No,electronics
+EO-10253,Network Interface Module,SA,Growth,MET,USD,0.0,0.0,Available,No,electronics
+EO-10251,Network Interface Module,SA,Growth,MET,USD,1868.61,2669.44,Available,No,electronics
+EO-10256,Network Interface Module,SE,EMEA,Nordics,SEK,434142.64,620203.77,Available,No,electronics
+EO-10255,Network Interface Module,SG,Growth,APAC,,113306.92,161867.03,Available,No,electronics
+EO-10257,Network Interface Module,SG,Growth,APAC,,1009.74,1442.49,Available,No,electronics
+EO-10251,Network Interface Module,SG,Growth,APAC,,3607.94,5154.2,Available,No,electronics
+EO-10254,Network Interface Module,TH,Growth,APAC,THB,14460.34,20657.62,Available,No,electronics
+EO-10252,Network Interface Module,TW,GRC,GRC,TWD,3275371.52,8619398.74,Available,No,electronics
+EO-10256,Network Interface Module,TW,GRC,GRC,TWD,541497.77,1424994.13,Available,No,electronics
+EO-10257,Network Interface Module,TW,GRC,GRC,TWD,16468.64,43339.81,Available,No,electronics
+EO-10256,Network Interface Module,YE,EMEA,MET,USD,42720.93,61029.91,Available,No,electronics
+EO-10257,Network Interface Module,YE,EMEA,MET,USD,677.04,967.21,Available,No,electronics
+EO-10253,Network Interface Module,ZA,Growth,AFR,USD,0.0,0.0,Available,No,electronics
+EO-10237,Network Interface Module,AE,Growth,MET,USD,2128.9,2504.58,Available,No,electronics
+EO-11236,Signal Processing Module,CA,NAR,CANADA,,,,Cost and list price missing,No,electronics
+EO-10237,Network Interface Module,CZ,EMEA,CEE,EUR,2973.66,3498.42,Available,No,electronics
+EO-10238,Network Interface Module,GE,EMEA,RCA,EUR,433.98,510.56,Available,No,electronics
+EO-10238,Network Interface Module,HK,GRC,GRC,HKD,1558.17,1832.98,Available,No,electronics
+EO-10239,Network Interface Module,HK,GRC,GRC,HKD,45157.68,53125.47,Available,No,electronics
+EO-10238,Network Interface Module,LY,EMEA,AFRICA,USD,365.7,430.24,Available,No,electronics
+EO-10239,Network Interface Module,PS,EMEA,MET,USD,5603.4,6592.24,Available,No,electronics
+EO-10239,Network Interface Module,PT,EMEA,Iberia,EUR,3390.07,3988.32,Available,No,electronics
+EO-10237,Network Interface Module,PT,EMEA,Iberia,EUR,2793.45,3286.42,Available,No,electronics
+EO-10237,Network Interface Module,RO,EMEA,CEE,EUR,3987.36,4691.01,Available,No,electronics
+EO-10239,Network Interface Module,TN,EMEA,AFRICA,USD,5048.59,5939.52,Available,No,electronics
+EO-10239,Network Interface Module,VN,Growth,APAC,,175689192.27,206693167.38,Available,No,electronics
+EO-10239,Network Interface Module,YE,EMEA,MET,USD,6900.38,8118.1,Available,No,electronics
+EO-10622,Network Interface Module,AL,EMEA,CEE,EUR,887.16,1043.71,Available,No,electronics
+EO-10620,Network Interface Module,BE,EMEA,BNL,,,,Cost and list price missing,No,electronics
+EO-10621,Network Interface Module,CG,EMEA,AFRICA,,,,Cost and list price missing,No,electronics
+EO-10618,Network Interface Module,DE,EMEA,DACH,EUR,1462.46,1720.54,Available,No,electronics
+EO-10619,Network Interface Module,EG,Growth,MET,,,,Cost and list price missing,No,electronics
+EO-10618,Network Interface Module,FR,EMEA,France,EUR,891.49,1048.81,Available,No,electronics
+EO-10621,Network Interface Module,IL,EMEA,IIG,,,,Cost and list price missing,No,electronics
+EO-10620,Network Interface Module,IL,EMEA,IIG,,,,Cost and list price missing,No,electronics
+EO-10620,Network Interface Module,IN,Growth,ISC,,,,Cost and list price missing,No,electronics
+EO-10618,Network Interface Module,IR,EMEA,MET,,,,Cost and list price missing,No,electronics
+EO-10622,Network Interface Module,IR,EMEA,MET,,,,Cost and list price missing,No,electronics
+EO-10619,Network Interface Module,IR,EMEA,MET,,,,Cost and list price missing,No,electronics
+EO-10619,Network Interface Module,IT,EMEA,IIG,,,,Cost and list price missing,No,electronics
+EO-10618,Network Interface Module,KR,Growth,APAC,,2696288.36,3172103.95,Available,No,electronics
+EO-10619,Network Interface Module,NO,EMEA,Nordics,,,,Cost and list price missing,No,electronics
+EO-10618,Network Interface Module,RO,EMEA,CEE,EUR,1776.11,2089.54,Available,No,electronics
+EO-10621,Network Interface Module,SG,Growth,APAC,,,,Cost and list price missing,No,electronics
+EO-10619,Network Interface Module,TN,EMEA,AFRICA,,,,Cost and list price missing,No,electronics
+EO-10619,Network Interface Module,YE,EMEA,MET,,,,Cost and list price missing,No,electronics
+EO-10607,Embedded Control Board,BE,EMEA,BNL,EUR,18773.47,22086.43,Available,No,electronics
+EO-10608,Embedded Control Board,BR,Growth,LATAM,,,,Cost and list price missing,No,electronics
+EO-10607,Embedded Control Board,CH,EMEA,DACH,CHF,9029.0,10622.36,Available,No,electronics
+EO-10607,Embedded Control Board,DE,EMEA,DACH,EUR,23727.36,27914.54,Available,No,electronics
+EO-10608,Embedded Control Board,DE,EMEA,DACH,,,,Cost and list price missing,No,electronics
+EO-10610,Power Management Unit,FI,EMEA,Nordics,EUR,19446.9,22878.7,Available,No,electronics
+EO-10608,Embedded Control Board,FI,EMEA,Nordics,,,,Cost and list price missing,No,electronics
+EO-11103,Signal Processing Module,FI,EMEA,Nordics,,,,Cost and list price missing,No,electronics
+EO-10608,Embedded Control Board,GB,EMEA,UKI,,,,Cost and list price missing,No,electronics
+EO-10609,Power Management Unit,KR,Growth,APAC,,5159923.36,6070498.07,Available,No,electronics
+EO-10614,Power Management Unit,BR,Growth,LATAM,,,,Cost and list price missing,No,electronics
+EO-10613,Signal Processing Module,DE,EMEA,DACH,EUR,8312.79,9779.75,Available,No,electronics
+EO-10613,Signal Processing Module,FI,EMEA,Nordics,EUR,6300.49,7412.34,Available,No,electronics
+EO-10613,Signal Processing Module,FR,EMEA,France,EUR,6192.37,7285.14,Available,No,electronics
+EO-10615,Power Management Unit,GB,EMEA,UKI,GBP,1158.6,1363.06,Available,No,electronics
+EO-10606,Power Management Unit,HK,GRC,GRC,,,,Cost and list price missing,No,electronics
+EO-10613,Signal Processing Module,IR,EMEA,MET,,,,Cost and list price missing,No,electronics
+EO-10612,Signal Processing Module,JP,Japan,Japan,JPY,216888.96,216888.96,Available,No,electronics
+EO-10614,Power Management Unit,KR,Growth,APAC,,5479476.53,6446442.97,Available,No,electronics
+EO-10612,Signal Processing Module,NL,EMEA,BNL,EUR,1763.49,2074.69,Available,No,electronics
+EO-10611,Signal Processing Module,PH,Growth,APAC,,39005.02,45888.25,Available,No,electronics
+EO-10615,Power Management Unit,PR,Growth,LATAM,USD,1384.9,1629.3,Available,No,electronics
+EO-10612,Signal Processing Module,TH,Growth,APAC,THB,42108.84,49539.81,Available,No,electronics
+EO-10612,Signal Processing Module,VN,Growth,APAC,,23227446.36,27326407.48,Available,No,electronics
+EO-10438,Power Management Unit,AU,Growth,APAC,AUD,3436.43,4909.19,Available,No,electronics
+EO-10438,Power Management Unit,CL,Growth,LATAM,USD,2293.59,3276.56,Available,No,electronics
+EO-10437,Power Management Unit,FR,EMEA,France,EUR,2728.97,3898.53,Available,No,electronics
+EO-10437,Power Management Unit,GT,Growth,LATAM,USD,3691.79,5273.99,Available,No,electronics
+EO-10438,Power Management Unit,IQ,EMEA,MET,USD,1595.37,2279.1,Available,No,electronics
+EO-10438,Power Management Unit,MY,Growth,APAC,MYR,7760.93,11087.04,Available,No,electronics
+EO-10438,Power Management Unit,PL,EMEA,CEE,EUR,1575.34,2250.48,Available,No,electronics
+EO-10437,Power Management Unit,PR,Growth,LATAM,USD,3066.47,4380.67,Available,No,electronics
+EO-10490,Signal Processing Module,NO,EMEA,Nordics,,,,Cost and list price missing,No,electronics
+EO-11233,Network Interface Module,CA,NAR,CANADA,,,,Cost and list price missing,No,electronics
+EO-10490,Signal Processing Module,US,NAR,US,USD,288.11,288.11,Available,No,electronics
+EO-10012,Power Management Unit,DK,EMEA,Nordics,,,,Cost and list price missing,No,electronics
+EO-10001,Signal Processing Module,DK,EMEA,Nordics,,,,Cost and list price missing,No,electronics
+EO-10012,Power Management Unit,FR,EMEA,France,EUR,336.26,336.26,Available,No,electronics
+EO-10015,Power Management Unit,FR,EMEA,France,EUR,283.23,283.23,Available,No,electronics
+EO-10002,Signal Processing Module,US,NAR,US,USD,725.52,725.52,Available,No,electronics
+EO-10639,Display Assembly,FR,EMEA,France,EUR,2264.92,2264.92,Available,No,electronics
+EO-10639,Display Assembly,GE,EMEA,RCA,EUR,1467.31,1467.31,Available,No,electronics
+EO-10638,Embedded Control Board,KR,Growth,APAC,USD,14078.57,14078.57,Available,No,electronics
+EO-10638,Embedded Control Board,KZ,EMEA,RCA,EUR,2689.9,2689.9,Available,No,electronics
+EO-10639,Display Assembly,MY,Growth,APAC,MYR,9808.34,9808.34,Available,No,electronics
+EO-10639,Display Assembly,PR,Growth,LATAM,USD,5471.83,5471.83,Available,No,electronics
+EO-10639,Display Assembly,PS,EMEA,MET,USD,3787.83,3787.83,Available,No,electronics
+EO-10639,Display Assembly,PT,EMEA,Iberia,EUR,2527.18,2527.18,Available,No,electronics
+EO-10638,Embedded Control Board,SA,Growth,MET,USD,9828.9,9828.9,Available,No,electronics
+EO-10639,Display Assembly,SY,EMEA,MET,EUR,1439.21,1439.21,Available,No,electronics
+EO-10639,Display Assembly,ZA,Growth,AFR,USD,7700.12,7700.12,Available,No,electronics
+EO-11098,Embedded Control Board,AR,Growth,LATAM,,,,Cost and list price missing,No,electronics
+EO-11096,Embedded Control Board,BE,EMEA,BNL,,,,Cost and list price missing,No,electronics
+EO-11098,Embedded Control Board,DE,EMEA,DACH,,,,Cost and list price missing,No,electronics
+EO-11095,Embedded Control Board,EG,Growth,MET,,,,Cost and list price missing,No,electronics
+EO-11098,Embedded Control Board,ES,EMEA,Iberia,,,,Cost and list price missing,No,electronics
+EO-11095,Embedded Control Board,GB,EMEA,UKI,,,,Cost and list price missing,No,electronics
+EO-11098,Embedded Control Board,GB,EMEA,UKI,,,,Cost and list price missing,No,electronics
+EO-11095,Embedded Control Board,GR,EMEA,IIG,,,,Cost and list price missing,No,electronics
+EO-11096,Embedded Control Board,GR,EMEA,IIG,,,,Cost and list price missing,No,electronics
+EO-11096,Embedded Control Board,IT,EMEA,IIG,,,,Cost and list price missing,No,electronics
+EO-11095,Embedded Control Board,NL,EMEA,BNL,,,,Cost and list price missing,No,electronics
+EO-11096,Embedded Control Board,RU,EMEA,RCA,,,,Cost and list price missing,No,electronics
+EO-11096,Embedded Control Board,SA,Growth,MET,,,,Cost and list price missing,No,electronics
+EO-11098,Embedded Control Board,US,NAR,US,USD,4827.44,4827.44,Available,No,electronics
+EO-10788,Network Interface Module,AU,Growth,APAC,AUD,48.8,69.74,Available,No,electronics
+EO-10791,Network Interface Module,AU,Growth,APAC,AUD,121.28,173.31,Available,No,electronics
+EO-10783,Network Interface Module,BE,EMEA,BNL,EUR,138.63,198.09,Available,No,electronics
+EO-10788,Network Interface Module,BR,Growth,LATAM,USD,15.86,22.66,Available,No,electronics
+EO-10791,Network Interface Module,BR,Growth,LATAM,USD,66.8,95.45,Available,No,electronics
+EO-10783,Network Interface Module,CA,NAR,CANADA,CAD,322.14,559.14,Available,No,electronics
+EO-10782,Network Interface Module,CA,NAR,CANADA,CAD,158.49,275.09,Available,No,electronics
+EO-10798,Network Interface Module,CA,NAR,CANADA,CAD,79.59,138.14,Available,No,electronics
+EO-10793,Network Interface Module,CL,Growth,LATAM,USD,2089.76,2986.26,Available,No,electronics
+EO-10789,Network Interface Module,DE,EMEA,DACH,EUR,29.27,41.83,Available,No,electronics
+EO-10793,Network Interface Module,DE,EMEA,DACH,EUR,1698.79,2427.57,Available,No,electronics
+EO-10782,Network Interface Module,DK,EMEA,Nordics,DKK,228.25,326.17,Available,No,electronics
+EO-10791,Network Interface Module,EG,Growth,MET,USD,74.09,105.87,Available,No,electronics
+EO-10782,Network Interface Module,EG,Growth,MET,USD,65.07,92.98,Available,No,electronics
+EO-10795,Network Interface Module,ES,EMEA,Iberia,EUR,575.79,822.8,Available,No,electronics
+EO-10791,Network Interface Module,ES,EMEA,Iberia,EUR,45.31,64.75,Available,No,electronics
+EO-10793,Network Interface Module,ES,EMEA,Iberia,EUR,1524.47,2178.47,Available,No,electronics
+EO-10790,Network Interface Module,ES,EMEA,Iberia,EUR,20.3,29.01,Available,No,electronics
+EO-10781,Network Interface Module,ES,EMEA,Iberia,EUR,47.26,67.54,Available,No,electronics
+EO-10789,Network Interface Module,FI,EMEA,Nordics,EUR,20.15,28.79,Available,No,electronics
+EO-10792,Network Interface Module,FR,EMEA,France,EUR,78.55,112.24,Available,No,electronics
+EO-10795,Network Interface Module,GR,EMEA,IIG,EUR,325.2,464.71,Available,No,electronics
+EO-10791,Network Interface Module,GR,EMEA,IIG,EUR,55.19,78.87,Available,No,electronics
+EO-10794,Network Interface Module,GR,EMEA,IIG,EUR,1552.7,2218.8,Available,No,electronics
+EO-10792,Network Interface Module,GR,EMEA,IIG,EUR,65.76,93.97,Available,No,electronics
+EO-10790,Network Interface Module,HU,EMEA,CEE,EUR,25.94,37.07,Available,No,electronics
+EO-10790,Network Interface Module,IE,EMEA,UKI,EUR,26.25,37.52,Available,No,electronics
+EO-10784,Network Interface Module,IN,Growth,ISC,USD,84.09,120.17,Available,No,electronics
+EO-10790,Network Interface Module,IN,Growth,ISC,USD,33.77,48.25,Available,No,electronics
+EO-10785,Network Interface Module,IN,Growth,ISC,USD,10.44,14.92,Available,No,electronics
+EO-10791,Network Interface Module,IQ,EMEA,MET,USD,37.85,54.08,Available,No,electronics
+EO-10782,Network Interface Module,IQ,EMEA,MET,USD,65.39,93.45,Available,No,electronics
+EO-10783,Network Interface Module,IT,EMEA,IIG,EUR,145.96,208.57,Available,No,electronics
+EO-10789,Network Interface Module,IT,EMEA,IIG,EUR,19.38,27.69,Available,No,electronics
+EO-10786,Network Interface Module,IT,EMEA,IIG,EUR,8.46,12.09,Available,No,electronics
+EO-10798,Network Interface Module,JP,Japan,Japan,JPY,33930.67,340088.02,Available,No,electronics
+EO-10784,Network Interface Module,KR,Growth,APAC,USD,53.14,75.93,Available,No,electronics
+EO-10784,Network Interface Module,MY,Growth,APAC,MYR,218.58,312.35,Available,No,electronics
+EO-10788,Network Interface Module,MY,Growth,APAC,MYR,111.58,159.45,Available,No,electronics
+EO-10791,Network Interface Module,MY,Growth,APAC,MYR,149.68,213.89,Available,No,electronics
+EO-10783,Network Interface Module,NL,EMEA,BNL,EUR,139.91,199.93,Available,No,electronics
+EO-10791,Network Interface Module,NO,EMEA,Nordics,NOK,563.91,805.82,Available,No,electronics
+EO-10789,Network Interface Module,NZ,Growth,APAC,NZD,59.51,85.05,Available,No,electronics
+EO-10790,Network Interface Module,NZ,Growth,APAC,NZD,36.37,51.98,Available,No,electronics
+EO-10783,Network Interface Module,PL,EMEA,CEE,EUR,114.32,163.36,Available,No,electronics
+EO-10786,Network Interface Module,PT,EMEA,Iberia,EUR,19.61,28.03,Available,No,electronics
+EO-10783,Network Interface Module,SE,EMEA,Nordics,SEK,956.57,1366.94,Available,No,electronics
+EO-10784,Network Interface Module,SE,EMEA,Nordics,SEK,322.12,460.31,Available,No,electronics
+EO-10785,Network Interface Module,SG,Growth,APAC,SGD,8.45,12.07,Available,No,electronics
+EO-10795,Network Interface Module,TR,Growth,MET,,,,Cost and list price missing,No,electronics
+EO-10798,Network Interface Module,TR,Growth,MET,EUR,105.53,150.8,Available,No,electronics
+EO-10785,Network Interface Module,US,NAR,US,USD,32.27,32.27,Available,No,electronics
+EO-10679,Embedded Control Board,BE,EMEA,BNL,EUR,9.15,9.15,Available,No,electronics
+EO-10679,Embedded Control Board,ES,EMEA,Iberia,EUR,20.9,20.9,Available,No,electronics
+EO-10630,Embedded Control Board,US,NAR,US,USD,223.01,223.01,Available,No,electronics
+EO-10633,Network Interface Module,US,NAR,US,USD,882.51,882.51,Available,No,electronics
+EO-10631,Embedded Control Board,CA,NAR,CANADA,CAD,465.95,470.66,Available,No,electronics
+EO-10852,Embedded Control Board,IN,Growth,ISC,USD,1.07,1.53,Available,No,electronics
+EO-10852,Embedded Control Board,SG,Growth,APAC,SGD,1.09,1.56,Available,No,electronics
+EO-11505,Embedded Control Board,GR,EMEA,IIG,,,,Cost and list price missing,No,electronics
+EO-11506,Embedded Control Board,IQ,EMEA,MET,USD,8223.57,11751.48,Available,No,electronics
+EO-11502,Embedded Control Board,NL,EMEA,BNL,EUR,7544.42,10780.98,Available,No,electronics
+EO-10712,Embedded Control Board,CA,NAR,CANADA,CAD,150.37,214.88,Available,No,electronics
+EO-10712,Embedded Control Board,DE,EMEA,DACH,EUR,73.88,105.57,Available,No,electronics
+EO-10712,Embedded Control Board,ES,EMEA,Iberia,EUR,80.72,115.35,Available,No,electronics
+EO-10712,Embedded Control Board,RO,EMEA,CEE,EUR,54.11,77.32,Available,No,electronics
+EO-10707,Embedded Control Board,US,NAR,US,USD,0.77,1.1,Available,No,electronics
+EO-10705,Display Assembly,AU,Growth,APAC,AUD,3940.81,5631.41,Available,No,electronics
+EO-10705,Display Assembly,BR,Growth,LATAM,USD,1316.91,1881.87,Available,No,electronics
+EO-10705,Display Assembly,CO,Growth,LATAM,USD,2073.44,2962.94,Available,No,electronics
+EO-10705,Display Assembly,EG,Growth,MET,USD,1149.28,1642.32,Available,No,electronics
+EO-10705,Display Assembly,HK,GRC,GRC,HKD,2186.92,5467.91,Available,No,electronics
+EO-10705,Display Assembly,IQ,EMEA,MET,USD,2144.07,3063.88,Available,No,electronics
+EO-10705,Display Assembly,KR,Growth,APAC,USD,2843.31,4063.09,Available,No,electronics
+EO-10705,Display Assembly,KZ,EMEA,RCA,EUR,948.51,1355.42,Available,No,electronics
+EO-10705,Display Assembly,PL,EMEA,CEE,EUR,1328.63,1898.61,Available,No,electronics
+EO-10705,Display Assembly,US,NAR,US,USD,2650.41,3787.44,Available,No,electronics
+EO-10705,Display Assembly,ZA,Growth,AFR,USD,2322.22,3318.45,Available,No,electronics
+EO-10706,Embedded Control Board,EG,Growth,MET,USD,176.61,252.38,Available,No,electronics
+EO-10706,Embedded Control Board,GT,Growth,LATAM,USD,271.08,387.37,Available,Yes,electronics
+EO-10739,Embedded Control Board,HU,EMEA,CEE,EUR,559.31,799.26,Available,No,electronics
+EO-10739,Embedded Control Board,NZ,Growth,APAC,NZD,614.35,877.9,Available,No,electronics
+EO-10706,Embedded Control Board,RO,EMEA,CEE,EUR,153.9,219.92,Available,No,electronics
+EO-10739,Embedded Control Board,YE,EMEA,MET,USD,281.0,401.56,Available,No,electronics
+EO-10717,Signal Processing Module,AL,EMEA,CEE,EUR,256.14,366.02,Available,No,electronics
+EO-10749,Signal Processing Module,AT,EMEA,DACH,EUR,111.06,158.71,Available,No,electronics
+EO-10718,Signal Processing Module,AU,Growth,APAC,AUD,962.99,1376.11,Available,No,electronics
+EO-10722,Signal Processing Module,AU,Growth,APAC,AUD,137.03,195.8,Available,No,electronics
+EO-10749,Signal Processing Module,BE,EMEA,BNL,EUR,141.79,202.62,Available,No,electronics
+EO-10719,Signal Processing Module,BR,Growth,LATAM,USD,845.19,1207.78,Available,No,electronics
+EO-10722,Signal Processing Module,BR,Growth,LATAM,USD,101.85,145.54,Available,No,electronics
+EO-10715,Signal Processing Module,CA,NAR,CANADA,CAD,1302.09,1860.68,Available,No,electronics
+EO-10717,Signal Processing Module,CH,EMEA,DACH,CHF,264.38,377.8,Available,No,electronics
+EO-10719,Signal Processing Module,CO,Growth,LATAM,USD,496.18,709.04,Available,No,electronics
+EO-10717,Signal Processing Module,CZ,EMEA,CEE,EUR,457.47,653.71,Available,No,electronics
+EO-10717,Signal Processing Module,DE,EMEA,DACH,EUR,216.08,308.78,Available,No,electronics
+EO-10748,Signal Processing Module,EG,Growth,MET,USD,108.93,155.67,Available,No,electronics
+EO-10718,Signal Processing Module,ES,EMEA,Iberia,EUR,245.32,350.56,Available,No,electronics
+EO-10749,Signal Processing Module,ES,EMEA,Iberia,EUR,179.04,255.85,Available,No,electronics
+EO-10719,Signal Processing Module,FI,EMEA,Nordics,EUR,726.2,1037.74,Available,No,electronics
+EO-10748,Signal Processing Module,FR,EMEA,France,EUR,185.52,265.1,Available,No,electronics
+EO-10719,Signal Processing Module,GB,EMEA,UKI,GBP,949.55,1356.91,Available,No,electronics
+EO-10721,Signal Processing Module,HU,EMEA,CEE,EUR,108.18,154.58,Available,No,electronics
+EO-10749,Signal Processing Module,IL,EMEA,IIG,USD,262.6,375.26,Available,No,electronics
+EO-10719,Signal Processing Module,IN,Growth,ISC,USD,772.37,1103.72,Available,No,electronics
+EO-10749,Signal Processing Module,IQ,EMEA,MET,USD,116.19,166.04,Available,No,electronics
+EO-10747,Signal Processing Module,IT,EMEA,IIG,EUR,21.34,30.5,Available,No,electronics
+EO-10718,Signal Processing Module,JP,Japan,Japan,JPY,74238.34,106328.78,Available,No,electronics
+EO-10748,Signal Processing Module,JP,Japan,Japan,JPY,18133.2,26464.58,Available,No,electronics
+EO-10718,Signal Processing Module,KR,Growth,APAC,USD,747.45,1068.11,Available,No,electronics
+EO-10717,Signal Processing Module,MY,Growth,APAC,MYR,934.19,1334.96,Available,No,electronics
+EO-10718,Signal Processing Module,MY,Growth,APAC,MYR,1715.91,2452.04,Available,No,electronics
+EO-10722,Signal Processing Module,MY,Growth,APAC,MYR,217.06,310.18,Available,No,electronics
+EO-10747,Signal Processing Module,PH,Growth,APAC,USD,60.2,86.02,Available,No,electronics
+EO-10717,Signal Processing Module,PL,EMEA,CEE,EUR,241.98,345.79,Available,No,electronics
+EO-10720,Signal Processing Module,PT,EMEA,Iberia,EUR,537.62,768.27,Available,No,electronics
+EO-10721,Signal Processing Module,RO,EMEA,CEE,EUR,62.66,89.54,Available,No,electronics
+EO-10718,Signal Processing Module,SE,EMEA,Nordics,SEK,7571.69,10819.95,Available,No,electronics
+EO-10720,Signal Processing Module,US,NAR,US,USD,1075.18,1536.43,Available,No,electronics
+EO-10717,Signal Processing Module,VN,Growth,APAC,USD,558.14,797.57,Available,No,electronics
+EO-10719,Signal Processing Module,VN,Growth,APAC,USD,1489.04,2127.83,Available,No,electronics
+EO-10749,Signal Processing Module,YE,EMEA,MET,USD,251.23,359.01,Available,No,electronics
+EO-10696,Embedded Control Board,AT,EMEA,DACH,EUR,9.08,12.98,Available,No,electronics
+EO-10696,Embedded Control Board,GR,EMEA,IIG,EUR,12.61,18.02,Available,No,electronics
+EO-10696,Embedded Control Board,GT,Growth,LATAM,USD,20.45,29.22,Available,No,electronics
+EO-10696,Embedded Control Board,PR,Growth,LATAM,USD,19.07,27.25,Available,No,electronics
+EO-10696,Embedded Control Board,YE,EMEA,MET,USD,24.04,34.35,Available,No,electronics
+EO-10704,Power Management Unit,ID,Growth,APAC,USD,115.51,165.06,Available,No,electronics
+EO-10704,Power Management Unit,SA,Growth,MET,USD,54.17,77.41,Available,No,electronics
+EO-10704,Power Management Unit,EG,Growth,MET,USD,71.17,101.7,Available,No,electronics
+EO-10704,Power Management Unit,CZ,EMEA,CEE,EUR,68.89,98.44,Available,No,electronics
+EO-10704,Power Management Unit,BE,EMEA,BNL,EUR,51.45,73.52,Available,No,electronics
